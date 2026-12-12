@@ -1,0 +1,28 @@
+{
+ "sheikzadatv": {
+  "character": {
+   "path": "img/sheikzadatv/character.webp",
+   "scan_id": "2026-12-11_2307",
+   "w": 634,
+   "h": 1000
+  },
+  "equip": {
+   "path": "img/sheikzadatv/equip.webp",
+   "scan_id": "2026-12-11_2307",
+   "w": 626,
+   "h": 1000
+  },
+  "equip_set2": {
+   "path": "img/sheikzadatv/equip_set2.webp",
+   "scan_id": "2026-12-11_2307",
+   "w": 638,
+   "h": 1000
+  },
+  "train": {
+   "path": "img/sheikzadatv/train.webp",
+   "scan_id": "2026-12-11_2307",
+   "w": 614,
+   "h": 1000
+  }
+ }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AEGIS Server Leaders</title><meta name="theme-color" content="#0a0d14"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=1"><script src="common.js?v=1"></script></head>
+<body>
+<script>document.write(A.header('lead'))</script>
+<main class="wrap">
+ <h1>Server leaders</h1>
+ <div class="sub" id="meta">Loading...</div>
+ <div class="bar"><span id="pick"></span></div>
+ <div id="out"></div>
+</main>
+<script>document.write(A.footer())</script>
+<script>
+(async () => {
+  const idx = await A.loadIndex();
+  const scan = await A.loadScan(idx, A.qs('scan') || idx.latest);
+  const meta = document.getElementById('meta'), out = document.getElementById('out');
+  if (!scan) { meta.textContent = 'No scans yet.'; return; }
+  const P = scan.players, prof = P.filter(p => p.train_numeric).length;
+  meta.innerHTML = 'Top 3 for each stat, ties included. Blanks are skipped. Scan ' + A.esc(A.fmtPT(scan.scanned_at)) + '. Train stats captured for ' + prof + ' of ' + P.length + ' players.';
+  document.getElementById('pick').innerHTML = idx.scans.length > 1 ? A.scanPicker(idx, scan.scan_id, v => { location.search = '?scan=' + encodeURIComponent(v); }) : '';
+  const defs = A.statDefs(P);
+  const groups = {};
+  defs.forEach(d => { const L = A.leaders(P, d); if (L.rows.length) (groups[d.group] = groups[d.group] || []).push([d, L]); });
+  const order = A.GROUPS.map(g => g[0]).concat(['other']);
+  const train = new Set(['training','solitude','conquests','mystique','potential','cosmic_harmony','divine_dragon_descent','divine_chart']);
+  // Train tab first, then overview and rankings
+  const seq = order.filter(g => train.has(g)).concat(order.filter(g => !train.has(g)));
+  out.innerHTML = seq.filter(g => groups[g]).map(g => '<section class="grp"><h2>' + A.esc(A.GLABEL[g] || 'Other') + '</h2><div class="grid">' +
+    groups[g].map(([d, L]) => '<div class="stat"><h3>' + A.esc(d.label) + (d.lowBetter ? ' <span class="sub">(lower is better)</span>' : '') + '</h3><ol>' +
+      L.rows.map(x => '<li><span><span class="medal m' + x.pos + '">' + x.pos + '</span><a href="player.html?p=' + encodeURIComponent(x.p.slug) + '">' + A.esc(x.p.name) + '</a>' + (x.p.is_me ? ' <span class="badge b-me">ME</span>' : '') + '</span><b>' + A.fmt(x.v) + '</b></li>').join('') +
+      '</ol><div class="sub" style="margin-top:4px">' + L.count + ' player' + (L.count === 1 ? '' : 's') + ' captured</div></div>').join('') + '</div></section>').join('') ||
+    '<div class="card empty"><b>No stats yet</b>This scan has no numeric stats.</div>';
+})().catch(e => { document.getElementById('meta').textContent = 'Could not load data: ' + e.message; console.error(e); });
+</script>
+</body></html>

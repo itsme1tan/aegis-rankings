@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AEGIS Player</title><meta name="theme-color" content="#0a0d14"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=1"><script src="common.js?v=1"></script></head>
+<body>
+<script>document.write(A.header(''))</script>
+<main class="wrap" id="out"><p class="sub">Loading...</p></main>
+<script>document.write(A.footer())</script>
+<script>
+const GL = {training:'Training', solitude:'Solitude Training', conquests:'Conquests', mystique:'Mystique', potential:'Potential', cosmic_harmony:'Cosmic Harmony', divine_dragon_descent:'Divine Dragon Descent', divine_chart:'Divine Chart'};
+const LEAF = {hunt:'Hunt', secondary:'Secondary', pvp:'PvP'};
+function trainHTML(h) {
+  const t = h.train || {}, tn = h.train_numeric || {};
+  const keys = [...new Set(Object.keys(t).concat(Object.keys(tn)))];
+  if (!keys.length) return '<p class="sub">Train tab not captured.</p>';
+  return '<div class="grid wide">' + keys.map(g => {
+    let v = t[g];
+    if (v === undefined) {   // only numbers were exported for this group
+      const n = tn[g];
+      if (g === 'divine_dragon_descent' && n && n.pressure_points) v = {'Pressure Points': n.pressure_points.unlocked + ' unlocked (' + n.pressure_points.stats + ' stats)'};
+      else if (g === 'solitude' && n) v = 'Tier ' + n.tier + (n.realm ? ' (' + n.realm + ' Stage ' + n.realm_stage + ')' : '');
+      else v = n;
+    }
+    const rows = (v && typeof v === 'object') ? Object.entries(v) : [[GL[g] || g, v]];
+    return '<div class="stat"><h3>' + A.esc(GL[g] || g) + '</h3><dl class="kv">' + rows.map(([k, x]) =>
+      '<dt>' + A.esc(LEAF[k] || k) + '</dt><dd>' + (x === null || x === undefined || x === '' ? '<span class="dash">-</span>' : A.esc(typeof x === 'object' ? JSON.stringify(x) : x)) + '</dd>').join('') + '</dl></div>';
+  }).join('') + '</div>';
+}
+function fig(img, label, extra) {
+  if (!img) return '<figure><div class="empty" style="aspect-ratio:63/100;display:flex;align-items:center;justify-content:center">Not captured</div><figcaption><b>' + label + '</b></figcaption></figure>';
+  return '<figure><img src="' + A.esc(img.path) + '" data-zoom="' + A.esc(img.path) + '" alt="' + A.esc(label) + '"><figcaption><b>' + label + '</b>' + (extra || '') + '</figcaption></figure>';
+}
+function regions(r) {
+  if (!Array.isArray(r) || !r.length) return '';
+  return '<ul class="chg">' + r.map(x => '<li>' + A.esc(typeof x === 'string' ? x : (x.region || x.name || x.slot || JSON.stringify(x))) + '</li>').join('') + '</ul>';
+}
+(async () => {
+  const out = document.getElementById('out');
+  const slug = A.qs('p');
+  let d;
+  try { d = await A.j('data/players/' + encodeURIComponent(slug || '') + '.json'); }
+  catch (e) { out.innerHTML = '<div class="card empty"><b>Player not found</b>No data for "' + A.esc(slug) + '". <a href="index.html">Back to rankings</a></div>'; return; }
+  document.title = d.name + ' | AEGIS';
+  const H = d.history || [], h = H[H.length - 1] || {};
+  const cur = Object.assign({}, h, {main_class: d.main_class, class_switch: d.class_switch, possible_leveling_alt: d.possible_leveling_alt, gear_anomaly: d.gear_anomaly, is_me: d.is_me});
+  const img = d.images || {};
+  const es = h.equip_sets;
+  let setNote;
+  if (!es) setNote = '<p class="sub">Gear sets not captured.</p>';
+  else if (es.differs === true) setNote = '<p><span class="badge b-sets">Sets differ</span> Set 1 and set 2 do not match.</p>' + regions(es.diff_regions);
+  else if (es.differs === false) setNote = '<p class="sub">Set 1 and set 2 match.</p>';
+  else setNote = '<p class="sub">Sets not compared' + (es.note ? ': ' + A.esc(es.note) : '') + '.</p>';
+  const pbs = es && es.power_by_set ? Object.entries(es.power_by_set) : [];
+  const setCap = n => (es && es.active == n ? ' <span class="badge b-me">Active</span>' : '') + (es && es.power_by_set && A.isNum(es.power_by_set[n]) ? '<br>Power ' + A.fmt(es.power_by_set[n]) : '');
+  const gearFlags = [];
+  if (h.suspect_temp_gear === true) gearFlags.push('<li><span class="badge b-temp">Temp gear</span> Possible temporary gear equipped</li>');
+  if (Array.isArray(h.temp_items) && h.temp_items.length) gearFlags.push('<li>Temporary items: ' + A.esc(h.temp_items.map(x => typeof x === 'string' ? x : (x.name || JSON.stringify(x))).join(', ')) + '</li>');
+  if (d.gear_anomaly && d.gear_anomaly.flag) gearFlags.push('<li><span class="badge b-anom">Gear anomaly</span> ' + A.esc((d.gear_anomaly.reasons || []).join('; ') || 'flagged by scanner') + '</li>');
+  const rk = h.rankings ? Object.entries(h.rankings) : [];
+  const pts = f => H.map(x => ({x: A.fmtDay(x.scanned_at), y: f(x)}));
+  const charts = H.length >= 2 ? [
+      A.chart(pts(x => x.profile_power), {title: 'Power (profile)'}), A.chart(pts(x => x.list_power), {title: 'Power (ranking list)'}),
+      A.chart(pts(x => x.rank), {title: 'Rank', lowBetter: true}), A.chart(pts(x => x.level), {title: 'Level'})].filter(Boolean).join('') : '';
+  const changes = (d.changes || []).slice().reverse();
+  out.innerHTML =
+    '<div class="card"><div class="hero"><div class="rkbig">#' + (A.isNum(h.rank) ? h.rank : '-') + '</div><div><div class="big">' + A.esc(d.name) + '</div>' +
+      '<div>' + A.classCell(cur) + ' ' + A.badges(cur) + '</div><div class="sub">Scanned ' + A.esc(A.fmtPT(h.scanned_at)) + '</div></div></div></div>' +
+    '<div class="card"><h2>Profile</h2><dl class="kv">' +
+      '<dt>Level</dt><dd>' + A.fmt(h.level) + '</dd><dt>Power (ranking list)</dt><dd>' + A.fmt(h.list_power) + '</dd>' +
+      '<dt>Power (profile)</dt><dd>' + A.fmt(h.profile_power) + '</dd><dt>Class</dt><dd>' + A.show(h.class) + '</dd>' +
+      '<dt>Main class</dt><dd>' + A.show(d.main_class) + '</dd><dt>Clan</dt><dd>' + A.show(h.clan) + '</dd>' +
+      '<dt>Clan position</dt><dd>' + A.show(h.clan_position) + '</dd><dt>Clan alias</dt><dd>' + A.show(h.alias) + '</dd></dl>' +
+      (h.profile_power == null ? '<p class="note">Profile not captured for this player in this scan, so only ranking list data is shown.</p>' : '') + '</div>' +
+    '<div class="card"><h2>In-game Ranking</h2>' + (rk.length ? '<div class="ranks">' + rk.map(([k, v]) => '<div class="r"><b>' + A.show(v) + '</b><span>' + A.esc(k) + '</span></div>').join('') + '</div>' : '<p class="sub">Not captured.</p>') + '</div>' +
+    '<div class="card"><h2>Train</h2>' + trainHTML(h) + '</div>' +
+    '<div class="card"><h2>Gear sets</h2>' + setNote + ((img.equip || img.equip_set2) ? '<div class="pics two">' + fig(img.equip, 'Set 1', setCap(1)) + fig(img.equip_set2, 'Set 2', setCap(2)) + '</div>' : '') +
+      (gearFlags.length ? '<ul class="chg">' + gearFlags.join('') + '</ul>' : '<p class="sub">No gear flags.</p>') + '</div>' +
+    '<div class="card"><h2>Screens</h2>' + (Object.keys(img).length ? '<p class="sub">Tap to enlarge.</p><div class="pics">' + fig(img.character, 'Character') + fig(img.equip, 'Equip set 1') + fig(img.equip_set2, 'Equip set 2') + fig(img.train, 'Train') + '</div>' : '<p class="sub">Screens not captured.</p>') + '</div>' +
+    '<div class="card"><h2>Class history</h2>' + (d.class_history && d.class_history.length ? '<ul class="chg">' + d.class_history.map(c => '<li>' + A.esc(c.class) + ' <span class="sub">from ' + A.esc(c.scan_id) + '</span></li>').join('') + '</ul>' : '<p class="sub">Class not captured yet.</p>') +
+      (d.class_switch ? '<p><span class="badge b-cls">Class switch</span> ' + A.esc(typeof d.class_switch === 'string' ? d.class_switch : 'Class changed between scans') + '</p>' : '') + '</div>' +
+    '<div class="card"><h2>Progress</h2>' + (H.length >= 2 ? '<div class="charts">' + charts + '</div>' : '<p class="sub">Seen in ' + H.length + ' scan' + (H.length === 1 ? '' : 's') + '. Charts show up after 2 or more scans.</p>') +
+      (changes.length ? changes.map(c => '<h3 style="font-size:13px;margin:12px 0 4px">' + A.esc(A.fmtPT(c.scanned_at)) + '</h3><ul class="chg">' + c.changes.map(x =>
+        '<li>' + A.esc(x.stat) + ': ' + A.esc(x.from) + ' to ' + A.esc(x.to) + (A.isNum(x.delta) ? ' (' + A.delta(x.delta, x.stat === 'Rank') + ')' : '') + '</li>').join('') + '</ul>').join('') : (H.length >= 2 ? '<p class="sub">No changes between scans.</p>' : '')) + '</div>' +
+    '<p><a href="index.html">&#8592; Back to rankings</a></p>';
+  A.lightbox();
+})().catch(e => { document.getElementById('out').textContent = 'Could not load data: ' + e.message; console.error(e); });
+</script>
+</body></html>

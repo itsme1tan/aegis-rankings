@@ -1,0 +1,176 @@
+{
+ "name": "SHEIKZADATV",
+ "key": "sheikzadatv",
+ "slug": "sheikzadatv",
+ "history": [
+  {
+   "scanned_at": "2026-12-11T23:07:26-08:00",
+   "scan_id": "2026-12-11_2307",
+   "rank": 1,
+   "level": 135,
+   "power": 384909,
+   "class": null,
+   "clan": "Vikings",
+   "clan_position": "Leader",
+   "alias": "Leader",
+   "rankings": {
+    "Level": "2",
+    "Power Score": "1",
+    "Codex": "4",
+    "Clan": "1",
+    "Collection Catalog": "1"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 19",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 3",
+     "Northern Profound Art": "Tier 3",
+     "Toad Stance": "Tier 7"
+    },
+    "solitude": "Tier 290(God Realm Stage 6)",
+    "conquests": {
+     "Tower of Conquest": "Stage 17",
+     "Forge": "Stage 17",
+     "Mine": "Stage 17",
+     "Millennial Tree": "Stage 17",
+     "Training Sanctum": "Stage 17",
+     "Tower of Quintessence": "Stage 17",
+     "Tower of Victory": "Stage 16",
+     "Holy Shrine": "Stage 8",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Locked"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "244",
+     "secondary": "201",
+     "pvp": "226"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 3",
+     "Heavenly Worship": "Tier 3",
+     "One Earth": "Tier 3",
+     "United Protection": "Tier 2"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(41 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "21",
+     "Haryeon": "5",
+     "Yuwoon": "3",
+     "Gangrim": "7"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 19,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 3,
+     "Northern Profound Art": 3,
+     "Toad Stance": 7
+    },
+    "solitude": {
+     "tier": 290,
+     "realm": "God Realm",
+     "realm_stage": 6
+    },
+    "conquests": {
+     "Tower of Conquest": 17,
+     "Forge": 17,
+     "Mine": 17,
+     "Millennial Tree": 17,
+     "Training Sanctum": 17,
+     "Tower of Quintessence": 17,
+     "Tower of Victory": 16,
+     "Holy Shrine": 8,
+     "Portal": 10,
+     "Sanctuary of Hydra": null
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 244,
+     "secondary": 201,
+     "pvp": 226
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 3,
+     "Heavenly Worship": 3,
+     "One Earth": 3,
+     "United Protection": 2
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 41
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 21,
+     "Haryeon": 5,
+     "Yuwoon": 3,
+     "Gangrim": 7
+    }
+   },
+   "equip_fp": {
+    "Dragon Artifact": "0000610c69ec6fec7fb477a873fc0000696c6f6c7f6c7ffc7ffc7ffc00000000",
+    "Magic Stone": "0000200038543f567ffe3fd62fd450005ca87fe87ff87fe857a8000000000000",
+    "Spirit": "00006f687d6c7f7c7ffc7ffc7ffc000068006d207d6c7ffc7ffc7bec00000000",
+    "Mystical Piece": "0000696c6ffc7ffc7dfc60607d6cfffcfffcfffc60007c00fc00fc007c000000",
+    "Magical Soul Orb": "00003d68000052005eb40000000000006d6c7ffc7ffc7ffc7ffc7ffc7ffc0000",
+    "Ancient Treasure": "f8008000ec00efa46fec6fece96480008000c000c000c000c7f8c7f880000000"
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": null,
+    "diff_regions": [],
+    "power_by_set": {
+     "1": 384909,
+     "2": 384909
+    },
+    "note": "sample from hand-cropped screenshots: set 2 not pixel-aligned, so not compared"
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "images": {
+    "character": "images/2026-12-11_2307/sheikzadatv_character.png",
+    "equip": "images/2026-12-11_2307/sheikzadatv_equip.png",
+    "equip_set2": "images/2026-12-11_2307/sheikzadatv_equip_set2.png",
+    "train": "images/2026-12-11_2307/sheikzadatv_train.png"
+   }
+  }
+ ],
+ "main_class": null,
+ "class_switch": null,
+ "possible_leveling_alt": null,
+ "gear_anomaly": {
+  "flag": false,
+  "reasons": []
+ },
+ "changes": [],
+ "latest": {
+  "rank": 1,
+  "level": 135,
+  "power": 384909,
+  "class": null,
+  "clan": "Vikings",
+  "scanned_at": "2026-12-11T23:07:26-08:00"
+ }
+}

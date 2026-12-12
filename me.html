@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Character | AEGIS</title><meta name="theme-color" content="#0a0d14"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=1"><script src="common.js?v=1"></script></head>
+<body>
+<script>document.write(A.header('me'))</script>
+<main class="wrap" id="out"><p class="sub">Loading...</p></main>
+<script>document.write(A.footer())</script>
+<script>
+const ME = 'enzoya';
+(async () => {
+  const out = document.getElementById('out');
+  const idx = await A.loadIndex();
+  const scan = await A.loadScan(idx, A.qs('scan') || idx.latest);
+  if (!scan) { out.innerHTML = '<div class="card empty"><b>No scans yet</b></div>'; return; }
+  const P = scan.players;
+  const me = P.find(p => p.is_me) || P.find(p => (p.slug || '').toLowerCase() === ME);
+  const when = A.esc(A.fmtPT(scan.scanned_at));
+  if (!me) {
+    out.innerHTML = '<h1>My Character</h1><div class="card empty"><b>enzoya not in this scan yet</b>The scan from ' + when + ' has ' + P.length +
+      ' player' + (P.length === 1 ? '' : 's') + ' and does not include enzoya. Full scans always include enzoya, so this page fills in after the next full scan.<br><br>' +
+      '<a href="index.html">See the rankings</a> &middot; <a href="leaders.html">See server leaders</a></div>';
+    return;
+  }
+  const others = P.filter(p => p !== me);
+  const top10 = P.filter(p => A.isNum(p.rank) && p.rank <= 10 && p !== me);
+  const defs = A.statDefs(P).filter(d => d.group !== 'ranking');
+  const rows = defs.map(d => {
+    const mine = d.get(me);
+    const L = A.leaders(P, d, 1);
+    const best = L.rows.length ? L.rows[0].v : null;
+    const who = L.rows.map(x => x.p.name).join(', ');
+    const tv = top10.map(d.get).filter(A.isNum);
+    const avg = tv.length ? tv.reduce((a, b) => a + b, 0) / tv.length : null;
+    const gap = A.isNum(mine) && A.isNum(best) ? best - mine : null;
+    const pct = A.isNum(gap) && best ? Math.max(0, gap / best) : null;
+    return {d, mine, best, who, avg, n: tv.length, gap, pct};
+  }).filter(r => A.isNum(r.best));
+  rows.sort((a, b) => (b.pct ?? -1) - (a.pct ?? -1) || (b.gap ?? 0) - (a.gap ?? 0));
+  let hist = null; try { hist = await A.j('data/players/' + encodeURIComponent(me.slug) + '.json'); } catch (e) {}
+  const H = hist ? hist.history : [];
+  const pts = f => H.map(x => ({x: A.fmtDay(x.scanned_at), y: f(x)}));
+  const charts = H.length >= 2 ? [A.chart(pts(x => x.profile_power), {title: 'Power (profile)'}), A.chart(pts(x => x.rank), {title: 'Rank', lowBetter: true}), A.chart(pts(x => x.level), {title: 'Level'})].filter(Boolean).join('') : '';
+  const img = (hist && hist.images) || {};
+  out.innerHTML = '<h1>' + A.esc(me.name) + ' <span class="badge b-me">ME</span></h1><div class="sub">Rank #' + A.fmt(me.rank) + ' &middot; Scan ' + when + '</div>' +
+    '<div class="card"><h2>Where to improve</h2><p class="sub">Biggest gaps to the server high first. Top 10 avg uses ranks 1 to 10 that have the stat.</p><div class="tblwrap"><table class="cmp"><thead><tr><th>Stat</th><th class="num">Mine</th><th class="num">Server high</th><th class="num">Top 10 avg</th><th class="num">Gap</th></tr></thead><tbody>' +
+    rows.map(r => '<tr><td>' + A.esc(r.d.label) + '<div class="sub">' + A.esc(A.GLABEL[r.d.group] || '') + '</div></td><td class="num">' + A.fmt(r.mine) + '</td><td class="num" title="' + A.esc(r.who) + '">' + A.fmt(r.best) + '<div class="sub">' + A.esc(r.who) + '</div></td><td class="num">' + (A.isNum(r.avg) ? A.fmt(Math.round(r.avg * 10) / 10) : A.dash) + '</td><td class="num">' +
+      (A.isNum(r.gap) ? (r.gap > 0 ? '<span class="down">-' + A.fmt(r.gap) + '</span>' : '<span class="up">Top</span>') + '<div class="gapbar"><i style="width:' + Math.round((1 - (r.pct || 0)) * 100) + '%"></i></div>' : A.dash) + '</td></tr>').join('') +
+    '</tbody></table></div></div>' +
+    '<div class="card"><h2>Gear</h2><p class="sub">The scan exports gear as screenshots, not item levels, so gear is compared by picture for now.</p><div class="pics two">' +
+      (img.equip ? '<figure><img src="' + img.equip.path + '" data-zoom="' + img.equip.path + '" alt="My gear set 1"><figcaption><b>My set 1</b></figcaption></figure>' : '') +
+      (img.equip_set2 ? '<figure><img src="' + img.equip_set2.path + '" data-zoom="' + img.equip_set2.path + '" alt="My gear set 2"><figcaption><b>My set 2</b></figcaption></figure>' : '') + '</div></div>' +
+    '<div class="card"><h2>Progress</h2>' + (charts ? '<div class="charts">' + charts + '</div>' : '<p class="sub">Charts show up after 2 or more scans.</p>') + '</div>';
+  A.lightbox();
+})().catch(e => { document.getElementById('out').textContent = 'Could not load data: ' + e.message; console.error(e); });
+</script>
+</body></html>

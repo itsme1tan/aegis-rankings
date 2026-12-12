@@ -1,0 +1,42 @@
+{
+ "name": "Anom",
+ "key": "anom",
+ "slug": "anom",
+ "history": [
+  {
+   "scanned_at": "2026-12-11T23:14:44-08:00",
+   "scan_id": "2026-12-11_2307",
+   "rank": 4,
+   "level": null,
+   "power": 373410,
+   "class": null,
+   "clan": "Vikings",
+   "clan_position": null,
+   "alias": null,
+   "rankings": null,
+   "train": null,
+   "train_numeric": null,
+   "equip_fp": null,
+   "equip_sets": null,
+   "temp_items": null,
+   "suspect_temp_gear": null,
+   "images": {}
+  }
+ ],
+ "main_class": null,
+ "class_switch": null,
+ "possible_leveling_alt": null,
+ "gear_anomaly": {
+  "flag": false,
+  "reasons": []
+ },
+ "changes": [],
+ "latest": {
+  "rank": 4,
+  "level": null,
+  "power": 373410,
+  "class": null,
+  "clan": "Vikings",
+  "scanned_at": "2026-12-11T23:14:44-08:00"
+ }
+}

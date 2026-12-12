@@ -45,8 +45,8 @@ const A = (() => {
   // Power change vs previous scan, like for like (list vs list, else profile vs profile)
   function powerChange(p, prev) {
     if (prev) {
-      if (isNum(p.listPower) && isNum(prev.listPower)) return {d: p.listPower - prev.listPower, kind: 'list'};
       if (isNum(p.profilePower) && isNum(prev.profilePower)) return {d: p.profilePower - prev.profilePower, kind: 'profile'};
+      if (isNum(p.listPower) && isNum(prev.listPower)) return {d: p.listPower - prev.listPower, kind: 'list'};
       return null;
     }
     if (isNum(p.prev_power) && isNum(p.power)) return {d: p.power - p.prev_power, kind: 'export'};
@@ -197,8 +197,14 @@ const A = (() => {
   const vtxt = v => v === null || v === undefined || v === '' ? '&ndash;' : (typeof v === 'object' ?
     Object.entries(v).map(([k, x]) => esc(k) + ' ' + esc(x)).join(', ') : esc(v));
   const slotName = s => s ? String(s).replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase()) : '';
+  function pwLine(e) {
+    if (!isNum(e.old_power) && !isNum(e.new_power)) return '';
+    const d = isNum(e.old_power) && isNum(e.new_power) ? e.new_power - e.old_power : null;
+    return '<br><span class="sub">Item power ' + fmt(e.old_power) + ' &rarr; ' + fmt(e.new_power) + '</span>' +
+      (d !== null && d !== 0 ? ' <span class="' + (d > 0 ? 'up' : 'down') + '">(' + (d > 0 ? '+' : '') + d.toLocaleString('en-US') + ')</span>' : '');
+  }
   function cropFig(src, label) {
-    return '<figure>' + (src ? '<img src="' + esc(src) + '" data-zoom="' + esc(src) + '" alt="' + esc(label) + '" loading="lazy">' : '<div class="nocrop">No crop</div>') + '<figcaption>' + label + '</figcaption></figure>';
+    return '<figure>' + (src ? '<img src="' + esc(src) + '" data-zoom="' + esc(src) + '" alt="' + esc(label) + '">' : '<div class="nocrop">No crop</div>') + '<figcaption>' + label + '</figcaption></figure>';
   }
   function eventHTML(e, opts = {}) {
     const low = e.confidence === 'low';
@@ -210,7 +216,7 @@ const A = (() => {
     } else if (t === 'level') line = 'Level ' + vtxt(e.old) + ' &rarr; <b>' + vtxt(e.new) + '</b>';
     else if (t === 'class') line = 'Class ' + vtxt(e.old) + ' &rarr; <b>' + vtxt(e.new) + '</b>';
     else if (t === 'item_new') line = slotName(e.slot) + ': new item <b>' + vtxt(e.new) + '</b>';
-    else if (t === 'item_swap') line = slotName(e.slot) + ': ' + vtxt(e.old) + ' &rarr; <b>' + vtxt(e.new) + '</b>';
+    else if (t === 'item_swap') line = slotName(e.slot) + ': ' + vtxt(e.old) + ' &rarr; <b>' + vtxt(e.new) + '</b>' + pwLine(e);
     else if (t === 'enhance') line = slotName(e.slot) + ' ' + vtxt(e.item) + ': +' + vtxt(e.old) + ' &rarr; <b>+' + vtxt(e.new) + '</b>';
     else if (t === 'grade' || t === 'tier') line = slotName(e.slot) + ' ' + vtxt(e.item) + ': ' + (t === 'grade' ? 'grade' : 'tier') + ' ' + vtxt(e.old) + ' &rarr; <b>' + vtxt(e.new) + '</b>';
     else if (t === 'stats') line = slotName(e.slot) + ' ' + vtxt(e.item) + ': stats rerolled<br><span class="sub">Before: ' + vtxt(e.old) + '</span><br><span class="sub">After: ' + vtxt(e.new) + '</span>';

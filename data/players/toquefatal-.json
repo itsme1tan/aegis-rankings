@@ -5,8 +5,8 @@
   "ToqueFatalヅ"
  ],
  "is_me": false,
- "best_power": 286551,
- "best_power_at": "2026-12-12T04:44:38-08:00",
+ "best_power": 286735,
+ "best_power_at": "2026-12-12T13:39:50-08:00",
  "main_class": null,
  "class_switch": null,
  "possible_leveling_alt": null,
@@ -23,76 +23,76 @@
  "images": {
   "character": {
    "path": "img/toquefatal-/character.webp",
-   "scan_id": "2026-12-12",
+   "scan_id": "2026-12-12_1345",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/toquefatal-/equip.webp",
-   "scan_id": "2026-12-12",
+   "scan_id": "2026-12-12_1345",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/toquefatal-/equip_set2.webp",
-   "scan_id": "2026-12-12",
+   "scan_id": "2026-12-12_1345",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/toquefatal-/train.webp",
-   "scan_id": "2026-12-12",
+   "scan_id": "2026-12-12_1345",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/toquefatal-/items/armor_top-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_top-right": {
     "path": "img/toquefatal-/items/armor_top-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_mid-left": {
     "path": "img/toquefatal-/items/armor_mid-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_mid-right": {
     "path": "img/toquefatal-/items/armor_mid-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_bottom-left": {
     "path": "img/toquefatal-/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_bottom-right": {
     "path": "img/toquefatal-/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_top-left": {
     "path": "img/toquefatal-/items/accessories_top-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_top-right": {
     "path": "img/toquefatal-/items/accessories_top-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_mid-left": {
     "path": "img/toquefatal-/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_mid-right": {
     "path": "img/toquefatal-/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_bottom-left": {
     "path": "img/toquefatal-/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_bottom-right": {
     "path": "img/toquefatal-/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    }
   }
  },
@@ -282,6 +282,279 @@
    "list_power": 304705,
    "profile_power": 286551,
    "power": 286551,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Purple Lightning Ghastly Claws",
+     "enhance": 6,
+     "power": 9106
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Flashy Lighting Armor Bottoms",
+     "enhance": 6,
+     "power": 6363
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Fatal Tearer Knuckles",
+     "enhance": 7,
+     "power": 3259
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Thousand Souls Armor Gloves",
+     "enhance": 7,
+     "power": 3293
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Thousand Souls Armor Top",
+     "enhance": 8,
+     "power": 5233
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Thousand Souls Armor BootS",
+     "enhance": 8,
+     "power": 3899
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Spacetime Necklace",
+     "enhance": 8,
+     "power": 4834
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2091
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "power": 5778
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Crimson Bloom Medallion",
+     "enhance": 6,
+     "power": 1269
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Spacetime Ring",
+     "enhance": 7,
+     "power": 4340
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": null,
+     "power": 1348
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "level": 127,
+   "class": "Lionheart",
+   "main_class": null,
+   "class_switch": null,
+   "possible_leveling_alt": null,
+   "clan": "INVICTUS ツ",
+   "clan_position": "Elder",
+   "alias": "Elder",
+   "rankings": {
+    "Level": "11",
+    "Power Score": "11",
+    "Codex": "8",
+    "Clan": "4",
+    "Collection Catalog": "9"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 14",
+     "Muscle STR M.": "Tier 12",
+     "Nine Yin M.": "Tier 12",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 5",
+     "Northern Profound Art": "Tier 3",
+     "Toad Stance": "Tier 7"
+    },
+    "solitude": "Tier 192(Limbo Realm Stage 4)",
+    "conquests": {
+     "Tower of Conquest": "Stage 15",
+     "Forge": "Stage 13",
+     "Mine": "Stage 13",
+     "Millennial Tree": "Stage 15",
+     "Training Sanctum": "Stage 15",
+     "Tower of Quintessence": "Stage 14",
+     "Tower of Victory": "Stage 15",
+     "Holy Shrine": "Stage 8",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Locked"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "150",
+     "secondary": "142",
+     "pvp": "126"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 1",
+     "Heavenly Worship": "Tier 1",
+     "One Earth": "Tier 1",
+     "United Protection": "Tier 1"
+    },
+    "divine_chart": {
+     "Hwayang": "15",
+     "Haryeon": "18",
+     "Yuwoon": "20",
+     "Gangrim": "16"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "5 unlocked(1 5 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 14,
+     "Muscle STR M.": 12,
+     "Nine Yin M.": 12,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 5,
+     "Northern Profound Art": 3,
+     "Toad Stance": 7
+    },
+    "solitude": {
+     "tier": 192,
+     "realm": "Limbo Realm",
+     "realm_stage": 4
+    },
+    "conquests": {
+     "Tower of Conquest": 15,
+     "Forge": 13,
+     "Mine": 13,
+     "Millennial Tree": 15,
+     "Training Sanctum": 15,
+     "Tower of Quintessence": 14,
+     "Tower of Victory": 15,
+     "Holy Shrine": 8,
+     "Portal": 10,
+     "Sanctuary of Hydra": null
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 150,
+     "secondary": 142,
+     "pvp": 126
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 1,
+     "Heavenly Worship": 1,
+     "One Earth": 1,
+     "United Protection": 1
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 5,
+      "stats": null
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 15,
+     "Haryeon": 18,
+     "Yuwoon": 20,
+     "Gangrim": 16
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.05,
+     "Spirit": 0.08,
+     "Mystical Piece": 0.17,
+     "Magical Soul Orb": 0.12,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 6.11
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 286735,
+   "best_power_at": "2026-12-12T13:39:50-08:00",
+   "last_seen_rank": 11,
+   "last_seen_rank_date": "2026-12-12",
+   "page_power": {
+    "armor": 31153,
+    "accessories": 19660
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 2
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 2
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "scan_id": "2026-12-12_1345",
+   "scanned_at": "2026-12-12T13:45:14-08:00",
+   "read_at": "2026-12-12T13:39:50-08:00",
+   "list_power": 309221,
+   "profile_power": 286735,
+   "power": 286735,
    "items": [
     {
      "slot": "weapon",
@@ -337,7 +610,7 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 237,
+      "bright": 246,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -356,18 +629,18 @@
      "power_bonus": 2774,
      "item_type": "Lionheart Bottoms",
      "base_stats": {
-      "HP": "14,493",
       "PHYS DEF": "319",
       "PvP ATK DMG Boost": "21.6%",
       "EVA": "278",
-      "PvP DMG Reduction": "21.6%"
+      "PvP DMG Reduction": "21.6%",
+      "HP": "14,493"
      },
      "base_stats_num": {
-      "HP": 14493,
       "PHYS DEF": 319,
       "PvP ATK DMG Boost": 21.6,
       "EVA": 278,
-      "PvP DMG Reduction": 21.6
+      "PvP DMG Reduction": 21.6,
+      "HP": 14493
      },
      "additional": {
       "PvP ATK DMG Boost": "0.4%",
@@ -398,10 +671,9 @@
       "bright": 236,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
+      "waited_s": 0.15
      },
-     "crop": "items/toquefatal-_item_armor_top-right.png",
-     "rows_source": "label_strip_offline"
+     "crop": "items/toquefatal-_item_armor_top-right.png"
     },
     {
      "slot": "secondary_weapon",
@@ -455,7 +727,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.21
+      "waited_s": 0.15
      },
      "crop": "items/toquefatal-_item_armor_mid-left.png"
     },
@@ -471,16 +743,16 @@
      "power_bonus": 1578,
      "item_type": "Lionheart Gloves",
      "base_stats": {
-      "HP": "6,321",
       "Accuracy": "239",
       "Monster ATK DMG Boost": "69.8%",
-      "PvP ATK DMG Boost": "18.7%"
+      "PvP ATK DMG Boost": "18.7%",
+      "HP": "6,321"
      },
      "base_stats_num": {
-      "HP": 6321,
       "Accuracy": 239,
       "Monster ATK DMG Boost": 69.8,
-      "PvP ATK DMG Boost": 18.7
+      "PvP ATK DMG Boost": 18.7,
+      "HP": 6321
      },
      "additional": {
       "PvP DMG Reduction": "0.6%",
@@ -511,10 +783,9 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
+      "waited_s": 0.15
      },
-     "crop": "items/toquefatal-_item_armor_mid-right.png",
-     "rows_source": "label_strip_offline"
+     "crop": "items/toquefatal-_item_armor_mid-right.png"
     },
     {
      "slot": "top",
@@ -565,7 +836,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
+      "waited_s": 0.15
      },
      "crop": "items/toquefatal-_item_armor_bottom-left.png"
     },
@@ -581,16 +852,16 @@
      "power_bonus": 2044,
      "item_type": "Lionheart Boots",
      "base_stats": {
-      "HP": "6,820",
       "PHYS DEF": "291",
       "EVA": "258",
-      "All ATK DMG Boost": "18.5%"
+      "All ATK DMG Boost": "18.5%",
+      "HP": "6,820"
      },
      "base_stats_num": {
-      "HP": 6820,
       "PHYS DEF": 291,
       "EVA": 258,
-      "All ATK DMG Boost": 18.5
+      "All ATK DMG Boost": 18.5,
+      "HP": 6820
      },
      "additional": {
       "GJ CRIT DMG Reduction": "1.8%",
@@ -618,13 +889,12 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 254,
+      "bright": 251,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
+      "waited_s": 0.15
      },
-     "crop": "items/toquefatal-_item_armor_bottom-right.png",
-     "rows_source": "label_strip_offline"
+     "crop": "items/toquefatal-_item_armor_bottom-right.png"
     },
     {
      "slot": "necklace",
@@ -638,16 +908,16 @@
      "power_bonus": 2519,
      "item_type": "Common Necklace",
      "base_stats": {
-      "MP": "1,985",
       "PHYS ATK": "579",
       "CRIT": "479",
-      "Boss DMG Reduction": "75.3%"
+      "Boss DMG Reduction": "75.3%",
+      "MP": "1,985"
      },
      "base_stats_num": {
-      "MP": 1985,
       "PHYS ATK": 579,
       "CRIT": 479,
-      "Boss DMG Reduction": 75.3
+      "Boss DMG Reduction": 75.3,
+      "MP": 1985
      },
      "additional": {
       "CRIT ATK DMG Boost": "3.6%",
@@ -675,10 +945,9 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
-     "crop": "items/toquefatal-_item_accessories_top-left.png",
-     "rows_source": "label_strip_offline"
+     "crop": "items/toquefatal-_item_accessories_top-left.png"
     },
     {
      "slot": "earrings",
@@ -729,7 +998,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.23
+      "waited_s": 0.15
      },
      "crop": "items/toquefatal-_item_accessories_top-right.png"
     },
@@ -745,16 +1014,16 @@
      "power_bonus": 2752,
      "item_type": "Common Bracelet",
      "base_stats": {
-      "MP": "1,840",
       "Spell ATK": "536",
       "Spell DEF": "542",
-      "Bash ATK DMG Boost": "86.1%"
+      "Bash ATK DMG Boost": "86.1%",
+      "MP": "1,840"
      },
      "base_stats_num": {
-      "MP": 1840,
       "Spell ATK": 536,
       "Spell DEF": 542,
-      "Bash ATK DMG Boost": 86.1
+      "Bash ATK DMG Boost": 86.1,
+      "MP": 1840
      },
      "additional": {
       "CRIT ATK DMG Boost": "1.2%",
@@ -783,10 +1052,9 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.21
+      "waited_s": 0.16
      },
-     "crop": "items/toquefatal-_item_accessories_mid-left.png",
-     "rows_source": "label_strip_offline"
+     "crop": "items/toquefatal-_item_accessories_mid-left.png"
     },
     {
      "slot": "medallion",
@@ -837,7 +1105,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.21
+      "waited_s": 0.16
      },
      "crop": "items/toquefatal-_item_accessories_mid-right.png"
     },
@@ -893,7 +1161,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.21
+      "waited_s": 0.15
      },
      "crop": "items/toquefatal-_item_accessories_bottom-left.png"
     },
@@ -946,7 +1214,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.22
+      "waited_s": 0.15
      },
      "crop": "items/toquefatal-_item_accessories_bottom-right.png"
     }
@@ -1040,6 +1308,42 @@
    ]
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "from_scan": "2026-12-12",
+   "to_scan": "2026-12-12_1345",
+   "scanned_at": "2026-12-12T13:45:14-08:00",
+   "changes": [
+    {
+     "stat": "Best power",
+     "from": 286551,
+     "to": 286735,
+     "delta": 184,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 126,
+     "to": 127,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 304705,
+     "to": 309221,
+     "delta": 4516,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 286551,
+     "to": 286735,
+     "delta": 184,
+     "better": true
+    }
+   ]
+  }
+ ],
  "scanner_changes": []
 }

@@ -5,8 +5,8 @@
   "Slush"
  ],
  "is_me": false,
- "best_power": 331288,
- "best_power_at": "2026-12-12T04:44:20-08:00",
+ "best_power": 346576,
+ "best_power_at": "2026-12-12T13:37:14-08:00",
  "main_class": null,
  "class_switch": null,
  "possible_leveling_alt": null,
@@ -23,76 +23,76 @@
  "images": {
   "character": {
    "path": "img/slush/character.webp",
-   "scan_id": "2026-12-12",
+   "scan_id": "2026-12-12_1345",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/slush/equip.webp",
-   "scan_id": "2026-12-12",
+   "scan_id": "2026-12-12_1345",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/slush/equip_set2.webp",
-   "scan_id": "2026-12-12",
+   "scan_id": "2026-12-12_1345",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/slush/train.webp",
-   "scan_id": "2026-12-12",
+   "scan_id": "2026-12-12_1345",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/slush/items/armor_top-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_top-right": {
     "path": "img/slush/items/armor_top-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_mid-left": {
     "path": "img/slush/items/armor_mid-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_mid-right": {
     "path": "img/slush/items/armor_mid-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_bottom-left": {
     "path": "img/slush/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_bottom-right": {
     "path": "img/slush/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_top-left": {
     "path": "img/slush/items/accessories_top-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_top-right": {
     "path": "img/slush/items/accessories_top-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_mid-left": {
     "path": "img/slush/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_mid-right": {
     "path": "img/slush/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_bottom-left": {
     "path": "img/slush/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_bottom-right": {
     "path": "img/slush/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    }
   }
  },
@@ -281,6 +281,278 @@
    "list_power": 357939,
    "profile_power": 331288,
    "power": 331288,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Divine Blood Spectral Spirit Torch",
+     "enhance": 6,
+     "power": 5777
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Soulscatter Spirit Outfit Bottoms",
+     "enhance": 7,
+     "power": 5387
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Dragonslay Forbidden Tome",
+     "enhance": 7,
+     "power": 1912
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Soulscatter Spirit Outfit Gloves",
+     "enhance": 7,
+     "power": 3347
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Soulscatter Spirit Outfit TOP",
+     "enhance": 8,
+     "power": 5251
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Soulscatter Spirit Outfit BootS",
+     "enhance": 7,
+     "power": 3580
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Spacetime Necklace",
+     "enhance": 8,
+     "power": 4833
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2161
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 8,
+     "power": 6253
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": null,
+     "power": 1294
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "power": 5260
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": null,
+     "power": 1311
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "level": 136,
+   "class": "Darkist",
+   "main_class": null,
+   "class_switch": null,
+   "possible_leveling_alt": null,
+   "clan": "Vikings",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "1",
+    "Power Score": "6",
+    "Codex": "10",
+    "Clan": "1",
+    "Collection Catalog": "8"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 16",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 12",
+     "Violet Mist Art": "Tier 3",
+     "Northern Profound Art": "Tier 3",
+     "Toad Stance": "Tier 7"
+    },
+    "solitude": "Tier 232(Limbo Realm Stage 9)",
+    "conquests": {
+     "Tower of Conquest": "Stage 17",
+     "Forge": "Stage 15",
+     "Mine": "Stage 15",
+     "Millennial Tree": "Stage 16",
+     "Training Sanctum": "Stage 15",
+     "Tower of Quintessence": "Stage 16",
+     "Tower of Victory": "Stage 16",
+     "Holy Shrine": "Stage 11",
+     "Portal": "Stage 12",
+     "Sanctuary of Hydra": "Stage 1"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 2",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "160",
+     "secondary": "124",
+     "pvp": "147"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 2",
+     "Heavenly Worship": "Tier 2",
+     "One Earth": "Tier 2",
+     "United Protection": "Tier 2"
+    },
+    "divine_chart": {
+     "Hwayang": "27",
+     "Haryeon": "11",
+     "Yuwoon": "10",
+     "Gangrim": "10"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(24 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 16,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 12,
+     "Violet Mist Art": 3,
+     "Northern Profound Art": 3,
+     "Toad Stance": 7
+    },
+    "solitude": {
+     "tier": 232,
+     "realm": "Limbo Realm",
+     "realm_stage": 9
+    },
+    "conquests": {
+     "Tower of Conquest": 17,
+     "Forge": 15,
+     "Mine": 15,
+     "Millennial Tree": 16,
+     "Training Sanctum": 15,
+     "Tower of Quintessence": 16,
+     "Tower of Victory": 16,
+     "Holy Shrine": 11,
+     "Portal": 12,
+     "Sanctuary of Hydra": 1
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 2,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 160,
+     "secondary": 124,
+     "pvp": 147
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 2,
+     "Heavenly Worship": 2,
+     "One Earth": 2,
+     "United Protection": 2
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 24
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 27,
+     "Haryeon": 11,
+     "Yuwoon": 10,
+     "Gangrim": 10
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.03,
+     "Spirit": 0.49,
+     "Magical Soul Orb": 0.08,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 5.77
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 346576,
+   "best_power_at": "2026-12-12T13:37:14-08:00",
+   "last_seen_rank": 6,
+   "last_seen_rank_date": "2026-12-12",
+   "page_power": {
+    "armor": 25254,
+    "accessories": 21112
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 4
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "scan_id": "2026-12-12_1345",
+   "scanned_at": "2026-12-12T13:45:14-08:00",
+   "read_at": "2026-12-12T13:37:14-08:00",
+   "list_power": 358839,
+   "profile_power": 346576,
+   "power": 346576,
    "items": [
     {
      "slot": "weapon",
@@ -334,7 +606,7 @@
       "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/slush_item_armor_top-left.png"
     },
@@ -350,16 +622,16 @@
      "power_bonus": 2613,
      "item_type": "Darkist Bottoms",
      "base_stats": {
-      "HP": "12,648",
       "PHYS DEF": "270",
       "PvP ATK DMG Boost": "18.7%",
-      "EVA": "239"
+      "EVA": "239",
+      "HP": "12,648"
      },
      "base_stats_num": {
-      "HP": 12648,
       "PHYS DEF": 270,
       "PvP ATK DMG Boost": 18.7,
-      "EVA": 239
+      "EVA": 239,
+      "HP": 12648
      },
      "additional": {
       "Monster ATK DMG Boost": "0.5%",
@@ -387,10 +659,9 @@
       "bright": 253,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
+      "waited_s": 0.15
      },
-     "crop": "items/slush_item_armor_top-right.png",
-     "rows_source": "label_strip_offline"
+     "crop": "items/slush_item_armor_top-right.png"
     },
     {
      "slot": "secondary_weapon",
@@ -439,7 +710,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.23
+      "waited_s": 0.15
      },
      "crop": "items/slush_item_armor_mid-left.png"
     },
@@ -455,16 +726,16 @@
      "power_bonus": 1632,
      "item_type": "Darkist Gloves",
      "base_stats": {
-      "HP": "6,321",
       "Accuracy": "239",
       "Monster ATK DMG Boost": "69.8%",
-      "PvP ATK DMG Boost": "18.7%"
+      "PvP ATK DMG Boost": "18.7%",
+      "HP": "6,321"
      },
      "base_stats_num": {
-      "HP": 6321,
       "Accuracy": 239,
       "Monster ATK DMG Boost": 69.8,
-      "PvP ATK DMG Boost": 18.7
+      "PvP ATK DMG Boost": 18.7,
+      "HP": 6321
      },
      "additional": {
       "CRIT EVA": "12",
@@ -498,10 +769,9 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.23
+      "waited_s": 0.16
      },
-     "crop": "items/slush_item_armor_mid-right.png",
-     "rows_source": "label_strip_offline"
+     "crop": "items/slush_item_armor_mid-right.png"
     },
     {
      "slot": "top",
@@ -555,7 +825,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.23
+      "waited_s": 0.15
      },
      "crop": "items/slush_item_armor_bottom-left.png"
     },
@@ -571,16 +841,16 @@
      "power_bonus": 1725,
      "item_type": "Darkist Boots",
      "base_stats": {
-      "HP": "6,321",
       "PHYS DEF": "270",
       "EVA": "239",
-      "All ATK DMG Boost": "17.1%"
+      "All ATK DMG Boost": "17.1%",
+      "HP": "6,321"
      },
      "base_stats_num": {
-      "HP": 6321,
       "PHYS DEF": 270,
       "EVA": 239,
-      "All ATK DMG Boost": 17.1
+      "All ATK DMG Boost": 17.1,
+      "HP": 6321
      },
      "additional": {
       "GJ CRIT DMG Reduction": "3.6%",
@@ -608,13 +878,12 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 255,
+      "bright": 247,
       "settled": true,
       "reread": false,
-      "waited_s": 0.23
+      "waited_s": 0.15
      },
-     "crop": "items/slush_item_armor_bottom-right.png",
-     "rows_source": "label_strip_offline"
+     "crop": "items/slush_item_armor_bottom-right.png"
     },
     {
      "slot": "necklace",
@@ -628,16 +897,16 @@
      "power_bonus": 2518,
      "item_type": "Common Necklace",
      "base_stats": {
-      "MP": "1,985",
       "PHYS ATK": "579",
       "CRIT": "479",
-      "Boss DMG Reduction": "75.3%"
+      "Boss DMG Reduction": "75.3%",
+      "MP": "1,985"
      },
      "base_stats_num": {
-      "MP": 1985,
       "PHYS ATK": 579,
       "CRIT": 479,
-      "Boss DMG Reduction": 75.3
+      "Boss DMG Reduction": 75.3,
+      "MP": 1985
      },
      "additional": {
       "Boss ATK DMG Boost": "0.6%",
@@ -670,8 +939,7 @@
       "reread": false,
       "waited_s": 0.15
      },
-     "crop": "items/slush_item_accessories_top-left.png",
-     "rows_source": "label_strip_offline"
+     "crop": "items/slush_item_accessories_top-left.png"
     },
     {
      "slot": "earrings",
@@ -722,7 +990,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
+      "waited_s": 0.15
      },
      "crop": "items/slush_item_accessories_top-right.png"
     },
@@ -738,16 +1006,16 @@
      "power_bonus": 3227,
      "item_type": "Common Bracelet",
      "base_stats": {
-      "MP": "1,985",
       "Spell ATK": "579",
       "Spell DEF": "585",
-      "Bash ATK DMG Boost": "92.9%"
+      "Bash ATK DMG Boost": "92.9%",
+      "MP": "1,985"
      },
      "base_stats_num": {
-      "MP": 1985,
       "Spell ATK": 579,
       "Spell DEF": 585,
-      "Bash ATK DMG Boost": 92.9
+      "Bash ATK DMG Boost": 92.9,
+      "MP": 1985
      },
      "additional": {
       "Bash DMG Reduction": "1.6%",
@@ -773,10 +1041,9 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
+      "waited_s": 0.15
      },
-     "crop": "items/slush_item_accessories_mid-left.png",
-     "rows_source": "label_strip_offline"
+     "crop": "items/slush_item_accessories_mid-left.png"
     },
     {
      "slot": "medallion",
@@ -827,7 +1094,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.23
+      "waited_s": 0.15
      },
      "crop": "items/slush_item_accessories_mid-right.png"
     },
@@ -885,7 +1152,7 @@
       "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
+      "waited_s": 0.15
      },
      "crop": "items/slush_item_accessories_bottom-left.png"
     },
@@ -940,7 +1207,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.23
+      "waited_s": 0.15
      },
      "crop": "items/slush_item_accessories_bottom-right.png"
     }
@@ -1034,6 +1301,42 @@
    ]
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "from_scan": "2026-12-12",
+   "to_scan": "2026-12-12_1345",
+   "scanned_at": "2026-12-12T13:45:14-08:00",
+   "changes": [
+    {
+     "stat": "Best power",
+     "from": 331288,
+     "to": 346576,
+     "delta": 15288,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 135,
+     "to": 136,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 357939,
+     "to": 358839,
+     "delta": 900,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 331288,
+     "to": 346576,
+     "delta": 15288,
+     "better": true
+    }
+   ]
+  }
+ ],
  "scanner_changes": []
 }

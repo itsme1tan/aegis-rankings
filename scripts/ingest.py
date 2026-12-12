@@ -58,7 +58,17 @@ def slugify(name, given=None, rank=None):
 
 def scan_id_for(folder, export):
     base = os.path.basename(os.path.normpath(folder))
-    if re.fullmatch(r'\d{4}-\d{2}-\d{2}(_\d{4})?', base):
+    if re.fullmatch(r'\d{4}-\d{2}-\d{2}_\d{4}', base):
+        return base
+    if re.fullmatch(r'\d{4}-\d{2}-\d{2}', base):
+        # Same day, later export: keep the earlier scan of that day and store this one as <day>_<HHMM>.
+        prev = load(os.path.join(SCANS, base + '.json'))
+        ts = export.get('scanned_at')
+        if prev and ts and prev.get('scanned_at') != ts:
+            for f in glob.glob(os.path.join(SCANS, base + '_*.json')):
+                if (load(f) or {}).get('scanned_at') == ts:
+                    return os.path.basename(f)[:-5]
+            return datetime.fromisoformat(ts).strftime('%Y-%m-%d_%H%M')
         return base
     ts = export.get('scanned_at')
     if ts:
@@ -435,7 +445,7 @@ def rebuild():
     save(IMG_INDEX, img_index)
     if os.path.isdir(IMG):
         for d in os.listdir(IMG):
-            if d not in people:
+            if d not in people and not d.startswith('_'):
                 shutil.rmtree(os.path.join(IMG, d), ignore_errors=True)
     print(f'rebuilt: {len(scans)} scans, {len(people)} players')
 

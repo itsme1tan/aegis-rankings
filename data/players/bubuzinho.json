@@ -5,8 +5,8 @@
   "BuBuZiNhO"
  ],
  "is_me": false,
- "best_power": 296460,
- "best_power_at": "2026-12-12T04:10:31-08:00",
+ "best_power": 296830,
+ "best_power_at": "2026-12-12T13:41:32-08:00",
  "main_class": null,
  "class_switch": null,
  "possible_leveling_alt": null,
@@ -23,76 +23,76 @@
  "images": {
   "character": {
    "path": "img/bubuzinho/character.webp",
-   "scan_id": "2026-12-12",
+   "scan_id": "2026-12-12_1345",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/bubuzinho/equip.webp",
-   "scan_id": "2026-12-12",
+   "scan_id": "2026-12-12_1345",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/bubuzinho/equip_set2.webp",
-   "scan_id": "2026-12-12",
+   "scan_id": "2026-12-12_1345",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/bubuzinho/train.webp",
-   "scan_id": "2026-12-12",
+   "scan_id": "2026-12-12_1345",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/bubuzinho/items/armor_top-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_top-right": {
     "path": "img/bubuzinho/items/armor_top-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_mid-left": {
     "path": "img/bubuzinho/items/armor_mid-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_mid-right": {
     "path": "img/bubuzinho/items/armor_mid-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_bottom-left": {
     "path": "img/bubuzinho/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_bottom-right": {
     "path": "img/bubuzinho/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_top-left": {
     "path": "img/bubuzinho/items/accessories_top-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_top-right": {
     "path": "img/bubuzinho/items/accessories_top-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_mid-left": {
     "path": "img/bubuzinho/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_mid-right": {
     "path": "img/bubuzinho/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_bottom-left": {
     "path": "img/bubuzinho/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_bottom-right": {
     "path": "img/bubuzinho/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    }
   }
  },
@@ -279,6 +279,279 @@
    "list_power": 305360,
    "profile_power": 296460,
    "power": 296460,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Demonic Dragon",
+     "enhance": null,
+     "power": 4992
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Spirit Suppression Martial Uniform Bottom",
+     "enhance": 7,
+     "power": 5347
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Two Moons Quiver",
+     "enhance": 7,
+     "power": 2049
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Spirit Suppression Martial Uniform Gloves",
+     "enhance": 7,
+     "power": 3342
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Spirit Suppression Martial Uniform Top",
+     "enhance": 7,
+     "power": 4961
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Spirit Suppression Martial Uniform Shoes",
+     "enhance": 7,
+     "power": 3649
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 5,
+     "power": 5155
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2138
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "power": 5913
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": null,
+     "power": 1352
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Spacetime Ring",
+     "enhance": 7,
+     "power": 4332
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": 7,
+     "power": 1455
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "level": 128,
+   "class": "Arbalist",
+   "main_class": null,
+   "class_switch": null,
+   "possible_leveling_alt": null,
+   "clan": "INVICTUS ツ",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "10",
+    "Power Score": "14",
+    "Codex": "14",
+    "Clan": "4",
+    "Collection Catalog": "7"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 14",
+     "Muscle STR M.": "Tier 12",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 1",
+     "Northern Profound Art": "Tier 1",
+     "Toad Stance": "Tier 7"
+    },
+    "solitude": "Tier 184(Limbo Realm Stage 3)",
+    "conquests": {
+     "Tower of Conquest": "Stage 15",
+     "Forge": "Stage 13",
+     "Mine": "Stage 13",
+     "Millennial Tree": "Stage 14",
+     "Training Sanctum": "Stage 14",
+     "Tower of Quintessence": "Stage 14",
+     "Tower of Victory": "Stage 14",
+     "Holy Shrine": "Stage 8",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Locked"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "145",
+     "secondary": "117",
+     "pvp": "146"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 2",
+     "Heavenly Worship": "Tier 2",
+     "One Earth": "Tier 2",
+     "United Protection": "Tier 2"
+    },
+    "divine_chart": {
+     "Hwayang": "19",
+     "Haryeon": "7",
+     "Yuwoon": "9",
+     "Gangrim": null
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(27 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 14,
+     "Muscle STR M.": 12,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 1,
+     "Northern Profound Art": 1,
+     "Toad Stance": 7
+    },
+    "solitude": {
+     "tier": 184,
+     "realm": "Limbo Realm",
+     "realm_stage": 3
+    },
+    "conquests": {
+     "Tower of Conquest": 15,
+     "Forge": 13,
+     "Mine": 13,
+     "Millennial Tree": 14,
+     "Training Sanctum": 14,
+     "Tower of Quintessence": 14,
+     "Tower of Victory": 14,
+     "Holy Shrine": 8,
+     "Portal": 10,
+     "Sanctuary of Hydra": null
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 145,
+     "secondary": 117,
+     "pvp": 146
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 2,
+     "Heavenly Worship": 2,
+     "One Earth": 2,
+     "United Protection": 2
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 27
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 19,
+     "Haryeon": 7,
+     "Yuwoon": 9,
+     "Gangrim": null
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.02,
+     "Spirit": 0.06,
+     "Mystical Piece": 0.04,
+     "Magical Soul Orb": 0.09,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 3.82
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 296830,
+   "best_power_at": "2026-12-12T13:41:32-08:00",
+   "last_seen_rank": 14,
+   "last_seen_rank_date": "2026-12-12",
+   "page_power": {
+    "armor": 24340,
+    "accessories": 20345
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "scan_id": "2026-12-12_1345",
+   "scanned_at": "2026-12-12T13:45:14-08:00",
+   "read_at": "2026-12-12T13:41:32-08:00",
+   "list_power": 296644,
+   "profile_power": 296830,
+   "power": 296830,
    "items": [
     {
      "slot": "weapon",
@@ -326,15 +599,15 @@
      "power_conf": 0.8,
      "idx": 1,
      "page": 1,
+     "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 253,
+      "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
-     "crop": "items/bubuzinho_item_armor_top-left.png",
-     "page_name": "armor"
+     "crop": "items/bubuzinho_item_armor_top-left.png"
     },
     {
      "slot": "bottoms",
@@ -348,16 +621,16 @@
      "power_bonus": 2573,
      "item_type": "Arbalist Bottoms",
      "base_stats": {
-      "HP": "12,648",
       "PHYS DEF": "270",
       "PvP ATK DMG Boost": "18.7%",
-      "EVA": "239"
+      "EVA": "239",
+      "HP": "12,648"
      },
      "base_stats_num": {
-      "HP": 12648,
       "PHYS DEF": 270,
       "PvP ATK DMG Boost": 18.7,
-      "EVA": 239
+      "EVA": 239,
+      "HP": 12648
      },
      "additional": {
       "Silence Success Boost": "4.5%",
@@ -382,16 +655,15 @@
      "power_conf": 0.8,
      "idx": 2,
      "page": 1,
+     "page_name": "armor",
      "pos": "top-right",
      "read_quality": {
       "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
+      "waited_s": 0.15
      },
-     "crop": "items/bubuzinho_item_armor_top-right.png",
-     "rows_source": "label_strip_offline",
-     "page_name": "armor"
+     "crop": "items/bubuzinho_item_armor_top-right.png"
     },
     {
      "slot": "secondary_weapon",
@@ -434,15 +706,15 @@
      "power_conf": 0.8,
      "idx": 3,
      "page": 1,
+     "page_name": "armor",
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.21
+      "waited_s": 0.15
      },
-     "crop": "items/bubuzinho_item_armor_mid-left.png",
-     "page_name": "armor"
+     "crop": "items/bubuzinho_item_armor_mid-left.png"
     },
     {
      "slot": "gloves",
@@ -456,16 +728,16 @@
      "power_bonus": 1627,
      "item_type": "Arbalist Gloves",
      "base_stats": {
-      "HP": "6,321",
       "Accuracy": "239",
       "Monster ATK DMG Boost": "69.8%",
-      "PvP ATK DMG Boost": "18.7%"
+      "PvP ATK DMG Boost": "18.7%",
+      "HP": "6,321"
      },
      "base_stats_num": {
-      "HP": 6321,
       "Accuracy": 239,
       "Monster ATK DMG Boost": 69.8,
-      "PvP ATK DMG Boost": 18.7
+      "PvP ATK DMG Boost": 18.7,
+      "HP": 6321
      },
      "additional": {
       "Bash DMG Reduction": "4.8%",
@@ -490,16 +762,15 @@
      "power_conf": 0.8,
      "idx": 4,
      "page": 1,
+     "page_name": "armor",
      "pos": "mid-right",
      "read_quality": {
-      "bright": 250,
+      "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.21
+      "waited_s": 0.15
      },
-     "crop": "items/bubuzinho_item_armor_mid-right.png",
-     "rows_source": "label_strip_offline",
-     "page_name": "armor"
+     "crop": "items/bubuzinho_item_armor_mid-right.png"
     },
     {
      "slot": "top",
@@ -550,15 +821,15 @@
      "power_conf": 0.8,
      "idx": 5,
      "page": 1,
+     "page_name": "armor",
      "pos": "bottom-left",
      "read_quality": {
       "bright": 253,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
+      "waited_s": 0.15
      },
-     "crop": "items/bubuzinho_item_armor_bottom-left.png",
-     "page_name": "armor"
+     "crop": "items/bubuzinho_item_armor_bottom-left.png"
     },
     {
      "slot": "boots",
@@ -572,16 +843,16 @@
      "power_bonus": 1794,
      "item_type": "Arbalist Boots",
      "base_stats": {
-      "HP": "6,321",
       "PHYS DEF": "270",
       "EVA": "239",
-      "All ATK DMG Boost": "17.1%"
+      "All ATK DMG Boost": "17.1%",
+      "HP": "6,321"
      },
      "base_stats_num": {
-      "HP": 6321,
       "PHYS DEF": 270,
       "EVA": 239,
-      "All ATK DMG Boost": 17.1
+      "All ATK DMG Boost": 17.1,
+      "HP": 6321
      },
      "additional": {
       "Skill DMG Reduction": "0.7%",
@@ -600,16 +871,15 @@
      "power_conf": 0.8,
      "idx": 6,
      "page": 1,
+     "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 246,
+      "bright": 243,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
+      "waited_s": 0.15
      },
-     "crop": "items/bubuzinho_item_armor_bottom-right.png",
-     "rows_source": "label_strip_offline",
-     "page_name": "armor"
+     "crop": "items/bubuzinho_item_armor_bottom-right.png"
     },
     {
      "slot": "necklace",
@@ -659,15 +929,15 @@
      "power_conf": 0.82,
      "idx": 1,
      "page": 2,
+     "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 246,
+      "bright": 249,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
-     "crop": "items/bubuzinho_item_accessory_top-left.png",
-     "page_name": "accessories"
+     "crop": "items/bubuzinho_item_accessories_top-left.png"
     },
     {
      "slot": "earrings",
@@ -709,15 +979,15 @@
      "power_conf": 0.8,
      "idx": 2,
      "page": 2,
+     "page_name": "accessories",
      "pos": "top-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.23
+      "waited_s": 0.15
      },
-     "crop": "items/bubuzinho_item_accessory_top-right.png",
-     "page_name": "accessories"
+     "crop": "items/bubuzinho_item_accessories_top-right.png"
     },
     {
      "slot": "bracelet",
@@ -760,18 +1030,18 @@
      "primal_force_header": false,
      "more_below": false,
      "power_conf": 0.8,
+     "grade_source": "title_color",
      "idx": 3,
      "page": 2,
+     "page_name": "accessories",
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.21
+      "waited_s": 0.15
      },
-     "crop": "items/bubuzinho_item_accessory_mid-left.png",
-     "grade_source": "title_color",
-     "page_name": "accessories"
+     "crop": "items/bubuzinho_item_accessories_mid-left.png"
     },
     {
      "slot": "medallion",
@@ -816,15 +1086,15 @@
      "power_conf": 0.8,
      "idx": 4,
      "page": 2,
+     "page_name": "accessories",
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.22
+      "waited_s": 0.15
      },
-     "crop": "items/bubuzinho_item_accessory_mid-right.png",
-     "page_name": "accessories"
+     "crop": "items/bubuzinho_item_accessories_mid-right.png"
     },
     {
      "slot": "ring",
@@ -875,15 +1145,15 @@
      "power_conf": 0.8,
      "idx": 5,
      "page": 2,
+     "page_name": "accessories",
      "pos": "bottom-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.23
+      "waited_s": 0.15
      },
-     "crop": "items/bubuzinho_item_accessory_bottom-left.png",
-     "page_name": "accessories"
+     "crop": "items/bubuzinho_item_accessories_bottom-left.png"
     },
     {
      "slot": "charm",
@@ -926,15 +1196,15 @@
      "power_conf": 0.89,
      "idx": 6,
      "page": 2,
+     "page_name": "accessories",
      "pos": "bottom-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
+      "waited_s": 0.15
      },
-     "crop": "items/bubuzinho_item_accessory_bottom-right.png",
-     "page_name": "accessories"
+     "crop": "items/bubuzinho_item_accessories_bottom-right.png"
     }
    ],
    "items_deduped": 0,
@@ -1026,6 +1296,42 @@
    ]
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "from_scan": "2026-12-12",
+   "to_scan": "2026-12-12_1345",
+   "scanned_at": "2026-12-12T13:45:14-08:00",
+   "changes": [
+    {
+     "stat": "Best power",
+     "from": 296460,
+     "to": 296830,
+     "delta": 370,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 126,
+     "to": 128,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 305360,
+     "to": 296644,
+     "delta": -8716,
+     "better": false
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 296460,
+     "to": 296830,
+     "delta": 370,
+     "better": true
+    }
+   ]
+  }
+ ],
  "scanner_changes": []
 }

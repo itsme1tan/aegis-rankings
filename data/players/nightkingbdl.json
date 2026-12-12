@@ -5,8 +5,8 @@
   "NightKingBDL"
  ],
  "is_me": false,
- "best_power": 264768,
- "best_power_at": "2026-12-12T04:44:57-08:00",
+ "best_power": 290610,
+ "best_power_at": "2026-12-12T13:42:30-08:00",
  "main_class": null,
  "class_switch": null,
  "possible_leveling_alt": null,
@@ -23,76 +23,76 @@
  "images": {
   "character": {
    "path": "img/nightkingbdl/character.webp",
-   "scan_id": "2026-12-12",
+   "scan_id": "2026-12-12_1345",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/nightkingbdl/equip.webp",
-   "scan_id": "2026-12-12",
+   "scan_id": "2026-12-12_1345",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/nightkingbdl/equip_set2.webp",
-   "scan_id": "2026-12-12",
+   "scan_id": "2026-12-12_1345",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/nightkingbdl/train.webp",
-   "scan_id": "2026-12-12",
+   "scan_id": "2026-12-12_1345",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/nightkingbdl/items/armor_top-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_top-right": {
     "path": "img/nightkingbdl/items/armor_top-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_mid-left": {
     "path": "img/nightkingbdl/items/armor_mid-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_mid-right": {
     "path": "img/nightkingbdl/items/armor_mid-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_bottom-left": {
     "path": "img/nightkingbdl/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "armor_bottom-right": {
     "path": "img/nightkingbdl/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_top-left": {
     "path": "img/nightkingbdl/items/accessories_top-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_top-right": {
     "path": "img/nightkingbdl/items/accessories_top-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_mid-left": {
     "path": "img/nightkingbdl/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_mid-right": {
     "path": "img/nightkingbdl/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_bottom-left": {
     "path": "img/nightkingbdl/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    },
    "accessories_bottom-right": {
     "path": "img/nightkingbdl/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-12"
+    "scan_id": "2026-12-12_1345"
    }
   }
  },
@@ -282,6 +282,279 @@
    "list_power": 284780,
    "profile_power": 264768,
    "power": 264768,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Divine Blood Spectral Spirit Torch",
+     "enhance": 7,
+     "power": 5900
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Soulscatter Spirit Outfit Bottoms",
+     "enhance": 7,
+     "power": 5319
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Dragonslay Forbidden Tome",
+     "enhance": 7,
+     "power": 1947
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Soulscatter Spirit Outfit Gloves",
+     "enhance": 7,
+     "power": 3343
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Soulscatter Spirit Outfit TOP",
+     "enhance": 8,
+     "power": 5265
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Skyearth Sage Outfit BootS",
+     "enhance": 5,
+     "power": 4117
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "power": 5644
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2096
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "power": 5828
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": null,
+     "power": 1290
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Spacetime Ring",
+     "enhance": 8,
+     "power": 4735
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": 7,
+     "power": 1434
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "level": 125,
+   "class": "Darkist",
+   "main_class": null,
+   "class_switch": null,
+   "possible_leveling_alt": null,
+   "clan": "BADALHOKAS",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "12",
+    "Power Score": "16",
+    "Codex": "27",
+    "Clan": "2",
+    "Collection Catalog": "19"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 15",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 12",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 2",
+     "Northern Profound Art": "Tier 2",
+     "Toad Stance": "Tier 6"
+    },
+    "solitude": "Tier 208(Limbo Realm Stage 6)",
+    "conquests": {
+     "Tower of Conquest": "Stage 15",
+     "Forge": "Stage 15",
+     "Mine": "Stage 15",
+     "Millennial Tree": "Stage 15",
+     "Training Sanctum": "Stage 15",
+     "Tower of Quintessence": "Stage 14",
+     "Tower of Victory": "Stage 14",
+     "Holy Shrine": "Stage 11",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Stage 4"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "120",
+     "secondary": "87",
+     "pvp": "109"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 2",
+     "Heavenly Worship": "Tier 2",
+     "One Earth": "Tier 2",
+     "United Protection": "Tier 2"
+    },
+    "divine_chart": {
+     "Hwayang": "32",
+     "Haryeon": "5",
+     "Yuwoon": "19",
+     "Gangrim": "8"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(27 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 15,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 12,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 2,
+     "Northern Profound Art": 2,
+     "Toad Stance": 6
+    },
+    "solitude": {
+     "tier": 208,
+     "realm": "Limbo Realm",
+     "realm_stage": 6
+    },
+    "conquests": {
+     "Tower of Conquest": 15,
+     "Forge": 15,
+     "Mine": 15,
+     "Millennial Tree": 15,
+     "Training Sanctum": 15,
+     "Tower of Quintessence": 14,
+     "Tower of Victory": 14,
+     "Holy Shrine": 11,
+     "Portal": 10,
+     "Sanctuary of Hydra": 4
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 120,
+     "secondary": 87,
+     "pvp": 109
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 2,
+     "Heavenly Worship": 2,
+     "One Earth": 2,
+     "United Protection": 2
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 27
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 32,
+     "Haryeon": 5,
+     "Yuwoon": 19,
+     "Gangrim": 8
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.07,
+     "Spirit": 0.04,
+     "Mystical Piece": 0.12,
+     "Magical Soul Orb": 0.15,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 4.44
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 290610,
+   "best_power_at": "2026-12-12T13:42:30-08:00",
+   "last_seen_rank": 16,
+   "last_seen_rank_date": "2026-12-12",
+   "page_power": {
+    "armor": 25891,
+    "accessories": 21027
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 3
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "scan_id": "2026-12-12_1345",
+   "scanned_at": "2026-12-12T13:45:14-08:00",
+   "read_at": "2026-12-12T13:42:30-08:00",
+   "list_power": 291506,
+   "profile_power": 290610,
+   "power": 290610,
    "items": [
     {
      "slot": "weapon",
@@ -332,10 +605,10 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 250,
+      "bright": 251,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.15
      },
      "crop": "items/nightkingbdl_item_armor_top-left.png"
     },
@@ -351,16 +624,16 @@
      "power_bonus": 2545,
      "item_type": "Darkist Bottoms",
      "base_stats": {
-      "HP": "12,648",
       "PHYS DEF": "270",
       "PvP ATK DMG Boost": "18.7%",
-      "EVA": "239"
+      "EVA": "239",
+      "HP": "12,648"
      },
      "base_stats_num": {
-      "HP": 12648,
       "PHYS DEF": 270,
       "PvP ATK DMG Boost": 18.7,
-      "EVA": 239
+      "EVA": 239,
+      "HP": 12648
      },
      "additional": {
       "Bash ATK DMG Boost": "1.6%",
@@ -388,13 +661,12 @@
      "page_name": "armor",
      "pos": "top-right",
      "read_quality": {
-      "bright": 255,
+      "bright": 254,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
+      "waited_s": 0.16
      },
-     "crop": "items/nightkingbdl_item_armor_top-right.png",
-     "rows_source": "label_strip_offline"
+     "crop": "items/nightkingbdl_item_armor_top-right.png"
     },
     {
      "slot": "secondary_weapon",
@@ -443,7 +715,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.23
+      "waited_s": 0.15
      },
      "crop": "items/nightkingbdl_item_armor_mid-left.png"
     },
@@ -459,16 +731,16 @@
      "power_bonus": 1628,
      "item_type": "Darkist Gloves",
      "base_stats": {
-      "HP": "6,321",
       "Accuracy": "239",
       "Monster ATK DMG Boost": "69.8%",
-      "PvP ATK DMG Boost": "18.7%"
+      "PvP ATK DMG Boost": "18.7%",
+      "HP": "6,321"
      },
      "base_stats_num": {
-      "HP": 6321,
       "Accuracy": 239,
       "Monster ATK DMG Boost": 69.8,
-      "PvP ATK DMG Boost": 18.7
+      "PvP ATK DMG Boost": 18.7,
+      "HP": 6321
      },
      "additional": {
       "Bash ATK DMG Boost": "4.8%",
@@ -499,13 +771,12 @@
      "page_name": "armor",
      "pos": "mid-right",
      "read_quality": {
-      "bright": 255,
+      "bright": 254,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
+      "waited_s": 0.15
      },
-     "crop": "items/nightkingbdl_item_armor_mid-right.png",
-     "rows_source": "label_strip_offline"
+     "crop": "items/nightkingbdl_item_armor_mid-right.png"
     },
     {
      "slot": "top",
@@ -556,7 +827,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
+      "waited_s": 0.16
      },
      "crop": "items/nightkingbdl_item_armor_bottom-left.png"
     },
@@ -572,18 +843,18 @@
      "power_bonus": 1582,
      "item_type": "Darkist Boots",
      "base_stats": {
-      "HP": "6,625",
       "PHYS DEF": "291",
       "EVA": "254",
       "All ATK DMG Boost": "17.3%",
-      "All DMG Reduction": "17.3%"
+      "All DMG Reduction": "17.3%",
+      "HP": "6,625"
      },
      "base_stats_num": {
-      "HP": 6625,
       "PHYS DEF": 291,
       "EVA": 254,
       "All ATK DMG Boost": 17.3,
-      "All DMG Reduction": 17.3
+      "All DMG Reduction": 17.3,
+      "HP": 6625
      },
      "additional": {
       "CRIT": "12",
@@ -614,13 +885,12 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 250,
+      "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
+      "waited_s": 0.16
      },
-     "crop": "items/nightkingbdl_item_armor_bottom-right.png",
-     "rows_source": "label_strip_offline"
+     "crop": "items/nightkingbdl_item_armor_bottom-right.png"
     },
     {
      "slot": "necklace",
@@ -630,22 +900,22 @@
      "bound": true,
      "tier": null,
      "power": 5644,
-     "power_base": null,
-     "power_bonus": null,
+     "power_base": 3196,
+     "power_bonus": 2448,
      "item_type": "Common Necklace",
      "base_stats": {
-      "MP": "2,149",
       "PHYS ATK": "599",
       "CRIT": "515",
       "Boss DMG Reduction": "81.8%",
-      "CRIT EVA": "515"
+      "CRIT EVA": "515",
+      "MP": "2,149"
      },
      "base_stats_num": {
-      "MP": 2149,
       "PHYS ATK": 599,
       "CRIT": 515,
       "Boss DMG Reduction": 81.8,
-      "CRIT EVA": 515
+      "CRIT EVA": 515,
+      "MP": 2149
      },
      "additional": {
       "Bash ATK DMG Boost": "4.8%",
@@ -667,19 +937,18 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "power_conf": 0.0,
+     "power_conf": 0.72,
      "idx": 1,
      "page": 2,
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 253,
+      "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
-     "crop": "items/nightkingbdl_item_accessories_top-left.png",
-     "rows_source": "label_strip_offline"
+     "crop": "items/nightkingbdl_item_accessories_top-left.png"
     },
     {
      "slot": "earrings",
@@ -736,7 +1005,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.23
+      "waited_s": 0.16
      },
      "crop": "items/nightkingbdl_item_accessories_top-right.png"
     },
@@ -752,16 +1021,16 @@
      "power_bonus": 2802,
      "item_type": "Common Bracelet",
      "base_stats": {
-      "MP": "1,840",
       "Spell ATK": "536",
       "Spell DEF": "542",
-      "Bash ATK DMG Boost": "86.1%"
+      "Bash ATK DMG Boost": "86.1%",
+      "MP": "1,840"
      },
      "base_stats_num": {
-      "MP": 1840,
       "Spell ATK": 536,
       "Spell DEF": 542,
-      "Bash ATK DMG Boost": 86.1
+      "Bash ATK DMG Boost": 86.1,
+      "MP": 1840
      },
      "additional": {
       "CRIT DMG Reduction": "1.2%",
@@ -796,10 +1065,9 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.21
+      "waited_s": 0.16
      },
-     "crop": "items/nightkingbdl_item_accessories_mid-left.png",
-     "rows_source": "label_strip_offline"
+     "crop": "items/nightkingbdl_item_accessories_mid-left.png"
     },
     {
      "slot": "medallion",
@@ -856,7 +1124,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.22
+      "waited_s": 0.15
      },
      "crop": "items/nightkingbdl_item_accessories_mid-right.png"
     },
@@ -912,7 +1180,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.21
+      "waited_s": 0.17
      },
      "crop": "items/nightkingbdl_item_accessories_bottom-left.png"
     },
@@ -969,7 +1237,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.23
+      "waited_s": 0.15
      },
      "crop": "items/nightkingbdl_item_accessories_bottom-right.png"
     }
@@ -1063,6 +1331,56 @@
    ]
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "from_scan": "2026-12-12",
+   "to_scan": "2026-12-12_1345",
+   "scanned_at": "2026-12-12T13:45:14-08:00",
+   "changes": [
+    {
+     "stat": "Best power",
+     "from": 264768,
+     "to": 290610,
+     "delta": 25842,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 124,
+     "to": 125,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 284780,
+     "to": 291506,
+     "delta": 6726,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 264768,
+     "to": 290610,
+     "delta": 25842,
+     "better": true
+    },
+    {
+     "stat": "Solitude: realm_stage",
+     "from": 3,
+     "to": 6,
+     "delta": 3,
+     "better": true
+    },
+    {
+     "stat": "Solitude: tier",
+     "from": 184,
+     "to": 208,
+     "delta": 24,
+     "better": true
+    }
+   ]
+  }
+ ],
  "scanner_changes": []
 }

@@ -1,0 +1,189 @@
+{
+ "server": "AEGIS",
+ "generated_at": "2026-12-12T04:42:34-08:00",
+ "scans": [
+  {
+   "id": "2026-12-11_2307",
+   "at": "2026-12-11T23:07:26-08:00",
+   "source": "seed",
+   "players": 3
+  },
+  {
+   "id": "2026-12-11_2334",
+   "at": "2026-12-11T23:34:00-08:00",
+   "source": "seed",
+   "players": 2
+  },
+  {
+   "id": "2026-12-12_0016",
+   "at": "2026-12-12T00:16:41-08:00",
+   "source": "seed",
+   "players": 4
+  },
+  {
+   "id": "2026-12-12_0044",
+   "at": "2026-12-12T00:44:04-08:00",
+   "source": "seed",
+   "players": 4
+  },
+  {
+   "id": "2026-12-12_0406",
+   "at": "2026-12-12T04:06:00-08:00",
+   "source": "seed",
+   "players": 20
+  }
+ ],
+ "players_tracked": 20,
+ "snapshots": 33,
+ "events": [
+  {
+   "id": "6a4a66ecbc26",
+   "player": "Anom",
+   "slug": "anom",
+   "ts": "2026-12-12T04:43:42-08:00",
+   "prev_ts": "2026-12-11T23:07:26-08:00",
+   "type": "power",
+   "confidence": "low",
+   "old": 373410,
+   "new": 362843,
+   "delta": -10567,
+   "pct": -2.83,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "47fa2bc45061",
+   "player": "Niel Cash",
+   "slug": "niel-cash",
+   "ts": "2026-12-12T04:43:22-08:00",
+   "prev_ts": "2026-12-12T00:46:01-08:00",
+   "type": "power",
+   "confidence": "low",
+   "old": 399020,
+   "new": 399204,
+   "delta": 184,
+   "pct": 0.05,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "4e87005c5bdd",
+   "player": "Niel Cash",
+   "slug": "niel-cash",
+   "ts": "2026-12-12T04:43:22-08:00",
+   "prev_ts": "2026-12-12T00:46:01-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 134,
+   "new": 135,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "45be2e5de112",
+   "player": "enzoya",
+   "slug": "enzoya",
+   "ts": "2026-12-12T04:12:17-08:00",
+   "prev_ts": "2026-12-12T00:46:22-08:00",
+   "type": "power",
+   "confidence": "low",
+   "old": 288365,
+   "new": 288549,
+   "delta": 184,
+   "pct": 0.06,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "1f3711ae8ffb",
+   "player": "enzoya",
+   "slug": "enzoya",
+   "ts": "2026-12-12T04:12:17-08:00",
+   "prev_ts": "2026-12-12T00:46:22-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 116,
+   "new": 117,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "06ea5db484d2",
+   "player": "enzoya",
+   "slug": "enzoya",
+   "ts": "2026-12-12T00:46:22-08:00",
+   "prev_ts": "2026-12-12T00:27:43-08:00",
+   "type": "power",
+   "confidence": "low",
+   "old": 288355,
+   "new": 288365,
+   "delta": 10,
+   "pct": 0.0,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "3d2aacb69f0b",
+   "player": "28383283",
+   "slug": "28383283",
+   "ts": "2026-12-12T00:45:46-08:00",
+   "prev_ts": "2026-12-12T00:27:21-08:00",
+   "type": "power",
+   "confidence": "low",
+   "old": 417607,
+   "new": 396446,
+   "delta": -21161,
+   "pct": -5.07,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "589832b4ba14",
+   "player": "Niel Cash",
+   "slug": "niel-cash",
+   "ts": "2026-12-12T00:27:40-08:00",
+   "prev_ts": "2026-12-11T23:07:26-08:00",
+   "type": "power",
+   "confidence": "low",
+   "old": 407070,
+   "new": 399020,
+   "delta": -8050,
+   "pct": -1.98,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "f3e0e457561c",
+   "player": "28383283",
+   "slug": "28383283",
+   "ts": "2026-12-12T00:27:21-08:00",
+   "prev_ts": "2026-12-11T23:34:41-08:00",
+   "type": "power",
+   "confidence": "low",
+   "old": 417437,
+   "new": 417607,
+   "delta": 170,
+   "pct": 0.04,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  }
+ ]
+}

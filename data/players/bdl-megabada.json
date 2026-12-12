@@ -5,6 +5,8 @@
   "BDL MegaBada"
  ],
  "is_me": false,
+ "best_power": 332605,
+ "best_power_at": "2026-12-12T04:10:12-08:00",
  "main_class": null,
  "class_switch": null,
  "possible_leveling_alt": null,
@@ -14,7 +16,7 @@
  },
  "class_history": [
   {
-   "class": "Warrior",
+   "class": "Arbalist",
    "scan_id": "2026-12-12"
   }
  ],
@@ -42,13 +44,63 @@
    "scan_id": "2026-12-12",
    "w": 625,
    "h": 1000
+  },
+  "items": {
+   "armor_top-left": {
+    "path": "img/bdl-megabada/items/armor_top-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_top-right": {
+    "path": "img/bdl-megabada/items/armor_top-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_mid-left": {
+    "path": "img/bdl-megabada/items/armor_mid-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_mid-right": {
+    "path": "img/bdl-megabada/items/armor_mid-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_bottom-left": {
+    "path": "img/bdl-megabada/items/armor_bottom-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_bottom-right": {
+    "path": "img/bdl-megabada/items/armor_bottom-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_top-left": {
+    "path": "img/bdl-megabada/items/accessories_top-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_top-right": {
+    "path": "img/bdl-megabada/items/accessories_top-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_mid-left": {
+    "path": "img/bdl-megabada/items/accessories_mid-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_mid-right": {
+    "path": "img/bdl-megabada/items/accessories_mid-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_bottom-left": {
+    "path": "img/bdl-megabada/items/accessories_bottom-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_bottom-right": {
+    "path": "img/bdl-megabada/items/accessories_bottom-right.webp",
+    "scan_id": "2026-12-12"
+   }
   }
  },
  "history": [
   {
    "rank": 8,
    "level": 128,
-   "class": "Warrior",
+   "class": "Arbalist",
    "main_class": null,
    "class_switch": null,
    "possible_leveling_alt": null,
@@ -103,14 +155,14 @@
      "One Earth": "Tier 1",
      "United Protection": "Tier 1"
     },
-    "divine_dragon_descent": {
-     "Pressure Points": "6 unlocked(28 stat(s))"
-    },
     "divine_chart": {
      "Hwayang": "20",
      "Haryeon": null,
      "Yuwoon": "4",
      "Gangrim": "3"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(28 stat(s))"
     }
    },
    "train_numeric": {
@@ -175,10 +227,8 @@
     "active": 1,
     "differs": false,
     "diff_regions": [],
-    "power_by_set": {
-     "1": 332605,
-     "2": 332605
-    },
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
     "diff_scores": {
      "Magic Stone": 0.05,
      "Spirit": 0.25,
@@ -195,15 +245,47 @@
     "reasons": []
    },
    "is_me": false,
+   "best_power": 332605,
+   "best_power_at": "2026-12-12T04:10:12-08:00",
+   "last_seen_rank": 8,
+   "last_seen_rank_date": "2026-12-12",
+   "page_power": {
+    "armor": 26198,
+    "accessories": 21182
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "circles_found": 6,
+     "read": 6,
+     "filled_positions": [
+      "mid-right",
+      "bottom-right"
+     ]
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "circles_found": 6,
+     "read": 6,
+     "filled_positions": [
+      "bottom-right"
+     ]
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
    "scan_id": "2026-12-12",
-   "scanned_at": "2026-12-12T04:06:34-08:00",
+   "scanned_at": "2026-12-12T04:42:34-08:00",
    "read_at": "2026-12-12T04:10:12-08:00",
    "list_power": 333938,
    "profile_power": 332605,
    "power": 332605,
    "items": [
     {
-     "slot": "ring",
+     "slot": "weapon",
      "name": "Demonic Dragon Horn Bow",
      "enhance": 7,
      "grade": "Legendary",
@@ -250,18 +332,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 1,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "top-left",
      "read_quality": {
       "bright": 251,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
-     }
+     },
+     "crop": "items/bdl-megabada_item_armor_top-left.png",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "bottoms",
      "name": "Spirit Suppression Martial Uniform Bottom",
      "enhance": 7,
      "grade": "Epic",
@@ -272,11 +355,13 @@
      "power_bonus": 2581,
      "item_type": "Arbalist Bottoms",
      "base_stats": {
+      "HP": "12,648",
       "PHYS DEF": "270",
       "PvP ATK DMG Boost": "18.7%",
       "EVA": "239"
      },
      "base_stats_num": {
+      "HP": 12648,
       "PHYS DEF": 270,
       "PvP ATK DMG Boost": 18.7,
       "EVA": 239
@@ -304,26 +389,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "12,648"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 2,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "top-right",
      "read_quality": {
       "bright": 246,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/bdl-megabada_item_armor_top-right.png",
+     "rows_source": "label_strip_offline",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "secondary_weapon",
      "name": "Two Moons Quiver",
      "enhance": 7,
      "grade": "Epic",
@@ -368,18 +449,19 @@
      "more_below": false,
      "power_conf": 0.82,
      "idx": 3,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.23
-     }
+     },
+     "crop": "items/bdl-megabada_item_armor_mid-left.png",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "gloves",
      "name": "Spirit Suppression Martial Uniform Gloves",
      "enhance": 7,
      "grade": "Epic",
@@ -390,11 +472,13 @@
      "power_bonus": null,
      "item_type": "Arbalist Gloves",
      "base_stats": {
+      "HP": "6,321",
       "Accuracy": "239",
       "Monster ATK DMG Boost": "69.8%",
       "PvP ATK DMG Boost": "18.7%"
      },
      "base_stats_num": {
+      "HP": 6321,
       "Accuracy": 239,
       "Monster ATK DMG Boost": 69.8,
       "PvP ATK DMG Boost": 18.7
@@ -419,26 +503,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "6,321"
-      }
-     ],
      "power_conf": 0.0,
      "idx": 4,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "mid-right",
      "read_quality": {
       "bright": 249,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/bdl-megabada_item_armor_mid-right.png",
+     "rows_source": "label_strip_offline",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "top",
      "name": "Spirit Suppression Martial Uniform Top",
      "enhance": 7,
      "grade": "Epic",
@@ -485,18 +565,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 5,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "bottom-left",
      "read_quality": {
       "bright": 253,
       "settled": true,
       "reread": false,
       "waited_s": 0.21
-     }
+     },
+     "crop": "items/bdl-megabada_item_armor_bottom-left.png",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "boots",
      "name": "Heavenly Connection Martial Uniform Shoes",
      "enhance": 6,
      "grade": "Legendary",
@@ -507,12 +588,14 @@
      "power_bonus": 2012,
      "item_type": "Arbalist Boots",
      "base_stats": {
+      "HP": "7,246",
       "PHYS DEF": "319",
       "EVA": "278",
       "All ATK DMG Boost": "18.9%",
       "All DMG Reduction": "18.9%"
      },
      "base_stats_num": {
+      "HP": 7246,
       "PHYS DEF": 319,
       "EVA": 278,
       "All ATK DMG Boost": 18.9,
@@ -541,26 +624,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "7,246"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 6,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "bottom-right",
      "read_quality": {
       "bright": 239,
       "settled": true,
       "reread": false,
       "waited_s": 0.21
-     }
+     },
+     "crop": "items/bdl-megabada_item_armor_bottom-right.png",
+     "rows_source": "label_strip_offline",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "necklace",
      "name": "Heavenly Connection Necklace",
      "enhance": 6,
      "grade": "Legendary",
@@ -609,18 +688,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 1,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "top-left",
      "read_quality": {
       "bright": 246,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
-     }
+     },
+     "crop": "items/bdl-megabada_item_accessory_top-left.png",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "grade": "Epic",
@@ -664,21 +744,22 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 2,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "top-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.28
-     }
+     },
+     "crop": "items/bdl-megabada_item_accessory_top-right.png",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 8,
-     "grade": null,
+     "grade": "Epic",
      "bound": null,
      "tier": null,
      "power": 6268,
@@ -722,18 +803,20 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 3,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/bdl-megabada_item_accessory_mid-left.png",
+     "grade_source": "title_color",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "medallion",
      "name": "Crimson Bloom Medallion",
      "enhance": 6,
      "grade": "Epic",
@@ -780,15 +863,16 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 4,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/bdl-megabada_item_accessory_mid-right.png",
+     "page_name": "accessories"
     },
     {
      "slot": "ring",
@@ -838,18 +922,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 5,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "bottom-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/bdl-megabada_item_accessory_bottom-left.png",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "charm",
      "name": "Glide Charm",
      "enhance": 6,
      "grade": "Epic",
@@ -893,113 +978,105 @@
      "more_below": false,
      "power_conf": 0.83,
      "idx": 6,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "bottom-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/bdl-megabada_item_accessory_bottom-right.png",
+     "page_name": "accessories"
     }
    ],
    "items_deduped": 0,
    "gear": [
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Weapon",
      "name": "Demonic Dragon Horn Bow",
      "enhance": 7,
      "power": 5950
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Bottoms",
      "name": "Spirit Suppression Martial Uniform Bottom",
      "enhance": 7,
      "power": 5355
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Secondary Weapon",
      "name": "Two Moons Quiver",
      "enhance": 7,
      "power": 2033
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Gloves",
      "name": "Spirit Suppression Martial Uniform Gloves",
      "enhance": 7,
      "power": 3449
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Top",
      "name": "Spirit Suppression Martial Uniform Top",
      "enhance": 7,
      "power": 4864
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Boots",
      "name": "Heavenly Connection Martial Uniform Shoes",
      "enhance": 6,
      "power": 4547
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Necklace",
      "name": "Heavenly Connection Necklace",
      "enhance": 6,
      "power": 5643
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "power": 2199
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 8,
      "power": 6268
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Medallion",
      "name": "Crimson Bloom Medallion",
      "enhance": 6,
      "power": 1305
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Ring",
      "name": "Spacetime Ring",
      "enhance": 7,
      "power": 4328
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Charm",
      "name": "Glide Charm",
      "enhance": 6,
      "power": 1439
     }
-   ],
-   "equip_fp": {
-    "Magic Stone": "000000003d5a3f7e3ffe3ffe3d7a00005e847ff47ffc7ffc5aa4000000000000",
-    "Spirit": "71f07ffe7e787e4a7ffc7ffe7ffe0000600060006db64ffe5ffe7db600000000",
-    "Mystical Piece": "40007db67fbefffefff24034607e6dfe7fee7ffe00006c006c007c007c000000",
-    "Magical Soul Orb": "000035a00000400042560000000000006da47ffe7ffe7ffe7ffe7ffe7ffe0000",
-    "Ancient Treasure": "fe00f000fc24fdb4fdb6fdb6e9248000f800fc00e000e000f000f000f001f001"
-   },
-   "started_at": "2026-12-12T04:06:34-08:00",
-   "resumed_at": null
+   ]
   }
  ],
  "changes": [],

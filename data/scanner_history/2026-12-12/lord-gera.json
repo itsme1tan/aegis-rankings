@@ -4,7 +4,7 @@
  "slug": "lord-gera",
  "history": [
   {
-   "scanned_at": "2026-12-12T04:06:34-08:00",
+   "scanned_at": "2026-12-12T04:42:34-08:00",
    "scan_id": "2026-12-12",
    "rank": 5,
    "level": 132,
@@ -130,8 +130,8 @@
     }
    },
    "equip_fp": {
-    "Magic Stone": "000000003d5a3f7e3ffe3ffe3d7a00005ab47fb47ffc7efc5ab4000000000000",
-    "Spirit": "7ffe7ffe7ffe7db6fffe6000000000006df66dfc48060dbe5f8e6c001c000000",
+    "Magic Stone": "000000003d5a3d7e3ffe3ffe3d7a00005ab47ef47ffc7efc5ab4000000000000",
+    "Spirit": "7fbe7ffe7ffefdb67ffe6000000000006db66dfc48060dbe5f8e6c000c000000",
     "Magical Soul Orb": "000035a800005a007ad600000000000069a47ffe7ffe7ffe7ffe7ffe7ffe0000",
     "Ancient Treasure": "fe00f000fc24fdb4fdb6fdb6e9248000f800fc00e000e000f000f000f001f001"
    },
@@ -139,24 +139,20 @@
     "active": 1,
     "differs": false,
     "diff_regions": [],
-    "power_by_set": {
-     "1": 367227,
-     "2": 367227
-    },
+    "power_by_set": null,
     "diff_scores": {
-     "Magic Stone": 0.05,
-     "Spirit": 0.69,
-     "Magical Soul Orb": 0.16,
+     "Magic Stone": 0.01,
+     "Spirit": 0.65,
+     "Magical Soul Orb": 0.06,
      "Ancient Treasure": 0.0,
-     "gear ring (info only)": 3.38
-    },
-    "confirmed": true
+     "gear ring (info only)": 3.46
+    }
    },
    "temp_items": null,
    "suspect_temp_gear": false,
    "items": [
     {
-     "slot": "ring",
+     "slot": "weapon",
      "name": "Demonic Dragon Horn BOW",
      "enhance": 6,
      "grade": "Legendary",
@@ -200,18 +196,18 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 1,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 246,
+      "bright": 251,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
      }
     },
     {
-     "slot": "ring",
+     "slot": "bottoms",
      "name": "Spirit Suppression Martial Uniform Bottom",
      "enhance": 7,
      "grade": "Epic",
@@ -222,11 +218,13 @@
      "power_bonus": 2522,
      "item_type": "Arbalist Bottoms",
      "base_stats": {
+      "HP": "12,648",
       "PHYS DEF": "270",
       "PvP ATK DMG Boost": "18.7%",
       "EVA": "239"
      },
      "base_stats_num": {
+      "HP": 12648,
       "PHYS DEF": 270,
       "PvP ATK DMG Boost": 18.7,
       "EVA": 239
@@ -251,26 +249,21 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "12,648"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 2,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "top-right",
      "read_quality": {
       "bright": 246,
       "settled": true,
-      "reread": true,
-      "waited_s": 0.22
-     }
+      "reread": false,
+      "waited_s": 0.27
+     },
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "secondary_weapon",
      "name": "Ascending Dragon Quiver",
      "enhance": 7,
      "grade": "Epic",
@@ -311,18 +304,18 @@
      "primal_force_header": true,
      "more_below": false,
      "idx": 3,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.21
+      "waited_s": 0.22
      }
     },
     {
-     "slot": "ring",
+     "slot": "gloves",
      "name": "Spirit Suppression Martial Uniform Gloves",
      "enhance": 7,
      "grade": "Epic",
@@ -333,11 +326,13 @@
      "power_bonus": 1613,
      "item_type": "Arbalist Gloves",
      "base_stats": {
+      "HP": "6,321",
       "Accuracy": "239",
       "Monster ATK DMG Boost": "69.8%",
       "PvP ATK DMG Boost": "18.7%"
      },
      "base_stats_num": {
+      "HP": 6321,
       "Accuracy": 239,
       "Monster ATK DMG Boost": 69.8,
       "PvP ATK DMG Boost": 18.7
@@ -359,26 +354,21 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "6,321"
-      }
-     ],
      "power_conf": 0.83,
      "idx": 4,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "mid-right",
      "read_quality": {
-      "bright": 251,
+      "bright": 250,
       "settled": true,
       "reread": false,
-      "waited_s": 0.23
-     }
+      "waited_s": 0.24
+     },
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "top",
      "name": "Spirit Suppression Martial Uniform Top",
      "enhance": 8,
      "grade": "Epic",
@@ -419,18 +409,18 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 5,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "bottom-left",
      "read_quality": {
       "bright": 253,
       "settled": true,
       "reread": false,
-      "waited_s": 0.28
+      "waited_s": 0.22
      }
     },
     {
-     "slot": "ring",
+     "slot": "boots",
      "name": "Spirit Suppression Martial Uniform Shoes",
      "enhance": 7,
      "grade": "Epic",
@@ -441,11 +431,13 @@
      "power_bonus": 1767,
      "item_type": "Arbalist Boots",
      "base_stats": {
+      "HP": "6,321",
       "PHYS DEF": "270",
       "EVA": "239",
       "All ATK DMG Boost": "17.1%"
      },
      "base_stats_num": {
+      "HP": 6321,
       "PHYS DEF": 270,
       "EVA": 239,
       "All ATK DMG Boost": 17.1
@@ -470,26 +462,21 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "6,321"
-      }
-     ],
      "power_conf": 0.84,
      "idx": 6,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
       "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
-     }
+      "waited_s": 0.21
+     },
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "necklace",
      "name": "Spacetime Necklace",
      "enhance": 8,
      "grade": "Epic",
@@ -500,16 +487,16 @@
      "power_bonus": 2497,
      "item_type": "Common Necklace",
      "base_stats": {
+      "MP": "1,985",
       "PHYS ATK": "579",
       "CRIT": "479",
-      "Boss DMG Reduction": "75.3%",
-      "MP": "1,985"
+      "Boss DMG Reduction": "75.3%"
      },
      "base_stats_num": {
+      "MP": 1985,
       "PHYS ATK": 579,
       "CRIT": 479,
-      "Boss DMG Reduction": 75.3,
-      "MP": 1985
+      "Boss DMG Reduction": 75.3
      },
      "additional": {
       "Bash DMG Reduction": "1.6%",
@@ -533,18 +520,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 1,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
-     }
+      "waited_s": 0.16
+     },
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "grade": "Epic",
@@ -586,16 +574,10 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "additional",
-       "value": "9"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 2,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "top-right",
      "read_quality": {
       "bright": 255,
@@ -605,10 +587,10 @@
      }
     },
     {
-     "slot": "ring",
+     "slot": "bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 7,
-     "grade": null,
+     "grade": "Epic",
      "bound": null,
      "tier": null,
      "power": 5862,
@@ -616,16 +598,16 @@
      "power_bonus": 2836,
      "item_type": "Common Bracelet",
      "base_stats": {
+      "MP": "1,840",
       "Spell ATK": "536",
       "Spell DEF": "542",
-      "Bash ATK DMG Boost": "86.1%",
-      "MP": "1,840"
+      "Bash ATK DMG Boost": "86.1%"
      },
      "base_stats_num": {
+      "MP": 1840,
       "Spell ATK": 536,
       "Spell DEF": 542,
-      "Bash ATK DMG Boost": 86.1,
-      "MP": 1840
+      "Bash ATK DMG Boost": 86.1
      },
      "additional": {
       "CRIT ATK DMG Boost": "1.2%",
@@ -645,19 +627,21 @@
      "primal_force_header": false,
      "more_below": false,
      "power_conf": 0.8,
+     "grade_source": "title_color",
      "idx": 3,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.21
-     }
+      "waited_s": 0.23
+     },
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "medallion",
      "name": "Flying Tiger Medallion",
      "enhance": null,
      "grade": "Epic",
@@ -700,14 +684,14 @@
      "primal_force_header": false,
      "more_below": false,
      "idx": 4,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.22
+      "waited_s": 0.23
      }
     },
     {
@@ -757,18 +741,18 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 5,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 252,
+      "bright": 250,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
+      "waited_s": 0.23
      }
     },
     {
-     "slot": "ring",
+     "slot": "charm",
      "name": "Primal Charm",
      "enhance": 7,
      "grade": "Primal",
@@ -810,21 +794,21 @@
      "more_below": false,
      "power_conf": 0.9,
      "idx": 6,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "bottom-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.28
+      "waited_s": 0.22
      }
     }
    ],
    "list_power": null,
    "profile_power": 367227,
    "started_at": "2026-12-12T04:06:34-08:00",
-   "resumed_at": null,
+   "resumed_at": "2026-12-12T04:42:34-08:00",
    "images": {
     "character": "images/2026-12-12/lord-gera_character.png",
     "equip": "images/2026-12-12/lord-gera_equip.png",
@@ -847,6 +831,6 @@
   "power": 367227,
   "class": "Arbalist",
   "clan": "Vikings",
-  "scanned_at": "2026-12-12T04:06:34-08:00"
+  "scanned_at": "2026-12-12T04:42:34-08:00"
  }
 }

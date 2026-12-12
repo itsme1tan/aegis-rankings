@@ -9,7 +9,7 @@
    "rank": 20,
    "level": 112,
    "power": 240156,
-   "class": "Taoist",
+   "class": "Arbalist",
    "clan": "INVICTUS ツ",
    "clan_position": "Clan Member",
    "alias": "Clan Member",
@@ -157,7 +157,7 @@
    "suspect_temp_gear": false,
    "items": [
     {
-     "slot": "ring",
+     "slot": "weapon",
      "name": "Beyond Spacetime Bow",
      "enhance": 6,
      "grade": "Epic",
@@ -202,18 +202,18 @@
      "more_below": false,
      "power_conf": 0.83,
      "idx": 1,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "top-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
-     }
+     },
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "bottoms",
      "name": "Deep Secret Martial Uniform Bottom",
      "enhance": 6,
      "grade": "Epic",
@@ -224,11 +224,13 @@
      "power_bonus": 1861,
      "item_type": "Arbalist Bottoms",
      "base_stats": {
+      "HP": "10,051",
       "PHYS DEF": "216",
       "PvP ATK DMG Boost": "14.6%",
       "EVA": "189"
      },
      "base_stats_num": {
+      "HP": 10051,
       "PHYS DEF": 216,
       "PvP ATK DMG Boost": 14.6,
       "EVA": 189
@@ -256,26 +258,21 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "10,051"
-      }
-     ],
      "power_conf": 0.84,
      "idx": 2,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "top-right",
      "read_quality": {
       "bright": 253,
       "settled": true,
       "reread": false,
       "waited_s": 0.23
-     }
+     },
+     "rows_source": "label_strip_offline",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "secondary_weapon",
      "name": "Two Moons Quiver",
      "enhance": 7,
      "grade": "Epic",
@@ -317,18 +314,18 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 3,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "gloves",
      "name": "Deep Secret Martial Uniform Gloves",
      "enhance": 6,
      "grade": "Epic",
@@ -339,11 +336,13 @@
      "power_bonus": 1170,
      "item_type": "Arbalist Gloves",
      "base_stats": {
+      "HP": "5,029",
       "Accuracy": "189",
       "Monster ATK DMG Boost": "54.3%",
       "PvP ATK DMG Boost": "14.6%"
      },
      "base_stats_num": {
+      "HP": 5029,
       "Accuracy": 189,
       "Monster ATK DMG Boost": 54.3,
       "PvP ATK DMG Boost": 14.6
@@ -365,26 +364,21 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "5,029"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 4,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.21
-     }
+     },
+     "rows_source": "label_strip_offline",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "top",
      "name": "Deep Secret Martial Uniform TOP",
      "enhance": 6,
      "grade": "Epic",
@@ -431,18 +425,18 @@
      "more_below": false,
      "power_conf": 0.82,
      "idx": 5,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "bottom-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.29
-     }
+     },
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "boots",
      "name": "Deep Secret Martial Uniform Shoes",
      "enhance": 6,
      "grade": "Epic",
@@ -453,11 +447,13 @@
      "power_bonus": 1258,
      "item_type": "Arbalist Boots",
      "base_stats": {
+      "HP": "5,029",
       "PHYS DEF": "216",
       "EVA": "189",
       "All ATK DMG Boost": "14.3%"
      },
      "base_stats_num": {
+      "HP": 5029,
       "PHYS DEF": 216,
       "EVA": 189,
       "All ATK DMG Boost": 14.3
@@ -482,26 +478,21 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "5,029"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 6,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "bottom-right",
      "read_quality": {
       "bright": 248,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "rows_source": "label_strip_offline",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "necklace",
      "name": "Heavenly Connection Necklace",
      "enhance": 5,
      "grade": "Legendary",
@@ -512,12 +503,14 @@
      "power_bonus": 1972,
      "item_type": "Common Necklace",
      "base_stats": {
+      "MP": "1,965",
       "PHYS ATK": "548",
       "CRIT": "471",
       "Boss DMG Reduction": "74.8%",
       "CRIT EVA": "471"
      },
      "base_stats_num": {
+      "MP": 1965,
       "PHYS ATK": 548,
       "CRIT": 471,
       "Boss DMG Reduction": 74.8,
@@ -543,26 +536,21 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "1,965"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 1,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "top-left",
      "read_quality": {
       "bright": 246,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
-     }
+     },
+     "rows_source": "label_strip_offline",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "grade": "Epic",
@@ -609,21 +597,21 @@
      ],
      "power_conf": 0.8,
      "idx": 2,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "top-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.23
-     }
+     },
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 7,
-     "grade": null,
+     "grade": "Epic",
      "bound": null,
      "tier": null,
      "power": 5838,
@@ -631,11 +619,13 @@
      "power_bonus": 2812,
      "item_type": "Common Bracelet",
      "base_stats": {
+      "MP": "1,840",
       "Spell ATK": "536",
       "Spell DEF": "542",
       "Bash ATK DMG Boost": "86.1%"
      },
      "base_stats_num": {
+      "MP": 1840,
       "Spell ATK": 536,
       "Spell DEF": 542,
       "Bash ATK DMG Boost": 86.1
@@ -660,26 +650,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "1,840"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 3,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.21
-     }
+     },
+     "rows_source": "label_strip_offline",
+     "grade_source": "title_color",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "medallion",
      "name": "Crimson Bloom Medallion",
      "enhance": null,
      "grade": "Epic",
@@ -724,15 +710,15 @@
      "more_below": false,
      "power_conf": 0.82,
      "idx": 4,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": true,
       "waited_s": 0.21
-     }
+     },
+     "page_name": "accessories"
     },
     {
      "slot": "ring",
@@ -782,18 +768,18 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 5,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "bottom-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.23
-     }
+     },
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "charm",
      "name": "Roar Charm",
      "enhance": 7,
      "grade": "Epic",
@@ -835,15 +821,15 @@
      "more_below": false,
      "power_conf": 0.82,
      "idx": 6,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "bottom-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.29
-     }
+     },
+     "page_name": "accessories"
     }
    ],
    "list_power": null,
@@ -870,7 +856,7 @@
   "rank": 20,
   "level": 112,
   "power": 240156,
-  "class": "Taoist",
+  "class": "Arbalist",
   "clan": "INVICTUS ツ",
   "scanned_at": "2026-12-12T04:06:34-08:00"
  }

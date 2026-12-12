@@ -1,9 +1,10 @@
 {
  "server": "AEGIS",
+ "order": "best_power",
  "scans": [
   {
    "id": "2026-12-12",
-   "scanned_at": "2026-12-12T04:06:34-08:00",
+   "scanned_at": "2026-12-12T04:42:34-08:00",
    "players": 20,
    "has_me": true,
    "file": "data/scans/2026-12-12.json"

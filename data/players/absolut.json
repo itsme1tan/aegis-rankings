@@ -5,6 +5,8 @@
   "Absolut"
  ],
  "is_me": false,
+ "best_power": 240156,
+ "best_power_at": "2026-12-12T04:13:56-08:00",
  "main_class": null,
  "class_switch": null,
  "possible_leveling_alt": null,
@@ -14,7 +16,7 @@
  },
  "class_history": [
   {
-   "class": "Taoist",
+   "class": "Arbalist",
    "scan_id": "2026-12-12"
   }
  ],
@@ -42,13 +44,63 @@
    "scan_id": "2026-12-12",
    "w": 625,
    "h": 1000
+  },
+  "items": {
+   "armor_top-left": {
+    "path": "img/absolut/items/armor_top-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_top-right": {
+    "path": "img/absolut/items/armor_top-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_mid-left": {
+    "path": "img/absolut/items/armor_mid-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_mid-right": {
+    "path": "img/absolut/items/armor_mid-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_bottom-left": {
+    "path": "img/absolut/items/armor_bottom-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_bottom-right": {
+    "path": "img/absolut/items/armor_bottom-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_top-left": {
+    "path": "img/absolut/items/accessories_top-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_top-right": {
+    "path": "img/absolut/items/accessories_top-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_mid-left": {
+    "path": "img/absolut/items/accessories_mid-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_mid-right": {
+    "path": "img/absolut/items/accessories_mid-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_bottom-left": {
+    "path": "img/absolut/items/accessories_bottom-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_bottom-right": {
+    "path": "img/absolut/items/accessories_bottom-right.webp",
+    "scan_id": "2026-12-12"
+   }
   }
  },
  "history": [
   {
    "rank": 20,
    "level": 112,
-   "class": "Taoist",
+   "class": "Arbalist",
    "main_class": null,
    "class_switch": null,
    "possible_leveling_alt": null,
@@ -103,14 +155,14 @@
      "One Earth": "Locked",
      "United Protection": "Locked"
     },
-    "divine_dragon_descent": {
-     "Pressure Points": "6 unlocked(12 stat(s))"
-    },
     "divine_chart": {
      "Hwayang": "3",
      "Haryeon": null,
      "Yuwoon": "o",
      "Gangrim": null
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(12 stat(s))"
     }
    },
    "train_numeric": {
@@ -175,10 +227,8 @@
     "active": 1,
     "differs": false,
     "diff_regions": [],
-    "power_by_set": {
-     "1": 240156,
-     "2": 240156
-    },
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
     "diff_scores": {
      "Magic Stone": 0.08,
      "Spirit": 0.11,
@@ -195,15 +245,47 @@
     "reasons": []
    },
    "is_me": false,
+   "best_power": 240156,
+   "best_power_at": "2026-12-12T04:13:56-08:00",
+   "last_seen_rank": 20,
+   "last_seen_rank_date": "2026-12-12",
+   "page_power": {
+    "armor": 19616,
+    "accessories": 20269
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "circles_found": 6,
+     "read": 6,
+     "filled_positions": [
+      "mid-right",
+      "bottom-right"
+     ]
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "circles_found": 6,
+     "read": 6,
+     "filled_positions": [
+      "bottom-right"
+     ]
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
    "scan_id": "2026-12-12",
-   "scanned_at": "2026-12-12T04:06:34-08:00",
+   "scanned_at": "2026-12-12T04:42:34-08:00",
    "read_at": "2026-12-12T04:13:56-08:00",
    "list_power": 270053,
    "profile_power": 240156,
    "power": 240156,
    "items": [
     {
-     "slot": "ring",
+     "slot": "weapon",
      "name": "Beyond Spacetime Bow",
      "enhance": 6,
      "grade": "Epic",
@@ -248,18 +330,19 @@
      "more_below": false,
      "power_conf": 0.83,
      "idx": 1,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "top-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
-     }
+     },
+     "crop": "items/absolut_item_armor_top-left.png",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "bottoms",
      "name": "Deep Secret Martial Uniform Bottom",
      "enhance": 6,
      "grade": "Epic",
@@ -270,11 +353,13 @@
      "power_bonus": 1861,
      "item_type": "Arbalist Bottoms",
      "base_stats": {
+      "HP": "10,051",
       "PHYS DEF": "216",
       "PvP ATK DMG Boost": "14.6%",
       "EVA": "189"
      },
      "base_stats_num": {
+      "HP": 10051,
       "PHYS DEF": 216,
       "PvP ATK DMG Boost": 14.6,
       "EVA": 189
@@ -302,26 +387,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "10,051"
-      }
-     ],
      "power_conf": 0.84,
      "idx": 2,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "top-right",
      "read_quality": {
       "bright": 253,
       "settled": true,
       "reread": false,
       "waited_s": 0.23
-     }
+     },
+     "crop": "items/absolut_item_armor_top-right.png",
+     "rows_source": "label_strip_offline",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "secondary_weapon",
      "name": "Two Moons Quiver",
      "enhance": 7,
      "grade": "Epic",
@@ -363,18 +444,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 3,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/absolut_item_armor_mid-left.png",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "gloves",
      "name": "Deep Secret Martial Uniform Gloves",
      "enhance": 6,
      "grade": "Epic",
@@ -385,11 +467,13 @@
      "power_bonus": 1170,
      "item_type": "Arbalist Gloves",
      "base_stats": {
+      "HP": "5,029",
       "Accuracy": "189",
       "Monster ATK DMG Boost": "54.3%",
       "PvP ATK DMG Boost": "14.6%"
      },
      "base_stats_num": {
+      "HP": 5029,
       "Accuracy": 189,
       "Monster ATK DMG Boost": 54.3,
       "PvP ATK DMG Boost": 14.6
@@ -411,26 +495,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "5,029"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 4,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.21
-     }
+     },
+     "crop": "items/absolut_item_armor_mid-right.png",
+     "rows_source": "label_strip_offline",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "top",
      "name": "Deep Secret Martial Uniform TOP",
      "enhance": 6,
      "grade": "Epic",
@@ -477,18 +557,19 @@
      "more_below": false,
      "power_conf": 0.82,
      "idx": 5,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "bottom-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.29
-     }
+     },
+     "crop": "items/absolut_item_armor_bottom-left.png",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "boots",
      "name": "Deep Secret Martial Uniform Shoes",
      "enhance": 6,
      "grade": "Epic",
@@ -499,11 +580,13 @@
      "power_bonus": 1258,
      "item_type": "Arbalist Boots",
      "base_stats": {
+      "HP": "5,029",
       "PHYS DEF": "216",
       "EVA": "189",
       "All ATK DMG Boost": "14.3%"
      },
      "base_stats_num": {
+      "HP": 5029,
       "PHYS DEF": 216,
       "EVA": 189,
       "All ATK DMG Boost": 14.3
@@ -528,26 +611,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "5,029"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 6,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "bottom-right",
      "read_quality": {
       "bright": 248,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/absolut_item_armor_bottom-right.png",
+     "rows_source": "label_strip_offline",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "necklace",
      "name": "Heavenly Connection Necklace",
      "enhance": 5,
      "grade": "Legendary",
@@ -558,12 +637,14 @@
      "power_bonus": 1972,
      "item_type": "Common Necklace",
      "base_stats": {
+      "MP": "1,965",
       "PHYS ATK": "548",
       "CRIT": "471",
       "Boss DMG Reduction": "74.8%",
       "CRIT EVA": "471"
      },
      "base_stats_num": {
+      "MP": 1965,
       "PHYS ATK": 548,
       "CRIT": 471,
       "Boss DMG Reduction": 74.8,
@@ -589,26 +670,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "1,965"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 1,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "top-left",
      "read_quality": {
       "bright": 246,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
-     }
+     },
+     "crop": "items/absolut_item_accessory_top-left.png",
+     "rows_source": "label_strip_offline",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "grade": "Epic",
@@ -655,21 +732,22 @@
      ],
      "power_conf": 0.8,
      "idx": 2,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "top-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.23
-     }
+     },
+     "crop": "items/absolut_item_accessory_top-right.png",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 7,
-     "grade": null,
+     "grade": "Epic",
      "bound": null,
      "tier": null,
      "power": 5838,
@@ -677,11 +755,13 @@
      "power_bonus": 2812,
      "item_type": "Common Bracelet",
      "base_stats": {
+      "MP": "1,840",
       "Spell ATK": "536",
       "Spell DEF": "542",
       "Bash ATK DMG Boost": "86.1%"
      },
      "base_stats_num": {
+      "MP": 1840,
       "Spell ATK": 536,
       "Spell DEF": 542,
       "Bash ATK DMG Boost": 86.1
@@ -706,26 +786,23 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "1,840"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 3,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.21
-     }
+     },
+     "crop": "items/absolut_item_accessory_mid-left.png",
+     "rows_source": "label_strip_offline",
+     "grade_source": "title_color",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "medallion",
      "name": "Crimson Bloom Medallion",
      "enhance": null,
      "grade": "Epic",
@@ -770,15 +847,16 @@
      "more_below": false,
      "power_conf": 0.82,
      "idx": 4,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": true,
       "waited_s": 0.21
-     }
+     },
+     "crop": "items/absolut_item_accessory_mid-right.png",
+     "page_name": "accessories"
     },
     {
      "slot": "ring",
@@ -828,18 +906,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 5,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "bottom-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.23
-     }
+     },
+     "crop": "items/absolut_item_accessory_bottom-left.png",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "charm",
      "name": "Roar Charm",
      "enhance": 7,
      "grade": "Epic",
@@ -881,113 +960,105 @@
      "more_below": false,
      "power_conf": 0.82,
      "idx": 6,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "bottom-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.29
-     }
+     },
+     "crop": "items/absolut_item_accessory_bottom-right.png",
+     "page_name": "accessories"
     }
    ],
    "items_deduped": 0,
    "gear": [
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Weapon",
      "name": "Beyond Spacetime Bow",
      "enhance": 6,
      "power": 3926
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Bottoms",
      "name": "Deep Secret Martial Uniform Bottom",
      "enhance": 6,
      "power": 4249
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Secondary Weapon",
      "name": "Two Moons Quiver",
      "enhance": 7,
      "power": 2088
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Gloves",
      "name": "Deep Secret Martial Uniform Gloves",
      "enhance": 6,
      "power": 2642
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Top",
      "name": "Deep Secret Martial Uniform TOP",
      "enhance": 6,
      "power": 3850
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Boots",
      "name": "Deep Secret Martial Uniform Shoes",
      "enhance": 6,
      "power": 2861
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Necklace",
      "name": "Heavenly Connection Necklace",
      "enhance": 5,
      "power": 5168
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "power": 2094
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 7,
      "power": 5838
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Medallion",
      "name": "Crimson Bloom Medallion",
      "enhance": null,
      "power": 1396
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Ring",
      "name": "Spacetime Ring",
      "enhance": 7,
      "power": 4354
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Charm",
      "name": "Roar Charm",
      "enhance": 7,
      "power": 1419
     }
-   ],
-   "equip_fp": {
-    "Magic Stone": "000000003d5e3f7e3ffe3ffe3d7a40005ea47ebc7fbc7ebc5aa4000000000000",
-    "Spirit": "60007d24ddb65fb65fb65fb67fb4000040006db46ffe7ffe7ffe4ffe00000000",
-    "Mystical Piece": "48007fa47ff67ffefffe000000a62dfe7ffe7fee00007c007c007c007c000000",
-    "Magical Soul Orb": "000035a8000040004ad600000000000069a47ffe7ffe7ffe7ffe7ffe7ffe0000",
-    "Ancient Treasure": "fe00f000fc24fdb4fdb6fdb6e9248000f800fc00e000e000f000f000f001f001"
-   },
-   "started_at": "2026-12-12T04:06:34-08:00",
-   "resumed_at": null
+   ]
   }
  ],
  "changes": [],

@@ -5,6 +5,8 @@
   "enzoya"
  ],
  "is_me": true,
+ "best_power": 288549,
+ "best_power_at": "2026-12-12T04:12:17-08:00",
  "main_class": null,
  "class_switch": null,
  "possible_leveling_alt": null,
@@ -68,35 +70,35 @@
     "path": "img/enzoya/items/armor_bottom-right.webp",
     "scan_id": "2026-12-12"
    },
-   "accessory_top-left": {
-    "path": "img/enzoya/items/accessory_top-left.webp",
+   "accessories_top-left": {
+    "path": "img/enzoya/items/accessories_top-left.webp",
     "scan_id": "2026-12-12"
    },
-   "accessory_top-right": {
-    "path": "img/enzoya/items/accessory_top-right.webp",
+   "accessories_top-right": {
+    "path": "img/enzoya/items/accessories_top-right.webp",
     "scan_id": "2026-12-12"
    },
-   "accessory_mid-left": {
-    "path": "img/enzoya/items/accessory_mid-left.webp",
+   "accessories_mid-left": {
+    "path": "img/enzoya/items/accessories_mid-left.webp",
     "scan_id": "2026-12-12"
    },
-   "accessory_mid-right": {
-    "path": "img/enzoya/items/accessory_mid-right.webp",
+   "accessories_mid-right": {
+    "path": "img/enzoya/items/accessories_mid-right.webp",
     "scan_id": "2026-12-12"
    },
-   "accessory_bottom-left": {
-    "path": "img/enzoya/items/accessory_bottom-left.webp",
+   "accessories_bottom-left": {
+    "path": "img/enzoya/items/accessories_bottom-left.webp",
     "scan_id": "2026-12-12"
    },
-   "accessory_bottom-right": {
-    "path": "img/enzoya/items/accessory_bottom-right.webp",
+   "accessories_bottom-right": {
+    "path": "img/enzoya/items/accessories_bottom-right.webp",
     "scan_id": "2026-12-12"
    }
   }
  },
  "history": [
   {
-   "rank": 15,
+   "rank": 12,
    "level": 117,
    "class": "Lancer",
    "main_class": null,
@@ -153,14 +155,14 @@
      "One Earth": "Locked",
      "United Protection": "Locked"
     },
-    "divine_dragon_descent": {
-     "Pressure Points": "6 unlocked(29 stat(s))"
-    },
     "divine_chart": {
      "Hwayang": "10",
      "Haryeon": "14",
      "Yuwoon": "11",
      "Gangrim": "10"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(29 stat(s))"
     }
    },
    "train_numeric": {
@@ -225,10 +227,8 @@
     "active": 1,
     "differs": false,
     "diff_regions": [],
-    "power_by_set": {
-     "1": 288549,
-     "2": 288549
-    },
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
     "diff_scores": {
      "Magic Stone": 0.11,
      "Spirit": 0.2,
@@ -245,15 +245,44 @@
     "reasons": []
    },
    "is_me": true,
+   "best_power": 288549,
+   "best_power_at": "2026-12-12T04:12:17-08:00",
+   "last_seen_rank": 15,
+   "last_seen_rank_date": "2026-12-12",
+   "page_power": {
+    "armor": 28806,
+    "accessories": 19386
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "circles_found": 6,
+     "read": 6,
+     "filled_positions": [
+      "bottom-left"
+     ]
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "circles_found": 6,
+     "read": 6,
+     "filled_positions": []
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
    "scan_id": "2026-12-12",
-   "scanned_at": "2026-12-12T04:06:34-08:00",
+   "scanned_at": "2026-12-12T04:42:34-08:00",
    "read_at": "2026-12-12T04:12:17-08:00",
    "list_power": 279636,
    "profile_power": 288549,
    "power": 288549,
    "items": [
     {
-     "slot": "ring",
+     "slot": "weapon",
      "name": "Dragon Frenzy Halberd",
      "enhance": 5,
      "grade": "Legendary",
@@ -294,18 +323,19 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 1,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "top-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
-     }
+     },
+     "crop": "items/enzoya_item_armor_top-left.png",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "bottoms",
      "name": "True Demon Combat Uniform",
      "enhance": 7,
      "grade": "Epic",
@@ -343,18 +373,19 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 2,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "top-right",
      "read_quality": {
       "bright": 250,
       "settled": true,
       "reread": false,
       "waited_s": 0.23
-     }
+     },
+     "crop": "items/enzoya_item_armor_top-right.png",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "secondary_weapon",
      "name": "Heavenly Thunder Hand Polearm",
      "enhance": 7,
      "grade": "Epic",
@@ -388,18 +419,19 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 3,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.23
-     }
+     },
+     "crop": "items/enzoya_item_armor_mid-left.png",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "gloves",
      "name": "True Demon Combat Gloves",
      "enhance": 7,
      "grade": "Epic",
@@ -437,18 +469,19 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 4,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/enzoya_item_armor_mid-right.png",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "top",
      "name": "True Demon Combat Uniform",
      "enhance": 7,
      "grade": "Epic",
@@ -479,18 +512,19 @@
      "primal_force_header": false,
      "more_below": false,
      "idx": 5,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "bottom-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/enzoya_item_armor_bottom-left.png",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "boots",
      "name": "True Demon Combat Boots",
      "enhance": 7,
      "grade": "Epic",
@@ -518,18 +552,19 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 6,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "bottom-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/enzoya_item_armor_bottom-right.png",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "necklace",
      "name": "Heavenly Connection Necklace",
      "enhance": 5,
      "grade": "Legendary",
@@ -561,18 +596,19 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 1,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "top-left",
      "read_quality": {
       "bright": 254,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
-     }
+     },
+     "crop": "items/enzoya_item_accessory_top-left.png",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "grade": "Epic",
@@ -610,21 +646,22 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 2,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "top-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.21
-     }
+     },
+     "crop": "items/enzoya_item_accessory_top-right.png",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 7,
-     "grade": null,
+     "grade": "Epic",
      "bound": null,
      "tier": null,
      "power": 5798,
@@ -652,18 +689,20 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 3,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/enzoya_item_accessory_mid-left.png",
+     "grade_source": "title_color",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "medallion",
      "name": "Flying Tiger Medallion",
      "enhance": 2,
      "grade": "Epic",
@@ -691,15 +730,16 @@
      "primal_force_header": true,
      "more_below": false,
      "idx": 4,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/enzoya_item_accessory_mid-right.png",
+     "page_name": "accessories"
     },
     {
      "slot": "ring",
@@ -740,18 +780,19 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 5,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "bottom-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/enzoya_item_accessory_bottom-left.png",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "charm",
      "name": "Primal Charm",
      "enhance": 3,
      "grade": "Primal",
@@ -780,113 +821,105 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 6,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "bottom-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/enzoya_item_accessory_bottom-right.png",
+     "page_name": "accessories"
     }
    ],
    "items_deduped": 0,
    "gear": [
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Weapon",
      "name": "Dragon Frenzy Halberd",
      "enhance": 5,
      "power": 8330
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Bottoms",
      "name": "True Demon Combat Uniform",
      "enhance": 7,
      "power": 5418
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Secondary Weapon",
      "name": "Heavenly Thunder Hand Polearm",
      "enhance": 7,
      "power": 3226
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Gloves",
      "name": "True Demon Combat Gloves",
      "enhance": 7,
      "power": 3382
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Top",
      "name": "True Demon Combat Uniform",
      "enhance": 7,
      "power": 4861
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Boots",
      "name": "True Demon Combat Boots",
      "enhance": 7,
      "power": 3589
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Necklace",
      "name": "Heavenly Connection Necklace",
      "enhance": 5,
      "power": 5175
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "power": 2116
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 7,
      "power": 5798
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Medallion",
      "name": "Flying Tiger Medallion",
      "enhance": 2,
      "power": 950
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Ring",
      "name": "Spacetime Ring",
      "enhance": 7,
      "power": 4329
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Charm",
      "name": "Primal Charm",
      "enhance": 3,
      "power": 1018
     }
-   ],
-   "equip_fp": {
-    "Magic Stone": "000020003d527ffa7ffe3ffe3d5e7000020006005eb45ea45e00000000000000",
-    "Spirit": "7170f9fcddfedffefffe7ffe7ffe000060006000612465246000600000000000",
-    "Mystical Piece": "6000edb6fffefffefffe000000366dfe6dfe007e000000006c006c0000000000",
-    "Magical Soul Orb": "000035a0000040004a1000000000000069a47ffe7ffe7ffe7ffe7fde7ffe0000",
-    "Ancient Treasure": "ff809000ec20edb4edb6edb6e9248000f800fc00fc00f000f000f000f000f000"
-   },
-   "started_at": "2026-12-12T04:06:34-08:00",
-   "resumed_at": null
+   ]
   }
  ],
  "changes": [],

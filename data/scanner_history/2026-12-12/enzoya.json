@@ -157,7 +157,7 @@
    "suspect_temp_gear": false,
    "items": [
     {
-     "slot": "ring",
+     "slot": "weapon",
      "name": "Dragon Frenzy Halberd",
      "enhance": 5,
      "grade": "Legendary",
@@ -198,18 +198,18 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 1,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "top-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
-     }
+     },
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "bottoms",
      "name": "True Demon Combat Uniform",
      "enhance": 7,
      "grade": "Epic",
@@ -247,18 +247,18 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 2,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "top-right",
      "read_quality": {
       "bright": 250,
       "settled": true,
       "reread": false,
       "waited_s": 0.23
-     }
+     },
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "secondary_weapon",
      "name": "Heavenly Thunder Hand Polearm",
      "enhance": 7,
      "grade": "Epic",
@@ -292,18 +292,18 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 3,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.23
-     }
+     },
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "gloves",
      "name": "True Demon Combat Gloves",
      "enhance": 7,
      "grade": "Epic",
@@ -341,18 +341,18 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 4,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "top",
      "name": "True Demon Combat Uniform",
      "enhance": 7,
      "grade": "Epic",
@@ -383,18 +383,18 @@
      "primal_force_header": false,
      "more_below": false,
      "idx": 5,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "bottom-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "boots",
      "name": "True Demon Combat Boots",
      "enhance": 7,
      "grade": "Epic",
@@ -422,18 +422,18 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 6,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "bottom-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "necklace",
      "name": "Heavenly Connection Necklace",
      "enhance": 5,
      "grade": "Legendary",
@@ -465,18 +465,18 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 1,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "top-left",
      "read_quality": {
       "bright": 254,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
-     }
+     },
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "grade": "Epic",
@@ -514,21 +514,21 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 2,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "top-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.21
-     }
+     },
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 7,
-     "grade": null,
+     "grade": "Epic",
      "bound": null,
      "tier": null,
      "power": 5798,
@@ -556,18 +556,19 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 3,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "grade_source": "title_color",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "medallion",
      "name": "Flying Tiger Medallion",
      "enhance": 2,
      "grade": "Epic",
@@ -595,15 +596,15 @@
      "primal_force_header": true,
      "more_below": false,
      "idx": 4,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "page_name": "accessories"
     },
     {
      "slot": "ring",
@@ -644,18 +645,18 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 5,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "bottom-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "charm",
      "name": "Primal Charm",
      "enhance": 3,
      "grade": "Primal",
@@ -684,15 +685,15 @@
      "more_below": false,
      "power_conf": 0.0,
      "idx": 6,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "bottom-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "page_name": "accessories"
     }
    ],
    "list_power": null,

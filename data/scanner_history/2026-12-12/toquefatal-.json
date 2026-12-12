@@ -4,11 +4,11 @@
  "slug": "toquefatal-",
  "history": [
   {
-   "scanned_at": "2026-12-12T04:06:34-08:00",
+   "scanned_at": "2026-12-12T04:42:34-08:00",
    "scan_id": "2026-12-12",
    "rank": 10,
-   "level": 125,
-   "power": 286365,
+   "level": 126,
+   "power": 286551,
    "class": "Lionheart",
    "clan": "INVICTUS ツ",
    "clan_position": "Elder",
@@ -130,9 +130,9 @@
     }
    },
    "equip_fp": {
-    "Magic Stone": "000000003d5a3ffe3ffe3ffe3d7a00005e847ff47ffc7ffc5aa4000000000000",
-    "Spirit": "00002da46fb67ffe7ffe7bf67fe6000020006da46ffe6ffe7ffe0ffe00000000",
-    "Mystical Piece": "01006db67ffe6ffe7ffe000061b66ffe6ffc7ffe00006c007c007c007c000000",
+    "Magic Stone": "000000003d5a3f7e3ffe3ffe3d7a00005e847fbc7ffc7efc5aa4000000000000",
+    "Spirit": "00002da46fb66ff67ff67bf67ff6000020006db46ffe6ffe7ffe6ffe00000000",
+    "Mystical Piece": "01006fb67ffe6ffe7ffe000021b66ffe4ffe7ffe00006c007c007c007c000000",
     "Magical Soul Orb": "000035a8000040004ad600000000000069a47ffe7ffe7ffe7ffe7ffe7ffe0000",
     "Ancient Treasure": "fe00f000fc24fdb4fdb6fdb6e9248000f800fc00e000e000f000f000f001f001"
    },
@@ -140,24 +140,21 @@
     "active": 1,
     "differs": false,
     "diff_regions": [],
-    "power_by_set": {
-     "1": 286365,
-     "2": 286365
-    },
+    "power_by_set": null,
     "diff_scores": {
-     "Magic Stone": 0.01,
-     "Spirit": 0.0,
-     "Mystical Piece": 0.11,
-     "Magical Soul Orb": 0.04,
+     "Magic Stone": 0.05,
+     "Spirit": 0.07,
+     "Mystical Piece": 0.45,
+     "Magical Soul Orb": 0.15,
      "Ancient Treasure": 0.0,
-     "gear ring (info only)": 3.5
+     "gear ring (info only)": 4.71
     }
    },
    "temp_items": null,
    "suspect_temp_gear": false,
    "items": [
     {
-     "slot": "ring",
+     "slot": "weapon",
      "name": "Purple Lightning Ghastly Claws",
      "enhance": 6,
      "grade": "Legendary",
@@ -206,18 +203,76 @@
      "more_below": false,
      "power_conf": 0.82,
      "idx": 1,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 246,
+      "bright": 237,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      }
     },
     {
-     "slot": "ring",
+     "slot": "bottoms",
+     "name": "Flashy Lighting Armor Bottoms",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 6363,
+     "power_base": 3589,
+     "power_bonus": 2774,
+     "item_type": "Lionheart Bottoms",
+     "base_stats": {
+      "HP": "14,493",
+      "PHYS DEF": "319",
+      "PvP ATK DMG Boost": "21.6%",
+      "EVA": "278",
+      "PvP DMG Reduction": "21.6%"
+     },
+     "base_stats_num": {
+      "HP": 14493,
+      "PHYS DEF": 319,
+      "PvP ATK DMG Boost": 21.6,
+      "EVA": 278,
+      "PvP DMG Reduction": 21.6
+     },
+     "additional": {
+      "PvP ATK DMG Boost": "0.4%",
+      "BOSS ATK DMG Boost": "0.9%",
+      "Boss DMG Reduction": "0.6%",
+      "All ATK DMG Boost": "0.4%"
+     },
+     "additional_num": {
+      "PvP ATK DMG Boost": 0.4,
+      "BOSS ATK DMG Boost": 0.9,
+      "Boss DMG Reduction": 0.6,
+      "All ATK DMG Boost": 0.4
+     },
+     "additional_rarity": {
+      "PvP ATK DMG Boost": "C",
+      "BOSS ATK DMG Boost": "B",
+      "Boss DMG Reduction": "C",
+      "All ATK DMG Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 2,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 236,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.22
+     },
+     "rows_source": "label_strip_offline"
+    },
+    {
+     "slot": "secondary_weapon",
      "name": "Fatal Tearer Knuckles",
      "enhance": 7,
      "grade": "Epic",
@@ -260,10 +315,118 @@
      "primal_force_header": false,
      "more_below": false,
      "power_conf": 0.8,
-     "idx": 2,
-     "set": 1,
-     "page": "armor",
-     "pos": "top-right",
+     "idx": 3,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.21
+     }
+    },
+    {
+     "slot": "gloves",
+     "name": "Thousand Souls Armor Gloves",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 3293,
+     "power_base": 1715,
+     "power_bonus": 1578,
+     "item_type": "Lionheart Gloves",
+     "base_stats": {
+      "HP": "6,321",
+      "Accuracy": "239",
+      "Monster ATK DMG Boost": "69.8%",
+      "PvP ATK DMG Boost": "18.7%"
+     },
+     "base_stats_num": {
+      "HP": 6321,
+      "Accuracy": 239,
+      "Monster ATK DMG Boost": 69.8,
+      "PvP ATK DMG Boost": 18.7
+     },
+     "additional": {
+      "PvP DMG Reduction": "0.6%",
+      "Monster ATK DMG Boost": "0.7%",
+      "Boss ATK DMG Boost": "0.6%",
+      "Debilitation RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "PvP DMG Reduction": 0.6,
+      "Monster ATK DMG Boost": 0.7,
+      "Boss ATK DMG Boost": 0.6,
+      "Debilitation RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "PvP DMG Reduction": "B",
+      "Monster ATK DMG Boost": "B",
+      "Boss ATK DMG Boost": "C",
+      "Debilitation RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.89,
+     "idx": 4,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.22
+     },
+     "rows_source": "label_strip_offline"
+    },
+    {
+     "slot": "top",
+     "name": "Thousand Souls Armor Top",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 5233,
+     "power_base": 2539,
+     "power_bonus": 2694,
+     "item_type": "Lionheart Top",
+     "base_stats": {
+      "PHYS DEF": "585",
+      "Spell DEF": "585",
+      "Monster DMG Reduction": "75.3%",
+      "CRIT ATK DMG Boost": "92.9%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 585,
+      "Spell DEF": 585,
+      "Monster DMG Reduction": 75.3,
+      "CRIT ATK DMG Boost": 92.9
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "1.6%",
+      "Boss DMG Reduction": "0.6%",
+      "Debilitation RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 1.6,
+      "Boss DMG Reduction": 0.6,
+      "Debilitation RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "C",
+      "Boss DMG Reduction": "C",
+      "Debilitation RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
@@ -272,7 +435,63 @@
      }
     },
     {
-     "slot": "ring",
+     "slot": "boots",
+     "name": "Thousand Souls Armor BootS",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 3899,
+     "power_base": 1855,
+     "power_bonus": 2044,
+     "item_type": "Lionheart Boots",
+     "base_stats": {
+      "HP": "6,820",
+      "PHYS DEF": "291",
+      "EVA": "258",
+      "All ATK DMG Boost": "18.5%"
+     },
+     "base_stats_num": {
+      "HP": 6820,
+      "PHYS DEF": 291,
+      "EVA": 258,
+      "All ATK DMG Boost": 18.5
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%",
+      "BOSS ATK DMG Boost": "0.9%",
+      "Debilitation Success Boost": "2.2%",
+      "Knockdown RES Boost": "4.5%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8,
+      "BOSS ATK DMG Boost": 0.9,
+      "Debilitation Success Boost": 2.2,
+      "Knockdown RES Boost": 4.5
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B",
+      "BOSS ATK DMG Boost": "B",
+      "Debilitation Success Boost": "B",
+      "Knockdown RES Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 6,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 254,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.22
+     },
+     "rows_source": "label_strip_offline"
+    },
+    {
+     "slot": "necklace",
      "name": "Spacetime Necklace",
      "enhance": 8,
      "grade": "Epic",
@@ -283,11 +502,13 @@
      "power_bonus": 2519,
      "item_type": "Common Necklace",
      "base_stats": {
+      "MP": "1,985",
       "PHYS ATK": "579",
       "CRIT": "479",
       "Boss DMG Reduction": "75.3%"
      },
      "base_stats_num": {
+      "MP": 1985,
       "PHYS ATK": 579,
       "CRIT": 479,
       "Boss DMG Reduction": 75.3
@@ -309,29 +530,76 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "1,985"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 1,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
+     },
+     "rows_source": "label_strip_offline"
+    },
+    {
+     "slot": "earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 2091,
+     "power_base": 1058,
+     "power_bonus": 1033,
+     "item_type": "Common Earrings",
+     "base_stats": {
+      "PHYS DEF": "220",
+      "Spell DEF": "220",
+      "Basic DMG Reduction": "34.6%",
+      "Monster DMG Reduction": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 220,
+      "Spell DEF": 220,
+      "Basic DMG Reduction": 34.6,
+      "Monster DMG Reduction": 36.7
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "2.4%",
+      "Silence RES Boost": "1.5%",
+      "Knockdown Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 2.4,
+      "Silence RES Boost": 1.5,
+      "Knockdown Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "B",
+      "Silence RES Boost": "C",
+      "Knockdown Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 2,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.23
      }
     },
     {
-     "slot": "ring",
+     "slot": "bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 7,
-     "grade": null,
+     "grade": "Epic",
      "bound": null,
      "tier": null,
      "power": 5778,
@@ -339,11 +607,13 @@
      "power_bonus": 2752,
      "item_type": "Common Bracelet",
      "base_stats": {
+      "MP": "1,840",
       "Spell ATK": "536",
       "Spell DEF": "542",
       "Bash ATK DMG Boost": "86.1%"
      },
      "base_stats_num": {
+      "MP": 1840,
       "Spell ATK": 536,
       "Spell DEF": 542,
       "Bash ATK DMG Boost": 86.1
@@ -365,17 +635,65 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "1,840"
-      }
-     ],
      "power_conf": 0.8,
-     "idx": 2,
-     "set": 2,
-     "page": "accessory",
-     "pos": "top-right",
+     "grade_source": "title_color",
+     "idx": 3,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.21
+     },
+     "rows_source": "label_strip_offline"
+    },
+    {
+     "slot": "medallion",
+     "name": "Crimson Bloom Medallion",
+     "enhance": 6,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 1269,
+     "power_base": 700,
+     "power_bonus": 569,
+     "item_type": "Common Medallion",
+     "base_stats": {
+      "Monster ATK DMG Boost": "37.5%",
+      "CRIT EVA": "245",
+      "Monster Accuracy Boost": "74",
+      "CRIT DMG Reduction": "45.6%"
+     },
+     "base_stats_num": {
+      "Monster ATK DMG Boost": 37.5,
+      "CRIT EVA": 245,
+      "Monster Accuracy Boost": 74,
+      "CRIT DMG Reduction": 45.6
+     },
+     "additional": {
+      "PvP ATK DMG Boost": "0.4%",
+      "Skill DMG Reduction": "1.5%",
+      "Debilitation Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "PvP ATK DMG Boost": 0.4,
+      "Skill DMG Reduction": 1.5,
+      "Debilitation Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "PvP ATK DMG Boost": "C",
+      "Skill DMG Reduction": "A",
+      "Debilitation Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.82,
+     "idx": 4,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
@@ -427,22 +745,74 @@
      "primal_force_header": false,
      "more_below": false,
      "power_conf": 0.8,
-     "idx": 3,
-     "set": 2,
-     "page": "accessory",
-     "pos": "mid-left",
+     "idx": 5,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.21
      }
+    },
+    {
+     "slot": "charm",
+     "name": "Primal Charm",
+     "enhance": null,
+     "grade": "Primal",
+     "bound": null,
+     "tier": null,
+     "power": 1348,
+     "power_base": 700,
+     "power_bonus": 648,
+     "item_type": "Common Charm",
+     "base_stats": {
+      "Monster DMG Reduction": "37.5%",
+      "CRIT": "245",
+      "Monster EVA Boost": "74",
+      "Bash ATK DMG Boost": "45.6%"
+     },
+     "base_stats_num": {
+      "Monster DMG Reduction": 37.5,
+      "CRIT": 245,
+      "Monster EVA Boost": 74,
+      "Bash ATK DMG Boost": 45.6
+     },
+     "additional": {
+      "PvP ATK DMG Boost": "0.4%",
+      "Debilitation RES Boost": "1.5%",
+      "Knockdown Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "PvP ATK DMG Boost": 0.4,
+      "Debilitation RES Boost": 1.5,
+      "Knockdown Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "PvP ATK DMG Boost": "C",
+      "Debilitation RES Boost": "C",
+      "Knockdown Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 6,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": true,
+      "waited_s": 0.22
+     }
     }
    ],
    "list_power": null,
-   "profile_power": 286365,
+   "profile_power": 286551,
    "started_at": "2026-12-12T04:06:34-08:00",
-   "resumed_at": null,
+   "resumed_at": "2026-12-12T04:42:34-08:00",
    "images": {
     "character": "images/2026-12-12/toquefatal-_character.png",
     "equip": "images/2026-12-12/toquefatal-_equip.png",
@@ -461,10 +831,10 @@
  "changes": [],
  "latest": {
   "rank": 10,
-  "level": 125,
-  "power": 286365,
+  "level": 126,
+  "power": 286551,
   "class": "Lionheart",
   "clan": "INVICTUS ツ",
-  "scanned_at": "2026-12-12T04:06:34-08:00"
+  "scanned_at": "2026-12-12T04:42:34-08:00"
  }
 }

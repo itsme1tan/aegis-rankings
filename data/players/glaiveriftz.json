@@ -5,6 +5,8 @@
   "GlaiveRiftz"
  ],
  "is_me": false,
+ "best_power": 297969,
+ "best_power_at": "2026-12-12T04:46:19-08:00",
  "main_class": null,
  "class_switch": null,
  "possible_leveling_alt": null,
@@ -42,11 +44,53 @@
    "scan_id": "2026-12-12",
    "w": 625,
    "h": 1000
+  },
+  "items": {
+   "armor_top-left": {
+    "path": "img/glaiveriftz/items/armor_top-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_top-right": {
+    "path": "img/glaiveriftz/items/armor_top-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_mid-left": {
+    "path": "img/glaiveriftz/items/armor_mid-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_mid-right": {
+    "path": "img/glaiveriftz/items/armor_mid-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_bottom-left": {
+    "path": "img/glaiveriftz/items/armor_bottom-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_bottom-right": {
+    "path": "img/glaiveriftz/items/armor_bottom-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_top-left": {
+    "path": "img/glaiveriftz/items/accessories_top-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_top-right": {
+    "path": "img/glaiveriftz/items/accessories_top-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_mid-left": {
+    "path": "img/glaiveriftz/items/accessories_mid-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_bottom-left": {
+    "path": "img/glaiveriftz/items/accessories_bottom-left.webp",
+    "scan_id": "2026-12-12"
+   }
   }
  },
  "history": [
   {
-   "rank": 19,
+   "rank": 10,
    "level": 111,
    "class": "Lancer",
    "main_class": null,
@@ -103,14 +147,14 @@
      "One Earth": "Locked",
      "United Protection": "Locked"
     },
-    "divine_dragon_descent": {
-     "Pressure Points": "6 unlocked(22 stat(s))"
-    },
     "divine_chart": {
      "Hwayang": "4",
      "Haryeon": "6",
      "Yuwoon": "4",
      "Gangrim": "6"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(22 stat(s))"
     }
    },
    "train_numeric": {
@@ -175,14 +219,13 @@
     "active": 1,
     "differs": false,
     "diff_regions": [],
-    "power_by_set": {
-     "1": 297969,
-     "2": 297969
-    },
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
     "diff_scores": {
-     "Magic Stone": 0.06,
-     "Spirit": 0.13,
-     "Magical Soul Orb": 0.19,
+     "Magic Stone": 0.04,
+     "Spirit": 0.14,
+     "Mystical Piece": 0.1,
+     "Magical Soul Orb": 0.15,
      "Ancient Treasure": 0.0,
      "gear ring (info only)": 3.79
     }
@@ -194,15 +237,46 @@
     "reasons": []
    },
    "is_me": false,
+   "best_power": 297969,
+   "best_power_at": "2026-12-12T04:46:19-08:00",
+   "last_seen_rank": 19,
+   "last_seen_rank_date": "2026-12-12",
+   "page_power": {
+    "armor": 31148,
+    "accessories": 17852
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 4,
+     "empty": 2,
+     "unread": [],
+     "circles_detected": 4
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
    "scan_id": "2026-12-12",
-   "scanned_at": "2026-12-12T04:06:34-08:00",
-   "read_at": "2026-12-12T04:13:36-08:00",
+   "scanned_at": "2026-12-12T04:42:34-08:00",
+   "read_at": "2026-12-12T04:46:19-08:00",
    "list_power": 270321,
    "profile_power": 297969,
    "power": 297969,
    "items": [
     {
-     "slot": "ring",
+     "slot": "weapon",
      "name": "Dragon Frenzy Halberd",
      "enhance": 6,
      "grade": "Legendary",
@@ -248,18 +322,19 @@
      "more_below": false,
      "power_conf": 0.83,
      "idx": 1,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
-     }
+     },
+     "crop": "items/glaiveriftz_item_armor_top-left.png"
     },
     {
-     "slot": "ring",
+     "slot": "bottoms",
      "name": "Skytiger Combat Uniform",
      "enhance": 8,
      "grade": "Epic",
@@ -270,11 +345,13 @@
      "power_bonus": 3033,
      "item_type": "Lancer Bottoms",
      "base_stats": {
+      "HP": "13,647",
       "PHYS DEF": "291",
       "PvP DMG Reduction": "20.2%",
       "EVA": "258"
      },
      "base_stats_num": {
+      "HP": 13647,
       "PHYS DEF": 291,
       "PvP DMG Reduction": 20.2,
       "EVA": 258
@@ -296,26 +373,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "13,647"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 2,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "top-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/glaiveriftz_item_armor_top-right.png",
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "secondary_weapon",
      "name": "Skytear Short Polearm",
      "enhance": 8,
      "grade": "Epic",
@@ -359,18 +432,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 3,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/glaiveriftz_item_armor_mid-left.png"
     },
     {
-     "slot": "ring",
+     "slot": "gloves",
      "name": "Skytiger Combat Gloves",
      "enhance": 8,
      "grade": "Epic",
@@ -381,11 +455,13 @@
      "power_bonus": 1895,
      "item_type": "Lancer Gloves",
      "base_stats": {
+      "HP": "6,820",
       "Accuracy": "258",
       "Monster ATK DMG Boost": "75.3%",
       "PvP DMG Reduction": "20.2%"
      },
      "base_stats_num": {
+      "HP": 6820,
       "Accuracy": 258,
       "Monster ATK DMG Boost": 75.3,
       "PvP DMG Reduction": 20.2
@@ -410,26 +486,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "6,820"
-      }
-     ],
      "power_conf": 0.82,
      "idx": 4,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.23
-     }
+      "waited_s": 0.22
+     },
+     "crop": "items/glaiveriftz_item_armor_mid-right.png",
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "top",
      "name": "True Demon Combat Uniform",
      "enhance": 8,
      "grade": "Epic",
@@ -458,18 +530,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 5,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "bottom-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
-     }
+      "waited_s": 0.28
+     },
+     "crop": "items/glaiveriftz_item_armor_bottom-left.png"
     },
     {
-     "slot": "ring",
+     "slot": "boots",
      "name": "Skytiger Combat Boots",
      "enhance": 8,
      "grade": "Epic",
@@ -480,11 +553,13 @@
      "power_bonus": 2053,
      "item_type": "Lancer Boots",
      "base_stats": {
+      "HP": "6,820",
       "PHYS DEF": "291",
       "EVA": "258",
       "All DMG Reduction": "18.5%"
      },
      "base_stats_num": {
+      "HP": 6820,
       "PHYS DEF": 291,
       "EVA": 258,
       "All DMG Reduction": 18.5
@@ -509,26 +584,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "6,820"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 6,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/glaiveriftz_item_armor_bottom-right.png",
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "necklace",
      "name": "Spacetime Necklace",
      "enhance": 7,
      "grade": "Epic",
@@ -539,14 +610,14 @@
      "power_bonus": 2091,
      "item_type": "Common Necklace",
      "base_stats": {
+      "MP": "1,840",
       "PHYS ATK": "536",
-      "Boss DMG Reduction": "69.8%",
-      "MP": "1,840"
+      "Boss DMG Reduction": "69.8%"
      },
      "base_stats_num": {
+      "MP": 1840,
       "PHYS ATK": 536,
-      "Boss DMG Reduction": 69.8,
-      "MP": 1840
+      "Boss DMG Reduction": 69.8
      },
      "additional": {},
      "additional_num": {},
@@ -555,18 +626,20 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 1,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
-     }
+      "waited_s": 0.15
+     },
+     "crop": "items/glaiveriftz_item_accessories_top-left.png",
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "grade": "Epic",
@@ -595,21 +668,22 @@
      "more_below": false,
      "power_conf": 0.82,
      "idx": 2,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "top-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.21
-     }
+      "waited_s": 0.29
+     },
+     "crop": "items/glaiveriftz_item_accessories_top-right.png"
     },
     {
-     "slot": "ring",
+     "slot": "bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 7,
-     "grade": null,
+     "grade": "Epic",
      "bound": null,
      "tier": null,
      "power": 5751,
@@ -617,16 +691,16 @@
      "power_bonus": 2725,
      "item_type": "Common Bracelet",
      "base_stats": {
+      "MP": "1,840",
       "Spell ATK": "536",
       "Spell DEF": "542",
-      "Bash ATK DMG Boost": "86.1%",
-      "MP": "1,840"
+      "Bash ATK DMG Boost": "86.1%"
      },
      "base_stats_num": {
+      "MP": 1840,
       "Spell ATK": 536,
       "Spell DEF": 542,
-      "Bash ATK DMG Boost": 86.1,
-      "MP": 1840
+      "Bash ATK DMG Boost": 86.1
      },
      "additional": {},
      "additional_num": {},
@@ -634,16 +708,19 @@
      "primal_force_header": true,
      "more_below": false,
      "power_conf": 0.8,
+     "grade_source": "title_color",
      "idx": 3,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.28
-     }
+      "waited_s": 0.22
+     },
+     "crop": "items/glaiveriftz_item_accessories_mid-left.png",
+     "rows_source": "label_strip_offline"
     },
     {
      "slot": "ring",
@@ -692,98 +769,91 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 5,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 249,
+      "bright": 250,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
-     }
+      "waited_s": 0.28
+     },
+     "crop": "items/glaiveriftz_item_accessories_bottom-left.png"
     }
    ],
    "items_deduped": 0,
    "gear": [
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Weapon",
      "name": "Dragon Frenzy Halberd",
      "enhance": 6,
      "power": 9023
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Bottoms",
      "name": "Skytiger Combat Uniform",
      "enhance": 8,
      "power": 5807
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Secondary Weapon",
      "name": "Skytear Short Polearm",
      "enhance": 8,
      "power": 3608
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Gloves",
      "name": "Skytiger Combat Gloves",
      "enhance": 8,
      "power": 3610
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Top",
      "name": "True Demon Combat Uniform",
      "enhance": 8,
      "power": 5192
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Boots",
      "name": "Skytiger Combat Boots",
      "enhance": 8,
      "power": 3908
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Necklace",
      "name": "Spacetime Necklace",
      "enhance": 7,
      "power": 4406
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "power": 2033
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 7,
      "power": 5751
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Ring",
      "name": "Heavenly Connection Ring",
      "enhance": 7,
      "power": 5662
     }
-   ],
-   "equip_fp": {
-    "Magic Stone": "000000002d5a3f7e3ffe3ffe2d7a40005e847ebc7fbc7ebc5aa4000000000000",
-    "Spirit": "7ffe5ffe7ffe7db67ffe0000000008006db67f2e003601fe7dfe6c007c000000",
-    "Magical Soul Orb": "000035a0000040004a5600000000000069a47ffe7ffe7ffe7ffe7fde7ffe0000",
-    "Ancient Treasure": "ff809000ec20edb4edb6edb6e9248000f800fc00fc00f000f000f000f000f000"
-   },
-   "started_at": "2026-12-12T04:06:34-08:00",
-   "resumed_at": null
+   ]
   }
  ],
  "changes": [],

@@ -4,7 +4,7 @@
  "slug": "sheikzadatv",
  "history": [
   {
-   "scanned_at": "2026-12-12T04:06:34-08:00",
+   "scanned_at": "2026-12-12T04:42:34-08:00",
    "scan_id": "2026-12-12",
    "rank": 1,
    "level": 135,
@@ -130,35 +130,31 @@
     }
    },
    "equip_fp": {
-    "Magic Stone": "0000200031423d7e3f7e3f7e3d5a40005ab47abc7ebc7ebc5ab4000000000000",
-    "Spirit": "00006db47c767f7c7ff47ff67ff4000064006c007db67dfe7dfe71b600000000",
-    "Mystical Piece": "00006df66dfe7ffe7dfe403060746dfe7ffefffe60007c00fc00fc007c000000",
-    "Magical Soul Orb": "000035a000004a007a5600000000000069a47ffe7ffe7ffe7ffe7ffe7ffe0000",
+    "Magic Stone": "0000200031463d7e3d7e3d7e3d5a40007ab47abc7ebc7ebc5ab4000000000000",
+    "Spirit": "00006db47d667f7c7ff67ff67ff4000064006c007db67dfe7dfe71b600000000",
+    "Mystical Piece": "00006df66dfe6ffe7ffe603060746dfe7ffefffe60007c00fc00fc00fc000000",
+    "Magical Soul Orb": "000035a800004a00525600000000000029a47ffe7ffe7ffe7ffe7ffe7ffe0000",
     "Ancient Treasure": "fe00d000fc24fdb4fdb6fdb6e9248000f800fc00e000e000f000f000f001f001"
    },
    "equip_sets": {
     "active": 1,
     "differs": false,
     "diff_regions": [],
-    "power_by_set": {
-     "1": 384909,
-     "2": 384909
-    },
+    "power_by_set": null,
     "diff_scores": {
-     "Magic Stone": 0.12,
-     "Spirit": 0.08,
-     "Mystical Piece": 0.63,
+     "Magic Stone": 0.1,
+     "Spirit": 0.03,
+     "Mystical Piece": 0.73,
      "Magical Soul Orb": 0.13,
      "Ancient Treasure": 0.0,
-     "gear ring (info only)": 5.48
-    },
-    "confirmed": true
+     "gear ring (info only)": 5.63
+    }
    },
    "temp_items": null,
    "suspect_temp_gear": false,
    "items": [
     {
-     "slot": "ring",
+     "slot": "weapon",
      "name": "Mirage Butterfly Staff",
      "enhance": 6,
      "grade": "Legendary",
@@ -202,18 +198,18 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 1,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 252,
+      "bright": 251,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      }
     },
     {
-     "slot": "ring",
+     "slot": "bottoms",
      "name": "Divine Soul Bottoms",
      "enhance": 8,
      "grade": "Epic",
@@ -224,11 +220,13 @@
      "power_bonus": 3023,
      "item_type": "Spirit Summoner Bottoms",
      "base_stats": {
+      "HP": "13,647",
       "PHYS DEF": "291",
       "PvP ATK DMG Boost": "20.2%",
       "EVA": "258"
      },
      "base_stats_num": {
+      "HP": 13647,
       "PHYS DEF": 291,
       "PvP ATK DMG Boost": 20.2,
       "EVA": 258
@@ -253,29 +251,24 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "13,647"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 2,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "top-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
-     }
+      "waited_s": 0.23
+     },
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "secondary_weapon",
      "name": "Abyssal Specter Doll",
      "enhance": 8,
-     "grade": null,
+     "grade": "Epic",
      "bound": null,
      "tier": null,
      "power": 2101,
@@ -313,9 +306,10 @@
      "primal_force_header": true,
      "more_below": false,
      "power_conf": 0.89,
+     "grade_source": "title_color",
      "idx": 3,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
@@ -325,7 +319,7 @@
      }
     },
     {
-     "slot": "ring",
+     "slot": "gloves",
      "name": "Divine Soul Gloves",
      "enhance": 8,
      "grade": "Epic",
@@ -336,11 +330,13 @@
      "power_bonus": 1840,
      "item_type": "Spirit Summoner Gloves",
      "base_stats": {
+      "HP": "6,820",
       "Accuracy": "258",
       "Monster ATK DMG Boost": "75.3%",
       "PvP ATK DMG Boost": "20.2%"
      },
      "base_stats_num": {
+      "HP": 6820,
       "Accuracy": 258,
       "Monster ATK DMG Boost": 75.3,
       "PvP ATK DMG Boost": 20.2
@@ -359,78 +355,21 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "6,820"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 4,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.23
-     }
-    },
-    {
-     "slot": "ring",
-     "name": "Divine Soul Top",
-     "enhance": 8,
-     "grade": "Divine",
-     "bound": null,
-     "tier": null,
-     "power": 5231,
-     "power_base": 2539,
-     "power_bonus": 2692,
-     "item_type": "Spirit Summoner Top",
-     "base_stats": {
-      "PHYS DEF": "585",
-      "Spell DEF": "585",
-      "Monster DMG Reduction": "75.3%",
-      "CRIT ATK DMG Boost": "92.9%"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 585,
-      "Spell DEF": 585,
-      "Monster DMG Reduction": 75.3,
-      "CRIT ATK DMG Boost": 92.9
-     },
-     "additional": {
-      "CRIT ATK DMG Boost": "1.2%",
-      "Boss ATK DMG Boost": "0.6%",
-      "Silence Success Boost": "1.5%"
-     },
-     "additional_num": {
-      "CRIT ATK DMG Boost": 1.2,
-      "Boss ATK DMG Boost": 0.6,
-      "Silence Success Boost": 1.5
-     },
-     "additional_rarity": {
-      "CRIT ATK DMG Boost": "C",
-      "Boss ATK DMG Boost": "C",
-      "Silence Success Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 5,
-     "set": 1,
-     "page": "armor",
-     "pos": "bottom-left",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "boots",
      "name": "Awakened Azure Spirit Boots",
      "enhance": 6,
      "grade": "Legendary",
@@ -441,12 +380,14 @@
      "power_bonus": 2229,
      "item_type": "Spirit Summoner Boots",
      "base_stats": {
+      "HP": "7,246",
       "PHYS DEF": "319",
       "EVA": "278",
       "All ATK DMG Boost": "18.9%",
       "All DMG Reduction": "18.9%"
      },
      "base_stats_num": {
+      "HP": 7246,
       "PHYS DEF": 319,
       "EVA": 278,
       "All ATK DMG Boost": 18.9,
@@ -469,26 +410,21 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "7,246"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 6,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 242,
+      "bright": 237,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
-     }
+      "waited_s": 0.29
+     },
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "necklace",
      "name": "Heavenly Connection Necklace",
      "enhance": 6,
      "grade": "Legendary",
@@ -499,12 +435,14 @@
      "power_bonus": 2522,
      "item_type": "Common Necklace",
      "base_stats": {
+      "MP": "2,149",
       "PHYS ATK": "599",
       "CRIT": "515",
       "Boss DMG Reduction": "81.8%",
       "CRIT EVA": "515"
      },
      "base_stats_num": {
+      "MP": 2149,
       "PHYS ATK": 599,
       "CRIT": 515,
       "Boss DMG Reduction": 81.8,
@@ -530,26 +468,21 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "2,149"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 1,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 253,
+      "bright": 252,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
-     }
+      "waited_s": 0.15
+     },
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "grade": "Epic",
@@ -593,21 +526,21 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 2,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "top-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
+      "waited_s": 0.29
      }
     },
     {
-     "slot": "ring",
+     "slot": "bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 8,
-     "grade": null,
+     "grade": "Epic",
      "bound": null,
      "tier": null,
      "power": 6309,
@@ -615,11 +548,13 @@
      "power_bonus": 3283,
      "item_type": "Common Bracelet",
      "base_stats": {
+      "MP": "1,985",
       "Spell ATK": "579",
       "Spell DEF": "585",
       "Bash ATK DMG Boost": "92.9%"
      },
      "base_stats_num": {
+      "MP": 1985,
       "Spell ATK": 579,
       "Spell DEF": 585,
       "Bash ATK DMG Boost": 92.9
@@ -644,29 +579,25 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "1,985"
-      }
-     ],
      "power_conf": 0.8,
+     "grade_source": "title_color",
      "idx": 3,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "medallion",
      "name": "Flying Tiger Medallion",
      "enhance": null,
-     "grade": null,
+     "grade": "Epic",
      "bound": null,
      "tier": null,
      "power": 753,
@@ -703,15 +634,16 @@
      },
      "primal_force_header": false,
      "more_below": false,
+     "grade_source": "title_color",
      "idx": 4,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.29
+      "waited_s": 0.21
      }
     },
     {
@@ -758,18 +690,18 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 5,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 247,
+      "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.29
+      "waited_s": 0.21
      }
     },
     {
-     "slot": "ring",
+     "slot": "charm",
      "name": "Primal Charm",
      "enhance": null,
      "grade": "Epic",
@@ -807,21 +739,21 @@
      "primal_force_header": false,
      "more_below": false,
      "idx": 6,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "bottom-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.22
+      "waited_s": 0.23
      }
     }
    ],
    "list_power": null,
    "profile_power": 384909,
    "started_at": "2026-12-12T04:06:34-08:00",
-   "resumed_at": null,
+   "resumed_at": "2026-12-12T04:42:34-08:00",
    "images": {
     "character": "images/2026-12-12/sheikzadatv_character.png",
     "equip": "images/2026-12-12/sheikzadatv_equip.png",
@@ -844,6 +776,6 @@
   "power": 384909,
   "class": "Spirit Summoner",
   "clan": "Vikings",
-  "scanned_at": "2026-12-12T04:06:34-08:00"
+  "scanned_at": "2026-12-12T04:42:34-08:00"
  }
 }

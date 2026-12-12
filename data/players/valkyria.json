@@ -5,6 +5,8 @@
   "Valkyria"
  ],
  "is_me": false,
+ "best_power": 278843,
+ "best_power_at": "2026-12-12T04:45:36-08:00",
  "main_class": null,
  "class_switch": null,
  "possible_leveling_alt": null,
@@ -42,6 +44,56 @@
    "scan_id": "2026-12-12",
    "w": 625,
    "h": 1000
+  },
+  "items": {
+   "armor_top-left": {
+    "path": "img/valkyria/items/armor_top-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_top-right": {
+    "path": "img/valkyria/items/armor_top-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_mid-left": {
+    "path": "img/valkyria/items/armor_mid-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_mid-right": {
+    "path": "img/valkyria/items/armor_mid-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_bottom-left": {
+    "path": "img/valkyria/items/armor_bottom-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_bottom-right": {
+    "path": "img/valkyria/items/armor_bottom-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_top-left": {
+    "path": "img/valkyria/items/accessories_top-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_top-right": {
+    "path": "img/valkyria/items/accessories_top-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_mid-left": {
+    "path": "img/valkyria/items/accessories_mid-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_mid-right": {
+    "path": "img/valkyria/items/accessories_mid-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_bottom-left": {
+    "path": "img/valkyria/items/accessories_bottom-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_bottom-right": {
+    "path": "img/valkyria/items/accessories_bottom-right.webp",
+    "scan_id": "2026-12-12"
+   }
   }
  },
  "history": [
@@ -103,14 +155,14 @@
      "One Earth": "Locked",
      "United Protection": "Locked"
     },
-    "divine_dragon_descent": {
-     "Pressure Points": "6 unlocked(18 stat(s))"
-    },
     "divine_chart": {
      "Hwayang": "4",
      "Haryeon": "8",
      "Yuwoon": "6",
      "Gangrim": "5"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(18 stat(s))"
     }
    },
    "train_numeric": {
@@ -175,16 +227,15 @@
     "active": 1,
     "differs": false,
     "diff_regions": [],
-    "power_by_set": {
-     "1": 278843,
-     "2": 278843
-    },
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
     "diff_scores": {
-     "Magic Stone": 0.06,
-     "Spirit": 0.1,
-     "Magical Soul Orb": 0.13,
+     "Magic Stone": 0.01,
+     "Spirit": 0.03,
+     "Mystical Piece": 0.04,
+     "Magical Soul Orb": 0.06,
      "Ancient Treasure": 0.0,
-     "gear ring (info only)": 3.4
+     "gear ring (info only)": 6.41
     }
    },
    "temp_items": null,
@@ -194,15 +245,46 @@
     "reasons": []
    },
    "is_me": false,
+   "best_power": 278843,
+   "best_power_at": "2026-12-12T04:45:36-08:00",
+   "last_seen_rank": 16,
+   "last_seen_rank_date": "2026-12-12",
+   "page_power": {
+    "armor": 25318,
+    "accessories": 20776
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 6
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
    "scan_id": "2026-12-12",
-   "scanned_at": "2026-12-12T04:06:34-08:00",
-   "read_at": "2026-12-12T04:12:41-08:00",
+   "scanned_at": "2026-12-12T04:42:34-08:00",
+   "read_at": "2026-12-12T04:45:36-08:00",
    "list_power": 279613,
    "profile_power": 278843,
    "power": 278843,
    "items": [
     {
-     "slot": "ring",
+     "slot": "weapon",
      "name": "Demonic Dragon Horn BOW",
      "enhance": 6,
      "grade": "Legendary",
@@ -243,18 +325,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 1,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
       "bright": 248,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
-     }
+     },
+     "crop": "items/valkyria_item_armor_top-left.png"
     },
     {
-     "slot": "ring",
+     "slot": "bottoms",
      "name": "Spirit Suppression Martial Uniform Bottom",
      "enhance": 7,
      "grade": "Epic",
@@ -265,11 +348,13 @@
      "power_bonus": 2551,
      "item_type": "Arbalist Bottoms",
      "base_stats": {
+      "HP": "12,648",
       "PHYS DEF": "270",
       "PvP ATK DMG Boost": "18.7%",
       "EVA": "239"
      },
      "base_stats_num": {
+      "HP": 12648,
       "PHYS DEF": 270,
       "PvP ATK DMG Boost": 18.7,
       "EVA": 239
@@ -291,26 +376,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "12,648"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 2,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "top-right",
      "read_quality": {
       "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.23
-     }
+      "waited_s": 0.28
+     },
+     "crop": "items/valkyria_item_armor_top-right.png",
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "secondary_weapon",
      "name": "Ascending Dragon Quiver",
      "enhance": 7,
      "grade": "Epic",
@@ -355,18 +436,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 3,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.23
-     }
+      "waited_s": 0.22
+     },
+     "crop": "items/valkyria_item_armor_mid-left.png"
     },
     {
-     "slot": "ring",
+     "slot": "gloves",
      "name": "Spirit Suppression Martial Uniform Gloves",
      "enhance": 7,
      "grade": "Epic",
@@ -377,11 +459,13 @@
      "power_bonus": 1691,
      "item_type": "Arbalist Gloves",
      "base_stats": {
+      "HP": "6,321",
       "Accuracy": "239",
       "Monster ATK DMG Boost": "69.8%",
       "PvP ATK DMG Boost": "18.7%"
      },
      "base_stats_num": {
+      "HP": 6321,
       "Accuracy": 239,
       "Monster ATK DMG Boost": 69.8,
       "PvP ATK DMG Boost": 18.7
@@ -406,26 +490,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "6,321"
-      }
-     ],
      "power_conf": 0.82,
      "idx": 4,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "mid-right",
      "read_quality": {
-      "bright": 252,
+      "bright": 251,
       "settled": true,
       "reread": false,
-      "waited_s": 0.3
-     }
+      "waited_s": 0.23
+     },
+     "crop": "items/valkyria_item_armor_mid-right.png",
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "top",
      "name": "Spirit Suppression Martial Uniform Top",
      "enhance": 8,
      "grade": "Epic",
@@ -466,18 +546,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 5,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "bottom-left",
      "read_quality": {
       "bright": 253,
       "settled": true,
       "reread": false,
-      "waited_s": 0.23
-     }
+      "waited_s": 0.21
+     },
+     "crop": "items/valkyria_item_armor_bottom-left.png"
     },
     {
-     "slot": "ring",
+     "slot": "boots",
      "name": "Spirit Suppression Martial Uniform Shoes",
      "enhance": 8,
      "grade": "Epic",
@@ -488,11 +569,13 @@
      "power_bonus": 2007,
      "item_type": "Arbalist Boots",
      "base_stats": {
+      "HP": "6,820",
       "PHYS DEF": "291",
       "EVA": "258",
       "All ATK DMG Boost": "18.5%"
      },
      "base_stats_num": {
+      "HP": 6820,
       "PHYS DEF": 291,
       "EVA": 258,
       "All ATK DMG Boost": 18.5
@@ -520,26 +603,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "6,820"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 6,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 246,
+      "bright": 247,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
-     }
+      "waited_s": 0.23
+     },
+     "crop": "items/valkyria_item_armor_bottom-right.png",
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "necklace",
      "name": "Heavenly Connection Necklace",
      "enhance": 6,
      "grade": "Legendary",
@@ -550,12 +629,14 @@
      "power_bonus": null,
      "item_type": "Common Necklace",
      "base_stats": {
+      "MP": "2,149",
       "PHYS ATK": "599",
       "CRIT": "515",
       "Boss DMG Reduction": "81.8%",
       "CRIT EVA": "515"
      },
      "base_stats_num": {
+      "MP": 2149,
       "PHYS ATK": 599,
       "CRIT": 515,
       "Boss DMG Reduction": 81.8,
@@ -581,26 +662,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "2,149"
-      }
-     ],
      "power_conf": 0.0,
      "idx": 1,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 251,
+      "bright": 253,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
-     }
+     },
+     "crop": "items/valkyria_item_accessories_top-left.png",
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "grade": "Epic",
@@ -644,21 +721,22 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 2,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "top-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
-     }
+      "waited_s": 0.21
+     },
+     "crop": "items/valkyria_item_accessories_top-right.png"
     },
     {
-     "slot": "ring",
+     "slot": "bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 7,
-     "grade": null,
+     "grade": "Epic",
      "bound": null,
      "tier": null,
      "power": 5839,
@@ -666,11 +744,13 @@
      "power_bonus": 2813,
      "item_type": "Common Bracelet",
      "base_stats": {
+      "MP": "1,840",
       "Spell ATK": "536",
       "Spell DEF": "542",
       "Bash ATK DMG Boost": "86.1%"
      },
      "base_stats_num": {
+      "MP": 1840,
       "Spell ATK": 536,
       "Spell DEF": 542,
       "Bash ATK DMG Boost": 86.1
@@ -698,26 +778,23 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "1,840"
-      }
-     ],
      "power_conf": 0.8,
+     "grade_source": "title_color",
      "idx": 3,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
-     }
+      "waited_s": 0.28
+     },
+     "crop": "items/valkyria_item_accessories_mid-left.png",
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "medallion",
      "name": "Flying Tiger Medallion",
      "enhance": null,
      "grade": "Epic",
@@ -761,15 +838,16 @@
      "more_below": false,
      "power_conf": 0.84,
      "idx": 4,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.23
-     }
+      "waited_s": 0.22
+     },
+     "crop": "items/valkyria_item_accessories_mid-right.png"
     },
     {
      "slot": "ring",
@@ -816,18 +894,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 5,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "bottom-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.24
-     }
+      "waited_s": 0.21
+     },
+     "crop": "items/valkyria_item_accessories_bottom-left.png"
     },
     {
-     "slot": "ring",
+     "slot": "charm",
      "name": "Primal Charm",
      "enhance": null,
      "grade": "Primal",
@@ -868,112 +947,105 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 6,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "bottom-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": true,
       "waited_s": 0.23
-     }
+     },
+     "crop": "items/valkyria_item_accessories_bottom-right.png"
     }
    ],
-   "items_deduped": 4,
+   "items_deduped": 0,
    "gear": [
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Weapon",
      "name": "Demonic Dragon Horn BOW",
      "enhance": 6,
      "power": 5463
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Bottoms",
      "name": "Spirit Suppression Martial Uniform Bottom",
      "enhance": 7,
      "power": 5325
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Secondary Weapon",
      "name": "Ascending Dragon Quiver",
      "enhance": 7,
      "power": 1938
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Gloves",
      "name": "Spirit Suppression Martial Uniform Gloves",
      "enhance": 7,
      "power": 3406
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Top",
      "name": "Spirit Suppression Martial Uniform Top",
      "enhance": 8,
      "power": 5324
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Boots",
      "name": "Spirit Suppression Martial Uniform Shoes",
      "enhance": 8,
      "power": 3862
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Necklace",
      "name": "Heavenly Connection Necklace",
      "enhance": 6,
      "power": 5644
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "power": 2070
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 7,
      "power": 5839
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Medallion",
      "name": "Flying Tiger Medallion",
      "enhance": null,
      "power": 1286
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Ring",
      "name": "Spacetime Ring",
      "enhance": 8,
      "power": 4643
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Charm",
      "name": "Primal Charm",
      "enhance": null,
      "power": 1294
     }
-   ],
-   "equip_fp": {
-    "Magic Stone": "000000003d5a3f7e3ffe3ffe3d7a00005ea47ebc7fbc7ebc5aa4000000000000",
-    "Spirit": "6dfe7ffe7ffe7db67ffe0000000000006fbe7ffe00300df47ff06c007c000000",
-    "Magical Soul Orb": "000035a8000040004ad600000000000069a47ffe7ffe7ffe7ffe7ffe7ffe0000",
-    "Ancient Treasure": "fe00f000fc24fdb4fdb6fdb6e9248000f800fc00e000e000f000f000f001f001"
-   },
-   "started_at": "2026-12-12T04:06:34-08:00",
-   "resumed_at": null
+   ]
   }
  ],
  "changes": [],

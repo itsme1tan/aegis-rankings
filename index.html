@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AEGIS Top 100 Rankings</title><meta name="theme-color" content="#0a0d14"><link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=4"><script src="common.js?v=4"></script></head>
+<link rel="stylesheet" href="style.css?v=6"><script src="common.js?v=6"></script></head>
 <body>
 <script>document.write(A.header('rank'))</script>
 <main class="wrap">
@@ -15,12 +15,15 @@
  </div>
  <p class="sub swipe">Swipe the table sideways for more columns.</p>
  <div class="tblwrap"><table id="t"><thead><tr>
-  <th data-k="rank" class="num sticky">#</th><th data-k="name">Name</th><th data-k="class">Class</th><th data-k="level" class="num">Lv</th>
+  <th data-k="rank" class="num sticky" title="Position on this board, by best power">#</th><th data-k="name">Name</th>
+  <th data-k="bestPower" class="num" title="Highest profile power recorded in any scan">Best power</th>
+  <th data-k="profilePower" class="num" title="Latest profile power read">Power (now)</th>
   <th data-k="listPower" class="num" title="Power shown on the in-game ranking list">Power (list)</th>
-  <th data-k="profilePower" class="num" title="Power shown on the player's profile">Power (profile)</th>
-  <th data-k="clan">Clan</th><th data-k="chg" class="num" title="Change since the previous scan">+/- Power</th><th data-k="flags">Flags</th>
+  <th data-k="class">Class</th><th data-k="level" class="num">Lv</th>
+  <th data-k="clan">Clan</th><th data-k="lsr" class="num lsr" title="Where the game ranking listed them, and when">Last seen rank</th>
+  <th data-k="chg" class="num" title="Change in latest power vs the read before">+/- Power</th><th data-k="flags">Flags</th>
  </tr></thead><tbody></tbody></table></div>
- <p class="note">Power (list) is from the ranking list, which refreshes at 12:00 server time. Power (profile) is read from the player's profile when it was opened. Tap a name for details.</p>
+ <p class="note">The board is ordered by best power: each player's highest recorded power across every scan, matched by name. The game reshuffles its own ranking daily at 8 AM, so that rank is only shown as "last seen". Power (list) comes from the ranking list, which refreshes at 12:00 server time. Tap a name for details.</p>
 </main>
 <script>document.write(A.footer())</script>
 <script>
@@ -33,8 +36,11 @@
   const prevId = A.prevScanId(idx, scan.scan_id);
   const prev = prevId ? await A.loadScan(idx, prevId) : null;
   const pmap = prev ? Object.fromEntries(prev.players.map(p => [p.slug, p])) : {};
-  const rows = scan.players.map(p => { const c = A.powerChange(p, prev ? (pmap[p.slug] || {}) : null); return Object.assign(p, {chg: c ? c.d : null, chgKind: c && c.kind, isNew: !!prev && !pmap[p.slug]}); });
-  meta.innerHTML = 'Scan: <b>' + A.esc(A.fmtPT(scan.scanned_at)) + '</b> &middot; ' + rows.length + ' players' + (prev ? ' &middot; changes vs ' + A.esc(A.fmtPT(prev.scanned_at)) : ' &middot; first scan, no changes yet');
+  // Board order: best power, high to low (never the in-game rank). Ties and blanks fall back to name.
+  const order = scan.players.slice().sort((a, b) => ((b.bestPower ?? -1) - (a.bestPower ?? -1)) || String(a.name || '').localeCompare(String(b.name || '')));
+  const rows = order.map((p, i) => { const c = A.powerChange(p, prev ? (pmap[p.slug] || {}) : null); return Object.assign(p, {pos: i + 1, chg: c ? c.d : null, chgKind: c && c.kind, isNew: !!prev && !pmap[p.slug], lsr: A.isNum(p.last_seen_rank) ? p.last_seen_rank : null}); });
+  rows.forEach(p => { p.rank = p.pos; });
+  meta.innerHTML = 'Scan: <b>' + A.esc(A.fmtPT(scan.scanned_at)) + '</b> &middot; ' + rows.length + ' players &middot; ordered by best power';
   document.getElementById('pick').innerHTML = idx.scans.length > 1 ? A.scanPicker(idx, scan.scan_id, v => { location.search = '?scan=' + encodeURIComponent(v); }) : '';
   const uniq = f => [...new Set(rows.map(f).filter(Boolean))].sort((a, b) => a.localeCompare(b));
   const cls = p => p.main_class || p.class;
@@ -58,14 +64,15 @@
     document.querySelectorAll('#t th').forEach(th => { th.classList.toggle('s', th.dataset.k === key); th.classList.toggle('asc', th.dataset.k === key && asc); });
     document.querySelector('#t tbody').innerHTML = list.length ? list.map(p => '<tr>' +
       '<td class="num rk sticky r' + p.rank + '">' + A.fmt(p.rank) + '</td>' +
-      '<td class="nm"><a href="player.html?p=' + encodeURIComponent(p.slug) + '">' + A.nm(p) + '</a>' + (p.isNew ? ' <span class="badge b-mut">New</span>' : '') + '</td>' +
-      '<td>' + A.classCell(p) + '</td><td class="num">' + A.fmt(p.level) + '</td>' +
-      '<td class="num">' + A.fmt(p.listPower) + '</td><td class="num">' + A.fmt(p.profilePower) + '</td>' +
-      '<td>' + A.show(p.clan) + '</td><td class="num" title="' + (p.chgKind ? A.esc(p.chgKind) + ' power' : '') + '">' + A.delta(p.chg) + '</td>' +
-      '<td>' + A.badges(p) + '</td></tr>').join('') : '<tr><td colspan="9" class="empty">No players match.</td></tr>';
+      '<td class="nm"><a href="player.html?p=' + encodeURIComponent(p.slug) + '">' + A.nm(p) + '</a>' + (p.isNew ? ' <span class="badge b-mut">New</span>' : '') + (p.lsr !== null ? '<span class="lastseen mob">Last seen rank #' + p.lsr + ' (' + A.esc(p.last_seen_rank_date || '') + ')</span>' : '') + '</td>' +
+      '<td class="num"><b>' + A.fmt(p.bestPower) + '</b></td><td class="num">' + A.fmt(p.profilePower) + '</td><td class="num">' + A.fmt(p.listPower) + '</td>' +
+      '<td>' + A.classCell(p) + '</td><td class="num">' + A.fmt(p.level) + '</td><td>' + A.show(p.clan) + '</td>' +
+      '<td class="num lsr">' + (p.lsr !== null ? '#' + p.lsr + '<span class="lastseen">' + A.esc(p.last_seen_rank_date || '') + '</span>' : A.dash) + '</td>' +
+      '<td class="num" title="' + (p.chgKind ? A.esc(p.chgKind) + ' power' : '') + '">' + (p.chg === null || p.chg === undefined ? A.dash : A.delta(p.chg)) + '</td>' +
+      '<td>' + A.badges(p) + '</td></tr>').join('') : '<tr><td colspan="11" class="empty">No players match.</td></tr>';
   }
   document.querySelectorAll('#t th').forEach(th => th.onclick = () => {
-    const k = th.dataset.k; if (k === key) asc = !asc; else { key = k; asc = ['rank', 'name', 'clan', 'class'].includes(k); } draw(); });
+    const k = th.dataset.k; if (k === key) asc = !asc; else { key = k; asc = ['rank', 'name', 'clan', 'class', 'lsr'].includes(k); } draw(); });
   ['q', 'fclass', 'fclan'].forEach(id => document.getElementById(id).addEventListener('input', draw));
   draw();
 })().catch(e => { document.getElementById('meta').textContent = 'Could not load data: ' + e.message; console.error(e); });

@@ -5,6 +5,8 @@
   "Disordem"
  ],
  "is_me": false,
+ "best_power": 286664,
+ "best_power_at": "2026-12-12T04:11:37-08:00",
  "main_class": null,
  "class_switch": null,
  "possible_leveling_alt": null,
@@ -42,11 +44,61 @@
    "scan_id": "2026-12-12",
    "w": 625,
    "h": 1000
+  },
+  "items": {
+   "armor_top-left": {
+    "path": "img/disordem/items/armor_top-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_top-right": {
+    "path": "img/disordem/items/armor_top-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_mid-left": {
+    "path": "img/disordem/items/armor_mid-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_mid-right": {
+    "path": "img/disordem/items/armor_mid-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_bottom-left": {
+    "path": "img/disordem/items/armor_bottom-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_bottom-right": {
+    "path": "img/disordem/items/armor_bottom-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_top-left": {
+    "path": "img/disordem/items/accessories_top-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_top-right": {
+    "path": "img/disordem/items/accessories_top-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_mid-left": {
+    "path": "img/disordem/items/accessories_mid-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_mid-right": {
+    "path": "img/disordem/items/accessories_mid-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_bottom-left": {
+    "path": "img/disordem/items/accessories_bottom-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_bottom-right": {
+    "path": "img/disordem/items/accessories_bottom-right.webp",
+    "scan_id": "2026-12-12"
+   }
   }
  },
  "history": [
   {
-   "rank": 13,
+   "rank": 14,
    "level": 121,
    "class": "Sorcerer",
    "main_class": null,
@@ -103,14 +155,14 @@
      "One Earth": "Tier 1",
      "United Protection": "Tier 1"
     },
-    "divine_dragon_descent": {
-     "Pressure Points": "6 unlocked(24 stat(s))"
-    },
     "divine_chart": {
      "Hwayang": "32",
      "Haryeon": "16",
      "Yuwoon": "9",
      "Gangrim": "32"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(24 stat(s))"
     }
    },
    "train_numeric": {
@@ -175,10 +227,8 @@
     "active": 1,
     "differs": false,
     "diff_regions": [],
-    "power_by_set": {
-     "1": 286664,
-     "2": 286664
-    },
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
     "diff_scores": {
      "Magic Stone": 0.04,
      "Spirit": 0.07,
@@ -194,15 +244,44 @@
     "reasons": []
    },
    "is_me": false,
+   "best_power": 286664,
+   "best_power_at": "2026-12-12T04:11:37-08:00",
+   "last_seen_rank": 13,
+   "last_seen_rank_date": "2026-12-12",
+   "page_power": {
+    "armor": 25595,
+    "accessories": 20977
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "circles_found": 6,
+     "read": 6,
+     "filled_positions": [
+      "mid-right"
+     ]
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "circles_found": 6,
+     "read": 6,
+     "filled_positions": []
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
    "scan_id": "2026-12-12",
-   "scanned_at": "2026-12-12T04:06:34-08:00",
+   "scanned_at": "2026-12-12T04:42:34-08:00",
    "read_at": "2026-12-12T04:11:37-08:00",
    "list_power": 283983,
    "profile_power": 286664,
    "power": 286664,
    "items": [
     {
-     "slot": "ring",
+     "slot": "weapon",
      "name": "Heavenly Wooden Staff",
      "enhance": 6,
      "grade": "Legendary",
@@ -249,18 +328,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 1,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "top-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
-     }
+     },
+     "crop": "items/disordem_item_armor_top-left.png",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "bottoms",
      "name": "Advancing Desire Uniform",
      "enhance": 7,
      "grade": "Epic",
@@ -271,11 +351,13 @@
      "power_bonus": 2677,
      "item_type": "Sorcerer Bottoms",
      "base_stats": {
+      "HP": "12,648",
       "PHYS DEF": "270",
       "PvP ATK DMG Boost": "18.7%",
       "EVA": "239"
      },
      "base_stats_num": {
+      "HP": 12648,
       "PHYS DEF": 270,
       "PvP ATK DMG Boost": 18.7,
       "EVA": 239
@@ -303,26 +385,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "12,648"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 2,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "top-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.21
-     }
+     },
+     "crop": "items/disordem_item_armor_top-right.png",
+     "rows_source": "label_strip_offline",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "secondary_weapon",
      "name": "Taiji Dragon Wing Fan",
      "enhance": 7,
      "grade": "Epic",
@@ -366,18 +444,19 @@
      "primal_force_header": true,
      "more_below": false,
      "idx": 3,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.23
-     }
+     },
+     "crop": "items/disordem_item_armor_mid-left.png",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "gloves",
      "name": "Advancing Desire Gloves",
      "enhance": 8,
      "grade": "Epic",
@@ -388,11 +467,13 @@
      "power_bonus": 1953,
      "item_type": "Sorcerer Gloves",
      "base_stats": {
+      "HP": "6,820",
       "Accuracy": "258",
       "Monster ATK DMG Boost": "75.3%",
       "PvP ATK DMG Boost": "20.2%"
      },
      "base_stats_num": {
+      "HP": 6820,
       "Accuracy": 258,
       "Monster ATK DMG Boost": 75.3,
       "PvP ATK DMG Boost": 20.2
@@ -417,26 +498,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "6,820"
-      }
-     ],
      "power_conf": 0.82,
      "idx": 4,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.28
-     }
+     },
+     "crop": "items/disordem_item_armor_mid-right.png",
+     "rows_source": "label_strip_offline",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "top",
      "name": "Advancing Desire Uniform",
      "enhance": 8,
      "grade": "Epic",
@@ -480,18 +557,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 5,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "bottom-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.21
-     }
+     },
+     "crop": "items/disordem_item_armor_bottom-left.png",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "boots",
      "name": "Advancing Desire BootS",
      "enhance": 7,
      "grade": "Epic",
@@ -502,11 +580,13 @@
      "power_bonus": 1732,
      "item_type": "Sorcerer Boots",
      "base_stats": {
+      "HP": "6,321",
       "PHYS DEF": "270",
       "EVA": "239",
       "All ATK DMG Boost": "17.1%"
      },
      "base_stats_num": {
+      "HP": 6321,
       "PHYS DEF": 270,
       "EVA": 239,
       "All ATK DMG Boost": 17.1
@@ -531,26 +611,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "6,321"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 6,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "bottom-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/disordem_item_armor_bottom-right.png",
+     "rows_source": "label_strip_offline",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "necklace",
      "name": "Heavenly Connection Necklace",
      "enhance": 5,
      "grade": "Legendary",
@@ -596,18 +672,19 @@
      "more_below": false,
      "power_conf": 0.82,
      "idx": 1,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "top-left",
      "read_quality": {
       "bright": 251,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
-     }
+     },
+     "crop": "items/disordem_item_accessory_top-left.png",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "grade": "Epic",
@@ -654,21 +731,22 @@
      "more_below": false,
      "power_conf": 0.83,
      "idx": 2,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "top-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/disordem_item_accessory_top-right.png",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 8,
-     "grade": null,
+     "grade": "Epic",
      "bound": null,
      "tier": null,
      "power": 6268,
@@ -709,18 +787,20 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 3,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/disordem_item_accessory_mid-left.png",
+     "grade_source": "title_color",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "medallion",
      "name": "Flying Tiger Medallion",
      "enhance": null,
      "grade": "Epic",
@@ -764,15 +844,16 @@
      "more_below": false,
      "power_conf": 0.84,
      "idx": 4,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": true,
       "waited_s": 0.21
-     }
+     },
+     "crop": "items/disordem_item_accessory_mid-right.png",
+     "page_name": "accessories"
     },
     {
      "slot": "ring",
@@ -822,18 +903,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 5,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "bottom-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.29
-     }
+     },
+     "crop": "items/disordem_item_accessory_bottom-left.png",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "charm",
      "name": "Primal Charm",
      "enhance": null,
      "grade": "Primal",
@@ -880,112 +962,105 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 6,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "bottom-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": true,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/disordem_item_accessory_bottom-right.png",
+     "page_name": "accessories"
     }
    ],
    "items_deduped": 0,
    "gear": [
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Weapon",
      "name": "Heavenly Wooden Staff",
      "enhance": 6,
      "power": 5532
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Bottoms",
      "name": "Advancing Desire Uniform",
      "enhance": 7,
      "power": 5451
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Secondary Weapon",
      "name": "Taiji Dragon Wing Fan",
      "enhance": 7,
      "power": 2031
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Gloves",
      "name": "Advancing Desire Gloves",
      "enhance": 8,
      "power": 3668
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Top",
      "name": "Advancing Desire Uniform",
      "enhance": 8,
      "power": 5326
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Boots",
      "name": "Advancing Desire BootS",
      "enhance": 7,
      "power": 3587
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Necklace",
      "name": "Heavenly Connection Necklace",
      "enhance": 5,
      "power": 5164
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "power": 2193
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 8,
      "power": 6268
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Medallion",
      "name": "Flying Tiger Medallion",
      "enhance": null,
      "power": 1378
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Ring",
      "name": "Spacetime Ring",
      "enhance": 8,
      "power": 4670
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Charm",
      "name": "Primal Charm",
      "enhance": null,
      "power": 1304
     }
-   ],
-   "equip_fp": {
-    "Magic Stone": "000020003d5a3f7e3ffe3ffe3d7a00005e847eb47fbc7ebc5aa4000000000000",
-    "Spirit": "6db47ffe7ffe7db67ffe0000000049007ff47ffe00000dfe7db66c007c000000",
-    "Magical Soul Orb": "000035a0000040004a5600000000000069a47ffe7ffe7ffe7ffe7fde7ffe0000",
-    "Ancient Treasure": "ff80d000fc20fdb4fdb6fdb6e9248000fc00fe00fc00f800f000f000f000f000"
-   },
-   "started_at": "2026-12-12T04:06:34-08:00",
-   "resumed_at": null
+   ]
   }
  ],
  "changes": [],

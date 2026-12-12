@@ -5,6 +5,8 @@
   "kuys"
  ],
  "is_me": false,
+ "best_power": 335413,
+ "best_power_at": "2026-12-12T04:09:56-08:00",
  "main_class": null,
  "class_switch": null,
  "possible_leveling_alt": null,
@@ -42,6 +44,56 @@
    "scan_id": "2026-12-12",
    "w": 625,
    "h": 1000
+  },
+  "items": {
+   "armor_top-left": {
+    "path": "img/kuys/items/armor_top-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_top-right": {
+    "path": "img/kuys/items/armor_top-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_mid-left": {
+    "path": "img/kuys/items/armor_mid-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_mid-right": {
+    "path": "img/kuys/items/armor_mid-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_bottom-left": {
+    "path": "img/kuys/items/armor_bottom-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_bottom-right": {
+    "path": "img/kuys/items/armor_bottom-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_top-left": {
+    "path": "img/kuys/items/accessories_top-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_top-right": {
+    "path": "img/kuys/items/accessories_top-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_mid-left": {
+    "path": "img/kuys/items/accessories_mid-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_mid-right": {
+    "path": "img/kuys/items/accessories_mid-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_bottom-left": {
+    "path": "img/kuys/items/accessories_bottom-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_bottom-right": {
+    "path": "img/kuys/items/accessories_bottom-right.webp",
+    "scan_id": "2026-12-12"
+   }
   }
  },
  "history": [
@@ -103,14 +155,14 @@
      "One Earth": "Tier 1",
      "United Protection": "Tier 2"
     },
-    "divine_dragon_descent": {
-     "Pressure Points": "6 unlocked(26 stat(s))"
-    },
     "divine_chart": {
      "Hwayang": "25",
      "Haryeon": "14",
      "Yuwoon": "11",
      "Gangrim": "10"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(26 stat(s))"
     }
    },
    "train_numeric": {
@@ -175,10 +227,8 @@
     "active": 1,
     "differs": false,
     "diff_regions": [],
-    "power_by_set": {
-     "1": 335413,
-     "2": 335413
-    },
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
     "diff_scores": {
      "Magic Stone": 0.1,
      "Spirit": 0.09,
@@ -195,15 +245,44 @@
     "reasons": []
    },
    "is_me": false,
+   "best_power": 335413,
+   "best_power_at": "2026-12-12T04:09:56-08:00",
+   "last_seen_rank": 7,
+   "last_seen_rank_date": "2026-12-12",
+   "page_power": {
+    "armor": 23487,
+    "accessories": 22457
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "circles_found": 6,
+     "read": 6,
+     "filled_positions": [
+      "mid-right"
+     ]
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "circles_found": 6,
+     "read": 6,
+     "filled_positions": []
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
    "scan_id": "2026-12-12",
-   "scanned_at": "2026-12-12T04:06:34-08:00",
+   "scanned_at": "2026-12-12T04:42:34-08:00",
    "read_at": "2026-12-12T04:09:56-08:00",
    "list_power": 334394,
    "profile_power": 335413,
    "power": 335413,
    "items": [
     {
-     "slot": "ring",
+     "slot": "weapon",
      "name": "Beyond Spacetime Bow",
      "enhance": 7,
      "grade": "Epic",
@@ -245,18 +324,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 1,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "top-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
-     }
+     },
+     "crop": "items/kuys_item_armor_top-left.png",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "bottoms",
      "name": "Spirit Suppression Martial Uniform Bottom",
      "enhance": 7,
      "grade": "Epic",
@@ -267,11 +347,13 @@
      "power_bonus": 2569,
      "item_type": "Arbalist Bottoms",
      "base_stats": {
+      "HP": "12,648",
       "PHYS DEF": "270",
       "PvP ATK DMG Boost": "18.7%",
       "EVA": "239"
      },
      "base_stats_num": {
+      "HP": 12648,
       "PHYS DEF": 270,
       "PvP ATK DMG Boost": 18.7,
       "EVA": 239
@@ -299,26 +381,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "12,648"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 2,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "top-right",
      "read_quality": {
       "bright": 245,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/kuys_item_armor_top-right.png",
+     "rows_source": "label_strip_offline",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "secondary_weapon",
      "name": "Ascending Dragon Quiver",
      "enhance": 7,
      "grade": "Epic",
@@ -360,18 +438,19 @@
      "more_below": false,
      "power_conf": 0.82,
      "idx": 3,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/kuys_item_armor_mid-left.png",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "gloves",
      "name": "Spirit Suppression Martial Uniform Gloves",
      "enhance": 7,
      "grade": "Epic",
@@ -382,11 +461,13 @@
      "power_bonus": 1688,
      "item_type": "Arbalist Gloves",
      "base_stats": {
+      "HP": "6,321",
       "Accuracy": "239",
       "Monster ATK DMG Boost": "69.8%",
       "PvP ATK DMG Boost": "18.7%"
      },
      "base_stats_num": {
+      "HP": 6321,
       "Accuracy": 239,
       "Monster ATK DMG Boost": 69.8,
       "PvP ATK DMG Boost": 18.7
@@ -414,26 +495,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "6,321"
-      }
-     ],
      "power_conf": 0.84,
      "idx": 4,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "mid-right",
      "read_quality": {
       "bright": 248,
       "settled": true,
       "reread": false,
       "waited_s": 0.23
-     }
+     },
+     "crop": "items/kuys_item_armor_mid-right.png",
+     "rows_source": "label_strip_offline",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "top",
      "name": "Spirit Suppression Martial Uniform Top",
      "enhance": 7,
      "grade": "Epic",
@@ -480,18 +557,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 5,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "bottom-left",
      "read_quality": {
       "bright": 253,
       "settled": true,
       "reread": false,
       "waited_s": 0.28
-     }
+     },
+     "crop": "items/kuys_item_armor_bottom-left.png",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "boots",
      "name": "Spirit Suppression Martial Uniform Shoes",
      "enhance": 7,
      "grade": "Epic",
@@ -502,11 +580,13 @@
      "power_bonus": 1705,
      "item_type": "Arbalist Boots",
      "base_stats": {
+      "HP": "6,321",
       "PHYS DEF": "270",
       "EVA": "239",
       "All ATK DMG Boost": "17.1%"
      },
      "base_stats_num": {
+      "HP": 6321,
       "PHYS DEF": 270,
       "EVA": 239,
       "All ATK DMG Boost": 17.1
@@ -531,26 +611,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "6,321"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 6,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
      "pos": "bottom-right",
      "read_quality": {
       "bright": 242,
       "settled": true,
       "reread": false,
       "waited_s": 0.21
-     }
+     },
+     "crop": "items/kuys_item_armor_bottom-right.png",
+     "rows_source": "label_strip_offline",
+     "page_name": "armor"
     },
     {
-     "slot": "ring",
+     "slot": "necklace",
      "name": "Heavenly Connection Necklace",
      "enhance": 7,
      "grade": "Legendary",
@@ -599,18 +675,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 1,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "top-left",
      "read_quality": {
       "bright": 247,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
-     }
+     },
+     "crop": "items/kuys_item_accessory_top-left.png",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "grade": "Epic",
@@ -656,21 +733,22 @@
      "primal_force_header": false,
      "more_below": false,
      "idx": 2,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "top-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/kuys_item_accessory_top-right.png",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 7,
-     "grade": null,
+     "grade": "Epic",
      "bound": null,
      "tier": null,
      "power": 6002,
@@ -714,18 +792,20 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 3,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/kuys_item_accessory_mid-left.png",
+     "grade_source": "title_color",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "medallion",
      "name": "Flying Tiger Medallion",
      "enhance": null,
      "grade": "Epic",
@@ -769,15 +849,16 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 4,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": true,
       "waited_s": 0.27
-     }
+     },
+     "crop": "items/kuys_item_accessory_mid-right.png",
+     "page_name": "accessories"
     },
     {
      "slot": "ring",
@@ -826,18 +907,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 5,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "bottom-left",
      "read_quality": {
       "bright": 248,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/kuys_item_accessory_bottom-left.png",
+     "page_name": "accessories"
     },
     {
-     "slot": "ring",
+     "slot": "charm",
      "name": "Primal Charm",
      "enhance": null,
      "grade": "Primal",
@@ -884,113 +966,105 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 6,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
      "pos": "bottom-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": true,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/kuys_item_accessory_bottom-right.png",
+     "page_name": "accessories"
     }
    ],
    "items_deduped": 0,
    "gear": [
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Weapon",
      "name": "Beyond Spacetime Bow",
      "enhance": 7,
      "power": 4257
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Bottoms",
      "name": "Spirit Suppression Martial Uniform Bottom",
      "enhance": 7,
      "power": 5343
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Secondary Weapon",
      "name": "Ascending Dragon Quiver",
      "enhance": 7,
      "power": 1954
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Gloves",
      "name": "Spirit Suppression Martial Uniform Gloves",
      "enhance": 7,
      "power": 3403
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Top",
      "name": "Spirit Suppression Martial Uniform Top",
      "enhance": 7,
      "power": 4970
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Boots",
      "name": "Spirit Suppression Martial Uniform Shoes",
      "enhance": 7,
      "power": 3560
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Necklace",
      "name": "Heavenly Connection Necklace",
      "enhance": 7,
      "power": 6116
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "power": 2261
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 7,
      "power": 6002
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Medallion",
      "name": "Flying Tiger Medallion",
      "enhance": null,
      "power": 1308
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Ring",
      "name": "Heavenly Connection Ring",
      "enhance": 6,
      "power": 5363
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Charm",
      "name": "Primal Charm",
      "enhance": null,
      "power": 1407
     }
-   ],
-   "equip_fp": {
-    "Magic Stone": "000000003d583f7a3ffa3ffa3d7a40005e847ffc7ffc7ffc5aa4000000000000",
-    "Spirit": "00306c3a7df87dfe7ffe7ffe7f7e000064004c006db67dfe5dfe71b600000000",
-    "Mystical Piece": "400069fe7dfefdfefffe000001b66ffe6ffe7fe260007c00fc00fc007c000000",
-    "Magical Soul Orb": "000035a800004a004ad600000000000029a47ffe7ffe7ffe7ffe7ffe7ffe0000",
-    "Ancient Treasure": "fe00f000fc24fdb4fdb6fdb6e9248000f800fc00e000e000f000f000f001f001"
-   },
-   "started_at": "2026-12-12T04:06:34-08:00",
-   "resumed_at": null
+   ]
   }
  ],
  "changes": [],

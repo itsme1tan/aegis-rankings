@@ -5,6 +5,8 @@
   "Slush"
  ],
  "is_me": false,
+ "best_power": 331288,
+ "best_power_at": "2026-12-12T04:44:20-08:00",
  "main_class": null,
  "class_switch": null,
  "possible_leveling_alt": null,
@@ -42,11 +44,61 @@
    "scan_id": "2026-12-12",
    "w": 625,
    "h": 1000
+  },
+  "items": {
+   "armor_top-left": {
+    "path": "img/slush/items/armor_top-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_top-right": {
+    "path": "img/slush/items/armor_top-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_mid-left": {
+    "path": "img/slush/items/armor_mid-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_mid-right": {
+    "path": "img/slush/items/armor_mid-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_bottom-left": {
+    "path": "img/slush/items/armor_bottom-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "armor_bottom-right": {
+    "path": "img/slush/items/armor_bottom-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_top-left": {
+    "path": "img/slush/items/accessories_top-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_top-right": {
+    "path": "img/slush/items/accessories_top-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_mid-left": {
+    "path": "img/slush/items/accessories_mid-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_mid-right": {
+    "path": "img/slush/items/accessories_mid-right.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_bottom-left": {
+    "path": "img/slush/items/accessories_bottom-left.webp",
+    "scan_id": "2026-12-12"
+   },
+   "accessories_bottom-right": {
+    "path": "img/slush/items/accessories_bottom-right.webp",
+    "scan_id": "2026-12-12"
+   }
   }
  },
  "history": [
   {
-   "rank": 6,
+   "rank": 9,
    "level": 135,
    "class": "Darkist",
    "main_class": null,
@@ -103,14 +155,14 @@
      "One Earth": "Tier 2",
      "United Protection": "Tier 2"
     },
-    "divine_dragon_descent": {
-     "Pressure Points": "6 unlocked(24 stat(s))"
-    },
     "divine_chart": {
      "Hwayang": "27",
      "Haryeon": "11",
      "Yuwoon": "10",
      "Gangrim": "10"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(24 stat(s))"
     }
    },
    "train_numeric": {
@@ -175,16 +227,14 @@
     "active": 1,
     "differs": false,
     "diff_regions": [],
-    "power_by_set": {
-     "1": 331288,
-     "2": 331288
-    },
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
     "diff_scores": {
-     "Magic Stone": 0.05,
-     "Spirit": 0.42,
-     "Magical Soul Orb": 0.08,
+     "Magic Stone": 0.0,
+     "Spirit": 0.51,
+     "Magical Soul Orb": 0.05,
      "Ancient Treasure": 0.0,
-     "gear ring (info only)": 5.63
+     "gear ring (info only)": 3.89
     }
    },
    "temp_items": null,
@@ -194,15 +244,46 @@
     "reasons": []
    },
    "is_me": false,
+   "best_power": 331288,
+   "best_power_at": "2026-12-12T04:44:20-08:00",
+   "last_seen_rank": 6,
+   "last_seen_rank_date": "2026-12-12",
+   "page_power": {
+    "armor": 25254,
+    "accessories": 21112
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 4
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
    "scan_id": "2026-12-12",
-   "scanned_at": "2026-12-12T04:06:34-08:00",
-   "read_at": "2026-12-12T04:09:37-08:00",
+   "scanned_at": "2026-12-12T04:42:34-08:00",
+   "read_at": "2026-12-12T04:44:20-08:00",
    "list_power": 357939,
    "profile_power": 331288,
    "power": 331288,
    "items": [
     {
-     "slot": "ring",
+     "slot": "weapon",
      "name": "Divine Blood Spectral Spirit Torch",
      "enhance": 6,
      "grade": "Legendary",
@@ -246,18 +327,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 1,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
       "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
-     }
+      "waited_s": 0.16
+     },
+     "crop": "items/slush_item_armor_top-left.png"
     },
     {
-     "slot": "ring",
+     "slot": "bottoms",
      "name": "Soulscatter Spirit Outfit Bottoms",
      "enhance": 7,
      "grade": "Epic",
@@ -268,11 +350,13 @@
      "power_bonus": 2613,
      "item_type": "Darkist Bottoms",
      "base_stats": {
+      "HP": "12,648",
       "PHYS DEF": "270",
       "PvP ATK DMG Boost": "18.7%",
       "EVA": "239"
      },
      "base_stats_num": {
+      "HP": 12648,
       "PHYS DEF": 270,
       "PvP ATK DMG Boost": 18.7,
       "EVA": 239
@@ -294,26 +378,133 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "12,648"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 2,
-     "set": 1,
-     "page": "armor",
+     "page": 1,
+     "page_name": "armor",
      "pos": "top-right",
      "read_quality": {
       "bright": 253,
       "settled": true,
       "reread": false,
-      "waited_s": 0.23
-     }
+      "waited_s": 0.22
+     },
+     "crop": "items/slush_item_armor_top-right.png",
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "secondary_weapon",
+     "name": "Dragonslay Forbidden Tome",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 1912,
+     "power_base": 986,
+     "power_bonus": 926,
+     "item_type": "Darkist Secondary Weapon",
+     "base_stats": {
+      "Spell ATK": "427",
+      "Basic ATK DMG Boost": "34.6%",
+      "Accuracy": "127"
+     },
+     "base_stats_num": {
+      "Spell ATK": 427,
+      "Basic ATK DMG Boost": 34.6,
+      "Accuracy": 127
+     },
+     "additional": {
+      "Skill ATK DMG Boost": "0.5%",
+      "Skill DMG Reduction": "0.7%",
+      "Knockdown Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Skill ATK DMG Boost": 0.5,
+      "Skill DMG Reduction": 0.7,
+      "Knockdown Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Skill ATK DMG Boost": "C",
+      "Skill DMG Reduction": "B",
+      "Knockdown Success Boost": "C"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 3,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.23
+     },
+     "crop": "items/slush_item_armor_mid-left.png"
+    },
+    {
+     "slot": "gloves",
+     "name": "Soulscatter Spirit Outfit Gloves",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3347,
+     "power_base": 1715,
+     "power_bonus": 1632,
+     "item_type": "Darkist Gloves",
+     "base_stats": {
+      "HP": "6,321",
+      "Accuracy": "239",
+      "Monster ATK DMG Boost": "69.8%",
+      "PvP ATK DMG Boost": "18.7%"
+     },
+     "base_stats_num": {
+      "HP": 6321,
+      "Accuracy": 239,
+      "Monster ATK DMG Boost": 69.8,
+      "PvP ATK DMG Boost": 18.7
+     },
+     "additional": {
+      "CRIT EVA": "12",
+      "CRIT DMG Reduction": "1.2%",
+      "PvP ATK DMG Boost": "0.4%",
+      "Silence RES Boost": "1.5%",
+      "Knockdown Success Boost": "4.5%"
+     },
+     "additional_num": {
+      "CRIT EVA": 12,
+      "CRIT DMG Reduction": 1.2,
+      "PvP ATK DMG Boost": 0.4,
+      "Silence RES Boost": 1.5,
+      "Knockdown Success Boost": 4.5
+     },
+     "additional_rarity": {
+      "CRIT EVA": "A",
+      "CRIT DMG Reduction": "C",
+      "PvP ATK DMG Boost": "C",
+      "Silence RES Boost": "C",
+      "Knockdown Success Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 4,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.23
+     },
+     "crop": "items/slush_item_armor_mid-right.png",
+     "rows_source": "label_strip_offline"
+    },
+    {
+     "slot": "top",
      "name": "Soulscatter Spirit Outfit TOP",
      "enhance": 8,
      "grade": "Epic",
@@ -356,19 +547,20 @@
      "primal_force_header": false,
      "more_below": false,
      "power_conf": 0.8,
-     "idx": 3,
-     "set": 1,
-     "page": "armor",
-     "pos": "mid-left",
+     "idx": 5,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
-     }
+      "waited_s": 0.23
+     },
+     "crop": "items/slush_item_armor_bottom-left.png"
     },
     {
-     "slot": "ring",
+     "slot": "boots",
      "name": "Soulscatter Spirit Outfit BootS",
      "enhance": 7,
      "grade": "Epic",
@@ -379,11 +571,13 @@
      "power_bonus": 1725,
      "item_type": "Darkist Boots",
      "base_stats": {
+      "HP": "6,321",
       "PHYS DEF": "270",
       "EVA": "239",
       "All ATK DMG Boost": "17.1%"
      },
      "base_stats_num": {
+      "HP": 6321,
       "PHYS DEF": 270,
       "EVA": 239,
       "All ATK DMG Boost": 17.1
@@ -408,26 +602,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "6,321"
-      }
-     ],
      "power_conf": 0.8,
-     "idx": 4,
-     "set": 1,
-     "page": "armor",
-     "pos": "mid-right",
+     "idx": 6,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-right",
      "read_quality": {
-      "bright": 253,
+      "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.22
-     }
+      "waited_s": 0.23
+     },
+     "crop": "items/slush_item_armor_bottom-right.png",
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "necklace",
      "name": "Spacetime Necklace",
      "enhance": 8,
      "grade": "Epic",
@@ -438,11 +628,13 @@
      "power_bonus": 2518,
      "item_type": "Common Necklace",
      "base_stats": {
+      "MP": "1,985",
       "PHYS ATK": "579",
       "CRIT": "479",
       "Boss DMG Reduction": "75.3%"
      },
      "base_stats_num": {
+      "MP": 1985,
       "PHYS ATK": 579,
       "CRIT": 479,
       "Boss DMG Reduction": 75.3
@@ -467,26 +659,22 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "1,985"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 1,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
-     }
+      "waited_s": 0.15
+     },
+     "crop": "items/slush_item_accessories_top-left.png",
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "grade": "Epic",
@@ -527,21 +715,22 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 2,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "top-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/slush_item_accessories_top-right.png"
     },
     {
-     "slot": "ring",
+     "slot": "bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 8,
-     "grade": null,
+     "grade": "Epic",
      "bound": null,
      "tier": null,
      "power": 6253,
@@ -549,11 +738,13 @@
      "power_bonus": 3227,
      "item_type": "Common Bracelet",
      "base_stats": {
+      "MP": "1,985",
       "Spell ATK": "579",
       "Spell DEF": "585",
       "Bash ATK DMG Boost": "92.9%"
      },
      "base_stats_num": {
+      "MP": 1985,
       "Spell ATK": 579,
       "Spell DEF": 585,
       "Bash ATK DMG Boost": 92.9
@@ -572,26 +763,23 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "1,985"
-      }
-     ],
      "power_conf": 0.8,
+     "grade_source": "title_color",
      "idx": 3,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "mid-left",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/slush_item_accessories_mid-left.png",
+     "rows_source": "label_strip_offline"
     },
     {
-     "slot": "ring",
+     "slot": "medallion",
      "name": "Flying Tiger Medallion",
      "enhance": null,
      "grade": "Epic",
@@ -632,15 +820,16 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 4,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "mid-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": true,
       "waited_s": 0.23
-     }
+     },
+     "crop": "items/slush_item_accessories_mid-right.png"
     },
     {
      "slot": "ring",
@@ -689,18 +878,19 @@
      "more_below": false,
      "power_conf": 0.8,
      "idx": 5,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 252,
+      "bright": 246,
       "settled": true,
       "reread": false,
       "waited_s": 0.22
-     }
+     },
+     "crop": "items/slush_item_accessories_bottom-left.png"
     },
     {
-     "slot": "ring",
+     "slot": "charm",
      "name": "Primal Charm",
      "enhance": null,
      "grade": "Primal",
@@ -743,98 +933,105 @@
      "primal_force_header": false,
      "more_below": false,
      "idx": 6,
-     "set": 2,
-     "page": "accessory",
+     "page": 2,
+     "page_name": "accessories",
      "pos": "bottom-right",
      "read_quality": {
       "bright": 255,
       "settled": true,
       "reread": true,
       "waited_s": 0.23
-     }
+     },
+     "crop": "items/slush_item_accessories_bottom-right.png"
     }
    ],
    "items_deduped": 0,
    "gear": [
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Weapon",
      "name": "Divine Blood Spectral Spirit Torch",
      "enhance": 6,
      "power": 5777
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Bottoms",
      "name": "Soulscatter Spirit Outfit Bottoms",
      "enhance": 7,
      "power": 5387
     },
     {
-     "set": 1,
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Dragonslay Forbidden Tome",
+     "enhance": 7,
+     "power": 1912
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Soulscatter Spirit Outfit Gloves",
+     "enhance": 7,
+     "power": 3347
+    },
+    {
+     "set": "armor",
      "slot": "Top",
      "name": "Soulscatter Spirit Outfit TOP",
      "enhance": 8,
      "power": 5251
     },
     {
-     "set": 1,
+     "set": "armor",
      "slot": "Boots",
      "name": "Soulscatter Spirit Outfit BootS",
      "enhance": 7,
      "power": 3580
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Necklace",
      "name": "Spacetime Necklace",
      "enhance": 8,
      "power": 4833
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "power": 2161
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Bracelet",
      "name": "Spacetime Bracelet",
      "enhance": 8,
      "power": 6253
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Medallion",
      "name": "Flying Tiger Medallion",
      "enhance": null,
      "power": 1294
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Ring",
      "name": "Heavenly Connection Ring",
      "enhance": 6,
      "power": 5260
     },
     {
-     "set": 2,
+     "set": "accessories",
      "slot": "Charm",
      "name": "Primal Charm",
      "enhance": null,
      "power": 1311
     }
-   ],
-   "equip_fp": {
-    "Magic Stone": "000000003d5a3f7e3ffe3ffe3d7a00005eb47fb47ffc7efc5ab4000000000000",
-    "Spirit": "6dfe7ffe7ffe7db67ffe0000c00000007dbe7dbe00000df60f806c007c000000",
-    "Magical Soul Orb": "000035a800004a0048d600000000000025a47ffe7ffe7ffe7ffe7ffe7ffe0000",
-    "Ancient Treasure": "fe00f000fc24fdb4fdb6fdb6e9248000f800fc00e000e000f000f000f001f001"
-   },
-   "started_at": "2026-12-12T04:06:34-08:00",
-   "resumed_at": null
+   ]
   }
  ],
  "changes": [],

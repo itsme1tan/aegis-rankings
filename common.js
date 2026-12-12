@@ -3,9 +3,9 @@ const A = (() => {
   const PT = 'America/Los_Angeles';
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const isNum = v => typeof v === 'number' && isFinite(v);
-  const fmt = v => isNum(v) ? v.toLocaleString('en-US') : '<span class="dash">-</span>';
+  const fmt = v => isNum(v) ? v.toLocaleString('en-US') : '<span class="dash">&ndash;</span>';
   const nc = 'Not captured';
-  const dash = '<span class="dash">-</span>';
+  const dash = '<span class="dash">&ndash;</span>';
   const show = v => (v === null || v === undefined || v === '') ? dash : esc(v);
   const fmtPT = ts => {
     if (!ts) return 'Unknown time';
@@ -26,7 +26,8 @@ const A = (() => {
   function norm(p) {
     let lp = p.list_power ?? null, pp = p.profile_power ?? null;
     if (lp === null && pp === null && isNum(p.power)) { if (hasProfile(p)) pp = p.power; else lp = p.power; }
-    return Object.assign({}, p, {listPower: lp, profilePower: pp, profile: hasProfile(p)});
+    const best = isNum(p.best_power) ? p.best_power : pp;
+    return Object.assign({}, p, {listPower: lp, profilePower: pp, bestPower: best, profile: hasProfile(p)});
   }
   async function loadIndex() { return j('data/index.json'); }
   async function loadScan(index, id) {
@@ -63,6 +64,7 @@ const A = (() => {
   // The scanner's slot is "ring" for every item, so the real slot comes from item_type.
   const SLOT_RE = /(Secondary Weapon|Weapon|Top|Bottoms|Gloves|Boots)$/;
   function slotKey(it) {
+    if (it.page_name && it.slot) return it.slot.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
     const t = it.item_type || '';
     if (t.indexOf('Common ') === 0) return t.slice(7);
     const m = SLOT_RE.exec(t);
@@ -72,10 +74,11 @@ const A = (() => {
   function dedupeItems(items) {
     const seen = new Set(), out = [];
     (items || []).forEach(it => {
-      const k = [it.set, it.item_type || it.slot, it.name].join('|');
+      const k = [it.page_name || it.set, it.page_name ? it.slot : (it.item_type || it.slot), it.name].join('|');
+      if (it.empty) return;
       if (seen.has(k)) return; seen.add(k); out.push(Object.assign({sk: slotKey(it)}, it));
     });
-    return {items: out, dropped: (items || []).length - out.length};
+    return {items: out, dropped: (items || []).filter(i => !i.empty).length - out.length};
   }
   const itemsOf = p => dedupeItems(p.items).items;
   function tempGear(p) { return p.suspect_temp_gear === true || (Array.isArray(p.temp_items) && p.temp_items.length > 0); }
@@ -108,6 +111,7 @@ const A = (() => {
   function statDefs(players, opts = {}) {
     const defs = [];
     if (!opts.trainOnly) {
+      defs.push({id: 'best_power', group: 'overview', label: 'Best power (highest recorded)', get: p => p.bestPower});
       defs.push({id: 'list_power', group: 'overview', label: 'Power (ranking list)', get: p => p.listPower});
       defs.push({id: 'profile_power', group: 'overview', label: 'Power (profile)', get: p => p.profilePower});
       defs.push({id: 'level', group: 'overview', label: 'Level', get: p => isNum(p.level) ? p.level : null});
@@ -164,7 +168,7 @@ const A = (() => {
   }
 
   function header(active) {
-    const t = [['index.html', 'Rankings', 'rank'], ['leaders.html', 'Leaders', 'lead'], ['me.html', 'My Character', 'me']];
+    const t = [['index.html', 'Rankings', 'rank'], ['leaders.html', 'Leaders', 'lead'], ['upgrades.html', 'Upgrades', 'upg'], ['me.html', 'My Character', 'me']];
     return '<header class="top"><div class="wrap"><a class="brand" href="index.html">AEGIS Top 100<small>MIR4</small></a><nav class="tabs">' +
       t.map(x => '<a href="' + x[0] + '"' + (x[2] === active ? ' class="on"' : '') + '>' + x[1] + '</a>').join('') + '</nav></div></header>';
   }
@@ -187,6 +191,38 @@ const A = (() => {
     setTimeout(() => { const sel = document.getElementById('scanpick'); if (sel) sel.onchange = () => onChange(sel.value); });
     return '<select id="scanpick" aria-label="Scan">' + opts + '</select>';
   }
-  return {esc, isNum, fmt, show, nc, dash, fmtPT, fmtDay, j, qs, norm, loadIndex, loadScan, prevScanId, powerChange, delta,
+  // ---- upgrade feed ----
+  const TYPES = {power: 'Power', level: 'Level up', class: 'Class change', item_new: 'New item', item_swap: 'Item swap', enhance: 'Enhance',
+    grade: 'Grade change', tier: 'Tier change', stats: 'Stat change'};
+  const vtxt = v => v === null || v === undefined || v === '' ? '&ndash;' : (typeof v === 'object' ?
+    Object.entries(v).map(([k, x]) => esc(k) + ' ' + esc(x)).join(', ') : esc(v));
+  const slotName = s => s ? String(s).replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase()) : '';
+  function cropFig(src, label) {
+    return '<figure>' + (src ? '<img src="' + esc(src) + '" data-zoom="' + esc(src) + '" alt="' + esc(label) + '" loading="lazy">' : '<div class="nocrop">No crop</div>') + '<figcaption>' + label + '</figcaption></figure>';
+  }
+  function eventHTML(e, opts = {}) {
+    const low = e.confidence === 'low';
+    const t = e.type;
+    let line;
+    if (t === 'power') {
+      const up = isNum(e.delta) && e.delta > 0;
+      line = 'Power ' + fmt(e.old) + ' &rarr; <b>' + fmt(e.new) + '</b> ' + (isNum(e.delta) ? '<span class="' + (up ? 'up' : 'down') + '">(' + (up ? '+' : '') + e.delta.toLocaleString('en-US') + (isNum(e.pct) ? ', ' + (up ? '+' : '') + e.pct + '%' : '') + ')</span>' : '');
+    } else if (t === 'level') line = 'Level ' + vtxt(e.old) + ' &rarr; <b>' + vtxt(e.new) + '</b>';
+    else if (t === 'class') line = 'Class ' + vtxt(e.old) + ' &rarr; <b>' + vtxt(e.new) + '</b>';
+    else if (t === 'item_new') line = slotName(e.slot) + ': new item <b>' + vtxt(e.new) + '</b>';
+    else if (t === 'item_swap') line = slotName(e.slot) + ': ' + vtxt(e.old) + ' &rarr; <b>' + vtxt(e.new) + '</b>';
+    else if (t === 'enhance') line = slotName(e.slot) + ' ' + vtxt(e.item) + ': +' + vtxt(e.old) + ' &rarr; <b>+' + vtxt(e.new) + '</b>';
+    else if (t === 'grade' || t === 'tier') line = slotName(e.slot) + ' ' + vtxt(e.item) + ': ' + (t === 'grade' ? 'grade' : 'tier') + ' ' + vtxt(e.old) + ' &rarr; <b>' + vtxt(e.new) + '</b>';
+    else if (t === 'stats') line = slotName(e.slot) + ' ' + vtxt(e.item) + ': stats rerolled<br><span class="sub">Before: ' + vtxt(e.old) + '</span><br><span class="sub">After: ' + vtxt(e.new) + '</span>';
+    else line = esc(t) + ': ' + vtxt(e.old) + ' &rarr; ' + vtxt(e.new);
+    const c = e.crops || {};
+    const pics = (c.old || c.new) ? '<div class="crops">' + cropFig(c.old, 'Before') + cropFig(c.new, 'After') + '</div>' : '';
+    return '<div class="ev' + (low ? ' low' : '') + '" data-type="' + esc(t) + '"><div class="evh"><span class="badge b-type">' + esc(TYPES[t] || t) + '</span>' +
+      (low ? ' <span class="badge b-low" title="The scanner is not sure about this one">Low confidence</span>' : '') +
+      (opts.noName ? '' : ' <a class="evn" href="player.html?p=' + encodeURIComponent(e.slug) + '">' + esc(e.player || e.slug) + '</a>') +
+      '<span class="evt">' + esc(fmtPT(e.ts)) + '</span></div><div class="evb">' + line + '</div>' + pics + '</div>';
+  }
+  const loadFeed = () => j('data/feed.json').catch(() => ({events: []}));
+  return {TYPES, eventHTML, loadFeed, esc, isNum, fmt, show, nc, dash, fmtPT, fmtDay, j, qs, norm, loadIndex, loadScan, prevScanId, powerChange, delta,
     names, nm, nmText, slotKey, dedupeItems, itemsOf, badges, classCell, tempGear, statDefs, leaders, chart, header, footer, lightbox, scanPicker, GLABEL, GROUPS, dig, rankNum};
 })();

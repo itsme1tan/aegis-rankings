@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AEGIS Upgrades</title><meta name="theme-color" content="#0a0d14"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=6"><script src="common.js?v=6"></script></head>
+<body>
+<script>document.write(A.header('upg'))</script>
+<main class="wrap">
+ <h1>Upgrades</h1>
+ <div class="sub" id="meta">Loading...</div>
+ <div class="bar">
+  <select id="fp" aria-label="Player"><option value="">All players</option></select>
+  <input type="search" id="q" placeholder="Search player" aria-label="Search player">
+  <select id="ft" aria-label="Type"><option value="">All types</option></select>
+  <label class="chk"><input type="checkbox" id="hl"> Hide low confidence</label>
+ </div>
+ <div id="out"></div>
+</main>
+<script>document.write(A.footer())</script>
+<script>
+(async () => {
+  const feed = await A.loadFeed();
+  const ev = (feed.events || []).slice().sort((a, b) => String(b.ts).localeCompare(String(a.ts)));
+  const meta = document.getElementById('meta'), out = document.getElementById('out');
+  const fp = document.getElementById('fp'), ft = document.getElementById('ft'), q = document.getElementById('q'), hl = document.getElementById('hl');
+  const players = {};
+  ev.forEach(e => { players[e.slug] = e.player || e.slug; });
+  Object.entries(players).sort((a, b) => a[1].localeCompare(b[1])).forEach(([s, n]) => fp.add(new Option(n, s)));
+  [...new Set(ev.map(e => e.type))].forEach(t => ft.add(new Option(A.TYPES[t] || t, t)));
+  const want = A.qs('p');
+  if (want) { if (!players[want]) fp.add(new Option(want, want)); fp.value = want; }
+  const low = ev.filter(e => e.confidence === 'low').length;
+  const when = feed.generated_at ? ' Feed updated ' + A.esc(A.fmtPT(feed.generated_at)) + '.' : '';
+  meta.innerHTML = ev.length ? ev.length + ' event' + (ev.length === 1 ? '' : 's') + ', newest first. ' + low + ' low confidence (muted).' + when : 'No upgrades yet.';
+  function draw() {
+    const s = q.value.trim().toLowerCase();
+    const list = ev.filter(e => (!fp.value || e.slug === fp.value) && (!ft.value || e.type === ft.value) &&
+      (!hl.checked || e.confidence !== 'low') && (!s || String(e.player || e.slug).toLowerCase().includes(s)));
+    out.innerHTML = list.length ? list.map(e => A.eventHTML(e)).join('') :
+      '<div class="card empty"><b>' + (ev.length ? 'Nothing matches' : 'No upgrades yet') + '</b>' + (ev.length ? 'Try another player or type.' : 'Upgrades show up here when the scanner sees a player change power, level, class or gear between reads.') + '</div>';
+  }
+  [fp, ft, q].forEach(x => x.addEventListener('input', draw)); hl.addEventListener('change', draw);
+  draw(); A.lightbox();
+})().catch(e => { document.getElementById('meta').textContent = 'Could not load data: ' + e.message; console.error(e); });
+</script>
+</body></html>

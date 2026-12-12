@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AEGIS Player</title><meta name="theme-color" content="#0a0d14"><link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=4"><script src="common.js?v=4"></script></head>
+<link rel="stylesheet" href="style.css?v=6"><script src="common.js?v=6"></script></head>
 <body>
 <script>document.write(A.header(''))</script>
 <main class="wrap" id="out"><p class="sub">Loading...</p></main>
@@ -32,7 +32,7 @@ function fig(img, label, extra) {
 }
 const GRADE = {Legendary:'#f2c14e', Epic:'#c58cff', Primal:'#ff7a7a', Divine:'#7fe3ff', Rare:'#5aa9ff'};
 function itemHTML(it, crops) {
-  const crop = crops && crops[it.page + '_' + it.pos];
+  const crop = crops && crops[(it.page_name || it.page) + '_' + it.pos];
   const stats = it.base_stats ? Object.entries(it.base_stats) : [];
   const add = it.additional ? Object.entries(it.additional) : [];
   const un = Array.isArray(it.unread_rows) ? it.unread_rows : [];
@@ -49,11 +49,15 @@ function itemHTML(it, crops) {
 function gearHTML(h, crops) {
   const dd = A.dedupeItems(h.items); dd.dropped += (h.items_deduped || 0);
   if (!dd.items.length) return '<p class="sub">Item details not captured.</p>';
-  const groups = [['armor', 'Armor'], ['accessory', 'Accessories']];
+  const groups = [['armor', 'Armor'], ['accessories', 'Accessories']];
+  const rp = h.ring_pages || {};
+  const unreadOf = pg => { const r = rp[pg === 'accessories' ? 'accessory' : pg]; return r && Array.isArray(r.unread) ? r.unread : []; };
+  const pp = h.page_power || {};
   return groups.map(([pg, label]) => {
-    const list = dd.items.filter(i => i.page === pg);
-    return list.length ? '<h3 style="font-size:13px;margin:12px 0 6px;color:#e8ecf5">' + label + ' <span class="sub">(' + list.length + ' items, scanner set ' + A.esc(list[0].set) + ')</span></h3><div class="items">' + list.map(i => itemHTML(i, crops)).join('') + '</div>' : '';
-  }).join('') + (dd.dropped ? '<p class="note">' + dd.dropped + ' duplicate item row' + (dd.dropped === 1 ? '' : 's') + ' from the scan were hidden (same set, type and name).</p>' : '');
+    const list = dd.items.filter(i => (i.page_name || i.page) === pg);
+    const un = unreadOf(pg);
+    return list.length ? '<h3 style="font-size:13px;margin:12px 0 6px;color:#e8ecf5">' + label + ' <span class="sub">(' + list.length + ' of 6 items read' + (A.isNum(pp[pg]) ? ', item power ' + A.fmt(pp[pg]) : '') + ')</span></h3>' + (un.length ? '<p class="note">Not read this scan: ' + A.esc(un.join(', ')) + '. Shown as missing, never guessed.</p>' : '') + '<div class="items">' + list.map(i => itemHTML(i, crops)).join('') + '</div>' : '';
+  }).join('') + (dd.dropped ? '<p class="note">' + dd.dropped + ' duplicate item row' + (dd.dropped === 1 ? '' : 's') + ' from the scan were hidden (same page, slot and name).</p>' : '');
 }
 function regions(r) {
   if (!Array.isArray(r) || !r.length) return '';
@@ -88,11 +92,14 @@ function regions(r) {
       A.chart(pts(x => x.rank), {title: 'Rank', lowBetter: true}), A.chart(pts(x => x.level), {title: 'Level'})].filter(Boolean).join('') : '';
   const changes = (d.changes || []).slice().reverse();
   out.innerHTML =
-    '<div class="card"><div class="hero"><div class="rkbig">#' + (A.isNum(h.rank) ? h.rank : '-') + '</div><div><div class="big">' + A.nm(d) + '</div>' +
+    '<div class="card"><div class="hero"><div class="rkbig" title="Position on the board, by best power">#' + (A.isNum(h.rank) ? h.rank : '&ndash;') + '</div><div><div class="big">' + A.nm(d) + '</div>' +
       '<div>' + A.classCell(cur) + ' ' + A.badges(cur) + '</div><div class="sub">Scan started ' + A.esc(A.fmtPT(h.scanned_at)) + '</div>' + (h.read_at ? '<div class="sub">Profile read ' + A.esc(A.fmtPT(h.read_at)) + '</div>' : '') + '</div></div></div>' +
     '<div class="card"><h2>Profile</h2><dl class="kv">' +
+      '<dt>Best power</dt><dd><b>' + A.fmt(d.best_power) + '</b>' + (d.best_power_at ? '<br><span class="sub">' + A.esc(A.fmtPT(d.best_power_at)) + '</span>' : '') + '</dd>' +
+      '<dt>Power (profile, now)</dt><dd>' + A.fmt(h.profile_power) + '</dd>' +
+      '<dt>Last seen rank</dt><dd>' + (A.isNum(h.last_seen_rank) ? '#' + h.last_seen_rank + (h.last_seen_rank_date ? ' <span class="sub">(' + A.esc(h.last_seen_rank_date) + ')</span>' : '') : A.dash) + '</dd>' +
       '<dt>Level</dt><dd>' + A.fmt(h.level) + '</dd><dt>Power (ranking list)</dt><dd>' + A.fmt(h.list_power) + '</dd>' +
-      '<dt>Power (profile)</dt><dd>' + A.fmt(h.profile_power) + '</dd><dt>Class</dt><dd>' + A.show(h.class) + '</dd>' +
+      '<dt>Class</dt><dd>' + A.show(h.class) + '</dd>' +
       '<dt>Main class</dt><dd>' + A.show(d.main_class) + '</dd><dt>Clan</dt><dd>' + A.show(h.clan) + '</dd>' +
       '<dt>Clan position</dt><dd>' + A.show(h.clan_position) + '</dd><dt>Clan alias</dt><dd>' + A.show(h.alias) + '</dd></dl>' +
       (h.profile_power == null ? '<p class="note">Profile not captured for this player in this scan, so only ranking list data is shown.</p>' : '') + '</div>' +
@@ -100,6 +107,7 @@ function regions(r) {
     '<div class="card"><h2>Train</h2>' + trainHTML(h) + '</div>' +
     '<div class="card"><h2>Gear sets</h2>' + setNote + ((img.equip || img.equip_set2) ? '<div class="pics two">' + fig(img.equip, 'Set 1', setCap(1)) + fig(img.equip_set2, 'Set 2', setCap(2)) + '</div>' : '') +
       (gearFlags.length ? '<ul class="chg">' + gearFlags.join('') + '</ul>' : '<p class="sub">No gear flags.</p>') + '</div>' +
+    '<div class="card"><h2>Upgrades</h2><div id="upg"><p class="sub">Loading...</p></div></div>' +
     '<div class="card"><h2>Gear items</h2>' + gearHTML(h, img.items) + '</div>' +
     '<div class="card"><h2>Screens</h2>' + (Object.keys(img).length ? '<p class="sub">Tap to enlarge.</p><div class="pics">' + fig(img.character, 'Character') + fig(img.equip, 'Equip set 1') + fig(img.equip_set2, 'Equip set 2') + fig(img.train, 'Train') + '</div>' : '<p class="sub">Screens not captured.</p>') + '</div>' +
     '<div class="card"><h2>Class history</h2>' + (d.class_history && d.class_history.length ? '<ul class="chg">' + d.class_history.map(c => '<li>' + A.esc(c.class) + ' <span class="sub">from ' + A.esc(c.scan_id) + '</span></li>').join('') + '</ul>' : '<p class="sub">Class not captured yet.</p>') +
@@ -109,6 +117,11 @@ function regions(r) {
         '<li>' + A.esc(x.stat) + ': ' + A.esc(x.from) + ' to ' + A.esc(x.to) + (A.isNum(x.delta) ? ' (' + A.delta(x.delta, x.stat === 'Rank') + ')' : '') + '</li>').join('') + '</ul>').join('') : (H.length >= 2 ? '<p class="sub">No changes between scans.</p>' : '')) + '</div>' +
     '<p><a href="index.html">&#8592; Back to rankings</a></p>';
   A.lightbox();
+  A.loadFeed().then(f => {
+    const mine = (f.events || []).filter(e => e.slug === d.slug);
+    document.getElementById('upg').innerHTML = mine.length ? mine.slice(0, 6).map(e => A.eventHTML(e, {noName: true})).join('') +
+      '<p><a href="upgrades.html?p=' + encodeURIComponent(d.slug) + '">All upgrades for ' + A.nm(d) + '</a></p>' : '<p class="sub">No upgrades recorded for this player yet.</p>';
+  });
 })().catch(e => { document.getElementById('out').textContent = 'Could not load data: ' + e.message; console.error(e); });
 </script>
 </body></html>

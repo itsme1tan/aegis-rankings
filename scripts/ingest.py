@@ -79,9 +79,25 @@ def find_export(folder):
     raise SystemExit('no scan JSON with a players array in ' + folder)
 
 
+def fpath(folder, rel):
+    """Find a file named in the export. The scanner export can arrive with Windows style names, where the
+    folder is part of the file name (items\\x.png, players\\x.json) instead of a real subfolder."""
+    if not rel:
+        return None
+    base = os.path.basename(rel.replace('\\', '/'))
+    sub = os.path.dirname(rel.replace('\\', '/'))
+    cands = [os.path.join(folder, rel), os.path.join(folder, rel.replace('/', '\\')),
+             os.path.join(folder, base), os.path.join(folder, 'scans', base)]
+    if sub:
+        cands += [os.path.join(folder, sub, base), os.path.join(folder, sub + '\\' + base)]
+    return next((c for c in cands if os.path.exists(c)), None)
+
+
 def slot_key(it):
-    """The scanner's 'slot' is 'ring' for every item, so the real slot comes from item_type
-    ('Lancer Weapon' -> 'Weapon', 'Common Necklace' -> 'Necklace'), else page:pos."""
+    """Real slot. New exports have slot = weapon, secondary_weapon, necklace and so on (with page_name).
+    Old exports had slot 'ring' for every item, so the slot came from item_type."""
+    if it.get('page_name') and it.get('slot'):
+        return it['slot'].replace('_', ' ').title()
     t = it.get('item_type') or ''
     if t.startswith('Common '):
         return t[7:]
@@ -93,12 +109,14 @@ def dedupe_items(items):
     """Drop identical entries (same set, item type and name), keeping the first. Returns (items, dropped)."""
     seen, out = set(), []
     for it in items or []:
-        k = (it.get('set'), it.get('item_type') or it.get('slot'), it.get('name'))
+        if it.get('empty'):
+            continue            # empty ring slot, nothing to show
+        k = (it.get('page_name') or it.get('set'), it.get('slot') if it.get('page_name') else it.get('item_type'), it.get('name'))
         if k in seen:
             continue
         seen.add(k)
         out.append(it)
-    return out, len(items or []) - len(out)
+    return out, len([i for i in (items or []) if not i.get('empty')]) - len(out)
 
 
 def has_profile(p):
@@ -149,26 +167,68 @@ def convert_images(folder, scan_id, players, img_index):
             img_index.setdefault(slug, {})[kind] = {
                 'path': f'img/{slug}/{kind}.webp', 'scan_id': scan_id, 'w': im.width, 'h': im.height}
             n += 1
-        # item popup crops: <slug>_item_<page>_<pos>.png in the folder or its scans/ subfolder
-        for page in PAGES:
-            for pos in POSITIONS:
-                name = f'{slug}_item_{page}_{pos}.png'
-                src = next((c for c in (os.path.join(folder, 'scans', name), os.path.join(folder, name)) if os.path.exists(c)), None)
+        # item popup crops: the item's own crop field, else the <slug>_item_<page>_<pos>.png convention
+        items = [it for it in (p.get('items') or []) if not it.get('empty')]
+        have_items = img_index.get(slug, {}).get('items', {})
+        if items and not any(v['scan_id'] > scan_id for v in have_items.values()):
+            shutil.rmtree(os.path.join(IMG, slug, 'items'), ignore_errors=True)
+            img_index.setdefault(slug, {})['items'] = {}
+            for it in items:
+                pg = it.get('page_name') or it.get('page')
+                if isinstance(pg, int):
+                    pg = {1: 'armor', 2: 'accessories'}.get(pg)
+                if not pg or not it.get('pos'):
+                    continue
+                src = fpath(folder, it.get('crop')) or fpath(folder, f"{slug}_item_{pg}_{it['pos']}.png")
                 if not src:
                     continue
-                key = f'{page}_{pos}'
-                have = img_index.get(slug, {}).get('items', {}).get(key)
-                if have and have['scan_id'] > scan_id:
-                    continue
+                key = f"{pg}_{it['pos']}"
                 out = os.path.join(IMG, slug, 'items', key + '.webp')
                 os.makedirs(os.path.dirname(out), exist_ok=True)
                 im = Image.open(src).convert('RGB')
                 if im.width > ITEM_W:
                     im = im.resize((ITEM_W, round(im.height * ITEM_W / im.width)), Image.LANCZOS)
                 im.save(out, 'WEBP', quality=78, method=6)
-                img_index.setdefault(slug, {}).setdefault('items', {})[key] = {
-                    'path': f'img/{slug}/items/{key}.webp', 'scan_id': scan_id}
+                img_index[slug]['items'][key] = {'path': f'img/{slug}/items/{key}.webp', 'scan_id': scan_id}
                 n += 1
+    return n
+
+
+def ingest_feed(folder):
+    src = os.path.join(folder, 'aegis_feed.json')
+    feed = load(src)
+    if feed is None:
+        print('no aegis_feed.json, feed unchanged')
+        return 0
+    try:
+        from PIL import Image
+    except ImportError:
+        Image = None
+    shutil.rmtree(os.path.join(IMG, '_feed'), ignore_errors=True)
+    n = 0
+    for e in feed.get('events', []):
+        crops = e.get('crops') or {}
+        for side in ('old', 'new'):
+            rel = crops.get(side)
+            if not rel:
+                crops[side] = None
+                continue
+            s = fpath(folder, rel)
+            if not s or Image is None:
+                crops[side] = None
+                continue
+            out = os.path.join(IMG, '_feed', f"{e['id']}_{side}.webp")
+            os.makedirs(os.path.dirname(out), exist_ok=True)
+            im = Image.open(s).convert('RGB')
+            if im.width > ITEM_W:
+                im = im.resize((ITEM_W, round(im.height * ITEM_W / im.width)), Image.LANCZOS)
+            im.save(out, 'WEBP', quality=78, method=6)
+            crops[side] = f"img/_feed/{e['id']}_{side}.webp"
+            n += 1
+        if 'crops' in e or crops:
+            e['crops'] = crops
+    save(os.path.join(DATA, 'feed.json'), feed)
+    print(f'feed: {len(feed.get("events", []))} events, {n} crops')
     return n
 
 
@@ -182,16 +242,17 @@ def ingest(folder):
     export.setdefault('scan_id', sid)
     save(os.path.join(SCANS, sid + '.json'), export)
     # scanner per-player history files
-    hp = sorted(glob.glob(os.path.join(folder, 'players', '*.json')))
+    hp = sorted(glob.glob(os.path.join(folder, 'players', '*.json')) + glob.glob(os.path.join(folder, 'players\\*.json')))
     if hp:
         dst = os.path.join(RAWP, sid)
         shutil.rmtree(dst, ignore_errors=True)
         os.makedirs(dst)
         for f in hp:
-            shutil.copy2(f, dst)
+            shutil.copy2(f, os.path.join(dst, os.path.basename(f.replace('\\', '/'))))
     img_index = load(IMG_INDEX, {})
     n = convert_images(folder, sid, export.get('players', []), img_index)
     save(IMG_INDEX, img_index)
+    ingest_feed(folder)
     print(f'scan {sid}: {len(export.get("players", []))} players, {len(hp)} history files, {n} images')
     return sid
 
@@ -223,9 +284,10 @@ def entry_from_scan(p, scan):
     e = {k: p.get(k) for k in (
         'rank', 'level', 'class', 'main_class', 'class_switch', 'possible_leveling_alt', 'clan',
         'clan_position', 'alias', 'rankings', 'train', 'train_numeric', 'equip_sets', 'temp_items',
-        'suspect_temp_gear', 'gear_anomaly', 'is_me')}
+        'suspect_temp_gear', 'gear_anomaly', 'is_me', 'best_power', 'best_power_at', 'last_seen_rank',
+        'last_seen_rank_date', 'page_power', 'ring_pages')}
     items, dropped = dedupe_items(p.get('items'))
-    gear = [{'set': it.get('set'), 'slot': slot_key(it), 'name': it.get('name'), 'enhance': it.get('enhance'),
+    gear = [{'set': it.get('page_name') or it.get('set'), 'slot': slot_key(it), 'name': it.get('name'), 'enhance': it.get('enhance'),
              'power': it.get('power')} for it in items]
     e.update(scan_id=scan['scan_id'], scanned_at=p.get('scanned_at') or scan.get('scanned_at'),
              read_at=p.get('read_at'), list_power=lp, profile_power=pp, power=p.get('power'),
@@ -242,7 +304,9 @@ def diff_entries(a, b):
         d = y - x if num(x) is not None and num(y) is not None else None
         ch.append({'stat': label, 'from': x, 'to': y, 'delta': d,
                    'better': None if d is None else ((d < 0) if better_low else (d > 0))})
-    add('Rank', a.get('rank'), b.get('rank'), True)
+    if a.get('last_seen_rank_date') != b.get('last_seen_rank_date'):
+        add('In-game rank', a.get('last_seen_rank'), b.get('last_seen_rank'), True)
+    add('Best power', a.get('best_power'), b.get('best_power'))
     add('Level', a.get('level'), b.get('level'))
     add('Power (list)', a.get('list_power'), b.get('list_power'))
     add('Power (profile)', a.get('profile_power'), b.get('profile_power'))
@@ -273,7 +337,7 @@ def rebuild():
         s['scan_id'] = sid
         scans.append(s)
     scans.sort(key=lambda s: s['scan_id'])
-    index = {'server': scans[-1].get('server', 'AEGIS') if scans else 'AEGIS', 'scans': [{
+    index = {'server': scans[-1].get('server', 'AEGIS') if scans else 'AEGIS', 'order': 'best_power', 'scans': [{
         'id': s['scan_id'], 'scanned_at': s.get('scanned_at'), 'players': len(s.get('players', [])),
         'has_me': any(p.get('is_me') for p in s.get('players', [])),
         'file': f'data/scans/{s["scan_id"]}.json'} for s in scans]}
@@ -306,7 +370,9 @@ def rebuild():
                 hsid = he.get('scan_id')
                 if not hsid:
                     continue
-                base = rec['hist'].get(hsid, {})
+                if hsid in rec['hist']:
+                    continue     # the export itself is newer than the scanner's single-entry history files
+                base = {}
                 merged = dict(base)
                 for k, v in he.items():   # prefer the scanner's history values when given
                     if k in ('images', 'items', 'gear', 'items_deduped'):
@@ -330,6 +396,11 @@ def rebuild():
             if c:
                 changes.append({'from_scan': a['scan_id'], 'to_scan': b['scan_id'],
                                 'scanned_at': b.get('scanned_at'), 'changes': c})
+        bp = None
+        for h in hist:
+            for v, at in ((h.get('best_power'), h.get('best_power_at')), (h.get('profile_power'), h.get('read_at') or h.get('scanned_at'))):
+                if isinstance(v, (int, float)) and (bp is None or v > bp[0]):
+                    bp = (v, at)
         last = rec.get('last') or {}
         sc = rec.get('scanner') or {}
         classes = []
@@ -341,6 +412,7 @@ def rebuild():
         out = {
             'name': rec['name'], 'slug': slug, 'names_seen': rec['names'],
             'is_me': bool(last.get('is_me')),
+            'best_power': bp[0] if bp else None, 'best_power_at': bp[1] if bp else None,
             'main_class': last.get('main_class', sc.get('main_class')),
             'class_switch': last.get('class_switch', sc.get('class_switch')),
             'possible_leveling_alt': last.get('possible_leveling_alt', sc.get('possible_leveling_alt')),

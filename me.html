@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>My Character | AEGIS</title><meta name="theme-color" content="#0a0d14"><link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=4"><script src="common.js?v=4"></script></head>
+<link rel="stylesheet" href="style.css?v=6"><script src="common.js?v=6"></script></head>
 <body>
 <script>document.write(A.header('me'))</script>
 <main class="wrap" id="out"><p class="sub">Loading...</p></main>
@@ -74,8 +74,8 @@ function gapCell(gap, best) {
   const pts = f => H.map(x => ({x: A.fmtDay(x.scanned_at), y: f(x)}));
   const charts = H.length >= 2 ? [A.chart(pts(x => x.profile_power), {title: 'Power (profile)'}), A.chart(pts(x => x.rank), {title: 'Rank', lowBetter: true}), A.chart(pts(x => x.level), {title: 'Level'})].filter(Boolean).join('') : '';
   const img = (hist && hist.images) || {};
-  out.innerHTML = '<h1>' + A.esc(me.name) + ' <span class="badge b-me">ME</span></h1><div class="sub">Rank #' + A.fmt(me.rank) + ' &middot; Power (profile) ' + A.fmt(me.profilePower) + ' &middot; Power (list) ' + A.fmt(me.listPower) + ' &middot; Scan ' + when + '</div>' +
-    '<div class="card"><h2>Where to improve</h2><p class="sub">Biggest gaps to the server high first. Locked means not unlocked yet. Top 10 avg uses the other players in ranks 1 to 10 that have the stat.</p><div class="tblwrap"><table class="cmp"><thead><tr><th>Stat</th><th class="num">Mine</th><th class="num">Server high</th><th class="num">Top 10 avg</th><th class="num">Gap</th></tr></thead><tbody>' +
+  out.innerHTML = '<h1>' + A.esc(me.name) + ' <span class="badge b-me">ME</span></h1><div class="sub">Board #' + A.fmt(me.rank) + ' by best power &middot; Best power ' + A.fmt(me.bestPower) + ' &middot; Last seen rank ' + (A.isNum(me.last_seen_rank) ? '#' + me.last_seen_rank + ' (' + A.esc(me.last_seen_rank_date || '') + ')' : '&ndash;') + ' &middot; Power (profile) ' + A.fmt(me.profilePower) + ' &middot; Power (list) ' + A.fmt(me.listPower) + ' &middot; Scan ' + when + '</div>' +
+    '<div class="card"><h2>Where to improve</h2><p class="sub">Biggest gaps to the server high first. Locked means not unlocked yet. Top 10 avg uses the other players in the top 10 of the best power board that have the stat.</p><div class="tblwrap"><table class="cmp"><thead><tr><th>Stat</th><th class="num">Mine</th><th class="num">Server high</th><th class="num">Top 10 avg</th><th class="num">Gap</th></tr></thead><tbody>' +
     rows.map(r => '<tr><td>' + A.esc(r.d.label) + '<div class="sub">' + A.esc(A.GLABEL[r.d.group] || '') + '</div></td><td class="num">' + (r.locked ? '<span class="down">Locked</span>' : A.fmt(r.mine)) + '</td><td class="num" title="' + A.esc(r.who) + '">' + A.fmt(r.best) + '<div class="sub">' + A.esc(r.who) + '</div></td><td class="num">' + r1(r.avg) + '</td><td class="num">' + gapCell(r.gap, r.best) + '</td></tr>').join('') +
     '</tbody></table></div></div>' +
     '<p class="sub">Gear is compared by slot across all classes, so weapons and armor from other classes count too.</p>' +

@@ -79,3 +79,15 @@ svg.ch{width:100%;height:auto;display:block}
 .gapbar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold2),var(--gold))}
 footer{color:var(--mut);font-size:11px;text-align:center;padding:20px 12px 30px;border-top:1px solid var(--line);margin-top:20px}
 @media(min-width:800px){.pics{grid-template-columns:repeat(4,1fr)}.pics.two{grid-template-columns:1fr 1fr;max-width:700px}h1{font-size:24px}}
+
+.items{display:grid;gap:8px;grid-template-columns:1fr}
+.item{display:flex;gap:10px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:8px}
+.item img,.item .nocrop{width:84px;flex:0 0 84px;height:92px;object-fit:cover;object-position:top left;border-radius:6px;border:1px solid var(--line);cursor:zoom-in;background:#0d1220}
+.item .nocrop{display:flex;align-items:center;justify-content:center;color:#5d6882;font-size:11px;cursor:default;text-align:center}
+.item .ib{min-width:0;flex:1;font-size:13px}
+.item details{margin-top:4px}.item summary{cursor:pointer;color:var(--blue);font-size:12px}
+.item dl.kv{margin-top:4px;font-size:12px}
+@media(min-width:800px){.items{grid-template-columns:1fr 1fr}}
+
+.swipe{display:none;margin:0 0 4px}
+@media(max-width:700px){.swipe{display:block}th,td{padding:7px 6px}table{font-size:12.5px}}

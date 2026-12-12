@@ -1,0 +1,470 @@
+{
+ "name": "ToqueFatalヅ",
+ "key": "toquefatalヅ",
+ "slug": "toquefatal-",
+ "history": [
+  {
+   "scanned_at": "2026-12-12T04:06:34-08:00",
+   "scan_id": "2026-12-12",
+   "rank": 10,
+   "level": 125,
+   "power": 286365,
+   "class": "Lionheart",
+   "clan": "INVICTUS ツ",
+   "clan_position": "Elder",
+   "alias": "Elder",
+   "rankings": {
+    "Level": "9",
+    "Power Score": "10",
+    "Codex": "7",
+    "Clan": "4",
+    "Collection Catalog": "8"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 14",
+     "Muscle STR M.": "Tier 12",
+     "Nine Yin M.": "Tier 12",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 5",
+     "Northern Profound Art": "Tier 3",
+     "Toad Stance": "Tier 7"
+    },
+    "solitude": "Tier 192(Limbo Realm Stage 4)",
+    "conquests": {
+     "Tower of Conquest": "Stage 15",
+     "Forge": "Stage 13",
+     "Mine": "Stage 13",
+     "Millennial Tree": "Stage 15",
+     "Training Sanctum": "Stage 15",
+     "Tower of Quintessence": "Stage 14",
+     "Tower of Victory": "Stage 15",
+     "Holy Shrine": "Stage 8",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Locked"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "150",
+     "secondary": "142",
+     "pvp": "126"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 1",
+     "Heavenly Worship": "Tier 1",
+     "One Earth": "Tier 1",
+     "United Protection": "Tier 1"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "5 unlocked(1 5 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "15",
+     "Haryeon": "18",
+     "Yuwoon": "20",
+     "Gangrim": "16"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 14,
+     "Muscle STR M.": 12,
+     "Nine Yin M.": 12,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 5,
+     "Northern Profound Art": 3,
+     "Toad Stance": 7
+    },
+    "solitude": {
+     "tier": 192,
+     "realm": "Limbo Realm",
+     "realm_stage": 4
+    },
+    "conquests": {
+     "Tower of Conquest": 15,
+     "Forge": 13,
+     "Mine": 13,
+     "Millennial Tree": 15,
+     "Training Sanctum": 15,
+     "Tower of Quintessence": 14,
+     "Tower of Victory": 15,
+     "Holy Shrine": 8,
+     "Portal": 10,
+     "Sanctuary of Hydra": null
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 150,
+     "secondary": 142,
+     "pvp": 126
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 1,
+     "Heavenly Worship": 1,
+     "One Earth": 1,
+     "United Protection": 1
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 5,
+      "stats": null
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 15,
+     "Haryeon": 18,
+     "Yuwoon": 20,
+     "Gangrim": 16
+    }
+   },
+   "equip_fp": {
+    "Magic Stone": "000000003d5a3ffe3ffe3ffe3d7a00005e847ff47ffc7ffc5aa4000000000000",
+    "Spirit": "00002da46fb67ffe7ffe7bf67fe6000020006da46ffe6ffe7ffe0ffe00000000",
+    "Mystical Piece": "01006db67ffe6ffe7ffe000061b66ffe6ffc7ffe00006c007c007c007c000000",
+    "Magical Soul Orb": "000035a8000040004ad600000000000069a47ffe7ffe7ffe7ffe7ffe7ffe0000",
+    "Ancient Treasure": "fe00f000fc24fdb4fdb6fdb6e9248000f800fc00e000e000f000f000f001f001"
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": {
+     "1": 286365,
+     "2": 286365
+    },
+    "diff_scores": {
+     "Magic Stone": 0.01,
+     "Spirit": 0.0,
+     "Mystical Piece": 0.11,
+     "Magical Soul Orb": 0.04,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 3.5
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "items": [
+    {
+     "slot": "ring",
+     "name": "Purple Lightning Ghastly Claws",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 9106,
+     "power_base": 5140,
+     "power_bonus": 3966,
+     "item_type": "Lionheart Weapon",
+     "base_stats": {
+      "PHYS ATK": "1,198",
+      "Spell ATK": "1,198",
+      "Accuracy": "278",
+      "Skill ATK DMG Boost": "61.9%",
+      "Skill DMG Reduction": "61.9%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 1198,
+      "Spell ATK": 1198,
+      "Accuracy": 278,
+      "Skill ATK DMG Boost": 61.9,
+      "Skill DMG Reduction": 61.9
+     },
+     "additional": {
+      "PvP ATK DMG Boost": "0.4%",
+      "BOSS ATK DMG Boost": "0.9%",
+      "Boss DMG Reduction": "0.6%",
+      "Skill DMG Reduction": "1.5%",
+      "Bash ATK DMG Boost": "1.6%"
+     },
+     "additional_num": {
+      "PvP ATK DMG Boost": 0.4,
+      "BOSS ATK DMG Boost": 0.9,
+      "Boss DMG Reduction": 0.6,
+      "Skill DMG Reduction": 1.5,
+      "Bash ATK DMG Boost": 1.6
+     },
+     "additional_rarity": {
+      "PvP ATK DMG Boost": "C",
+      "BOSS ATK DMG Boost": "B",
+      "Boss DMG Reduction": "C",
+      "Skill DMG Reduction": "A",
+      "Bash ATK DMG Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.82,
+     "idx": 1,
+     "set": 1,
+     "page": "armor",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 246,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Fatal Tearer Knuckles",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 3259,
+     "power_base": 1658,
+     "power_bonus": 1601,
+     "item_type": "Lionheart Secondary Weapon",
+     "base_stats": {
+      "PHYS ATK": "427",
+      "Spell ATK": "427",
+      "Basic ATK DMG Boost": "34.6%",
+      "Accuracy": "127"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 427,
+      "Spell ATK": 427,
+      "Basic ATK DMG Boost": 34.6,
+      "Accuracy": 127
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "1.8%",
+      "CRIT DMG Reduction": "1.8%",
+      "Bash ATK DMG Boost": "1.6%",
+      "Stun RES Boost": "4.5%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 1.8,
+      "CRIT DMG Reduction": 1.8,
+      "Bash ATK DMG Boost": 1.6,
+      "Stun RES Boost": 4.5
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "B",
+      "CRIT DMG Reduction": "B",
+      "Bash ATK DMG Boost": "C",
+      "Stun RES Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 2,
+     "set": 1,
+     "page": "armor",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.22
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Spacetime Necklace",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 4834,
+     "power_base": 2315,
+     "power_bonus": 2519,
+     "item_type": "Common Necklace",
+     "base_stats": {
+      "PHYS ATK": "579",
+      "CRIT": "479",
+      "Boss DMG Reduction": "75.3%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 579,
+      "CRIT": 479,
+      "Boss DMG Reduction": 75.3
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "3.6%",
+      "Bash DMG Reduction": "2.4%",
+      "Debilitation RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 3.6,
+      "Bash DMG Reduction": 2.4,
+      "Debilitation RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "A",
+      "Bash DMG Reduction": "B",
+      "Debilitation RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "unread_rows": [
+      {
+       "part": "base_stats",
+       "value": "1,985"
+      }
+     ],
+     "power_conf": 0.8,
+     "idx": 1,
+     "set": 2,
+     "page": "accessory",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "grade": null,
+     "bound": null,
+     "tier": null,
+     "power": 5778,
+     "power_base": 3026,
+     "power_bonus": 2752,
+     "item_type": "Common Bracelet",
+     "base_stats": {
+      "Spell ATK": "536",
+      "Spell DEF": "542",
+      "Bash ATK DMG Boost": "86.1%"
+     },
+     "base_stats_num": {
+      "Spell ATK": 536,
+      "Spell DEF": 542,
+      "Bash ATK DMG Boost": 86.1
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "1.2%",
+      "PvP ATK DMG Boost": "0.6%",
+      "Monster DMG Reduction": "0.5%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 1.2,
+      "PvP ATK DMG Boost": 0.6,
+      "Monster DMG Reduction": 0.5
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "C",
+      "PvP ATK DMG Boost": "B",
+      "Monster DMG Reduction": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "unread_rows": [
+      {
+       "part": "base_stats",
+       "value": "1,840"
+      }
+     ],
+     "power_conf": 0.8,
+     "idx": 2,
+     "set": 2,
+     "page": "accessory",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.21
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Spacetime Ring",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 4340,
+     "power_base": 2224,
+     "power_bonus": 2116,
+     "item_type": "Common Ring",
+     "base_stats": {
+      "PHYS ATK": "536",
+      "Spell ATK": "536",
+      "Boss ATK DMG Boost": "69.8%",
+      "All ATK DMG Boost": "17.1%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 536,
+      "Spell ATK": 536,
+      "Boss ATK DMG Boost": 69.8,
+      "All ATK DMG Boost": 17.1
+     },
+     "additional": {
+      "PvP DMG Reduction": "0.4%",
+      "Skill DMG Reduction": "0.7%",
+      "All ATK DMG Boost": "0.9%",
+      "Silence RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "PvP DMG Reduction": 0.4,
+      "Skill DMG Reduction": 0.7,
+      "All ATK DMG Boost": 0.9,
+      "Silence RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "PvP DMG Reduction": "C",
+      "Skill DMG Reduction": "B",
+      "All ATK DMG Boost": "A",
+      "Silence RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 3,
+     "set": 2,
+     "page": "accessory",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.21
+     }
+    }
+   ],
+   "list_power": null,
+   "profile_power": 286365,
+   "started_at": "2026-12-12T04:06:34-08:00",
+   "resumed_at": null,
+   "images": {
+    "character": "images/2026-12-12/toquefatal-_character.png",
+    "equip": "images/2026-12-12/toquefatal-_equip.png",
+    "equip_set2": "images/2026-12-12/toquefatal-_equip_set2.png",
+    "train": "images/2026-12-12/toquefatal-_train.png"
+   }
+  }
+ ],
+ "main_class": null,
+ "class_switch": null,
+ "possible_leveling_alt": null,
+ "gear_anomaly": {
+  "flag": false,
+  "reasons": []
+ },
+ "changes": [],
+ "latest": {
+  "rank": 10,
+  "level": 125,
+  "power": 286365,
+  "class": "Lionheart",
+  "clan": "INVICTUS ツ",
+  "scanned_at": "2026-12-12T04:06:34-08:00"
+ }
+}

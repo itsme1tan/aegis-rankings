@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Ingest an AEGIS scan inbox folder into the site data.
 
-Usage: python3 scripts/ingest.py /workspace/aegis-inbox/2026-12-11_2307 [more folders...]
+Usage: python3 scripts/ingest.py /workspace/aegis-inbox/2026-12-12 [more folders...]
        python3 scripts/ingest.py --rebuild      (rebuild index, latest and players from data/)
 
-Safe to rerun. A scan with the same id is replaced, never duplicated.
+Folder names are YYYY-MM-DD (one scan per day) or YYYY-MM-DD_HHMM. Timing always comes from
+scanned_at inside the JSON. Safe to rerun: a scan with the same id is replaced, never duplicated.
 """
 import glob, hashlib, json, os, re, shutil, sys
 from datetime import datetime
@@ -17,6 +18,10 @@ PLAYERS = os.path.join(DATA, 'players')
 IMG = os.path.join(ROOT, 'img')
 IMG_INDEX = os.path.join(DATA, 'img_index.json')
 KINDS = ['character', 'equip', 'equip_set2', 'train']
+ITEM_W = 420   # item popup crops are about 525x570 text screens
+PAGES = ['armor', 'accessory']
+POSITIONS = ['top-left', 'top-right', 'mid-left', 'mid-right', 'bottom-left', 'bottom-right']
+SLOT_RE = re.compile(r'(Secondary Weapon|Weapon|Top|Bottoms|Gloves|Boots)$')
 MAX_H = 1100   # px; screenshots are about 630x1000, keep text readable when enlarged
 QUALITY = 80
 
@@ -38,18 +43,22 @@ def save(p, obj):
     os.replace(tmp, p)
 
 
-def slugify(name, given=None):
+def slugify(name, given=None, rank=None):
+    """Use the scanner's slug. Fallback: lowercase a-z0-9 with dashes; a name with no a-z0-9 at all
+    becomes name-<first 8 hex of SHA-1 of the UTF-8 name>. No name at all becomes rank-<n>."""
     if given:
         return given
-    s = re.sub(r'[^a-z0-9]+', '-', (name or '').lower()).strip('-')
-    if not s:
-        s = 'name-' + hashlib.sha1((name or '').encode('utf-8')).hexdigest()[:8]
+    if not name:
+        return f'rank-{rank}' if rank is not None else 'unknown'
+    s = re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
+    if not re.search(r'[a-z0-9]', name.lower()):
+        s = 'name-' + hashlib.sha1(name.encode('utf-8')).hexdigest()[:8]
     return s
 
 
 def scan_id_for(folder, export):
     base = os.path.basename(os.path.normpath(folder))
-    if re.fullmatch(r'\d{4}-\d{2}-\d{2}_\d{4}', base):
+    if re.fullmatch(r'\d{4}-\d{2}-\d{2}(_\d{4})?', base):
         return base
     ts = export.get('scanned_at')
     if ts:
@@ -68,6 +77,28 @@ def find_export(folder):
     if js:
         return js[0]
     raise SystemExit('no scan JSON with a players array in ' + folder)
+
+
+def slot_key(it):
+    """The scanner's 'slot' is 'ring' for every item, so the real slot comes from item_type
+    ('Lancer Weapon' -> 'Weapon', 'Common Necklace' -> 'Necklace'), else page:pos."""
+    t = it.get('item_type') or ''
+    if t.startswith('Common '):
+        return t[7:]
+    m = SLOT_RE.search(t)
+    return m.group(1) if m else f"{it.get('page')}:{it.get('pos')}"
+
+
+def dedupe_items(items):
+    """Drop identical entries (same set, item type and name), keeping the first. Returns (items, dropped)."""
+    seen, out = set(), []
+    for it in items or []:
+        k = (it.get('set'), it.get('item_type') or it.get('slot'), it.get('name'))
+        if k in seen:
+            continue
+        seen.add(k)
+        out.append(it)
+    return out, len(items or []) - len(out)
 
 
 def has_profile(p):
@@ -118,6 +149,26 @@ def convert_images(folder, scan_id, players, img_index):
             img_index.setdefault(slug, {})[kind] = {
                 'path': f'img/{slug}/{kind}.webp', 'scan_id': scan_id, 'w': im.width, 'h': im.height}
             n += 1
+        # item popup crops: <slug>_item_<page>_<pos>.png in the folder or its scans/ subfolder
+        for page in PAGES:
+            for pos in POSITIONS:
+                name = f'{slug}_item_{page}_{pos}.png'
+                src = next((c for c in (os.path.join(folder, 'scans', name), os.path.join(folder, name)) if os.path.exists(c)), None)
+                if not src:
+                    continue
+                key = f'{page}_{pos}'
+                have = img_index.get(slug, {}).get('items', {}).get(key)
+                if have and have['scan_id'] > scan_id:
+                    continue
+                out = os.path.join(IMG, slug, 'items', key + '.webp')
+                os.makedirs(os.path.dirname(out), exist_ok=True)
+                im = Image.open(src).convert('RGB')
+                if im.width > ITEM_W:
+                    im = im.resize((ITEM_W, round(im.height * ITEM_W / im.width)), Image.LANCZOS)
+                im.save(out, 'WEBP', quality=78, method=6)
+                img_index.setdefault(slug, {}).setdefault('items', {})[key] = {
+                    'path': f'img/{slug}/items/{key}.webp', 'scan_id': scan_id}
+                n += 1
     return n
 
 
@@ -127,7 +178,7 @@ def ingest(folder):
     export = load(exp_path)
     sid = scan_id_for(folder, export)
     for p in export.get('players', []):
-        p['slug'] = slugify(p.get('name'), p.get('slug'))
+        p['slug'] = slugify(p.get('name'), p.get('slug'), p.get('rank'))
     export.setdefault('scan_id', sid)
     save(os.path.join(SCANS, sid + '.json'), export)
     # scanner per-player history files
@@ -173,8 +224,12 @@ def entry_from_scan(p, scan):
         'rank', 'level', 'class', 'main_class', 'class_switch', 'possible_leveling_alt', 'clan',
         'clan_position', 'alias', 'rankings', 'train', 'train_numeric', 'equip_sets', 'temp_items',
         'suspect_temp_gear', 'gear_anomaly', 'is_me')}
+    items, dropped = dedupe_items(p.get('items'))
+    gear = [{'set': it.get('set'), 'slot': slot_key(it), 'name': it.get('name'), 'enhance': it.get('enhance'),
+             'power': it.get('power')} for it in items]
     e.update(scan_id=scan['scan_id'], scanned_at=p.get('scanned_at') or scan.get('scanned_at'),
-             list_power=lp, profile_power=pp, power=p.get('power'))
+             read_at=p.get('read_at'), list_power=lp, profile_power=pp, power=p.get('power'),
+             items=items or None, items_deduped=dropped, gear=gear or None)
     return e
 
 
@@ -194,6 +249,16 @@ def diff_entries(a, b):
     for f in ('class', 'clan', 'clan_position'):
         if a.get(f) and b.get(f) and a[f] != b[f]:
             ch.append({'stat': f.replace('_', ' ').title(), 'from': a[f], 'to': b[f], 'delta': None, 'better': None})
+    ga = {(g['set'], g['slot']): g for g in a.get('gear') or []}
+    for g in b.get('gear') or []:
+        o = ga.get((g['set'], g['slot']))
+        if not o:
+            continue
+        if o.get('name') != g.get('name'):
+            ch.append({'stat': 'Gear ' + g['slot'], 'from': o.get('name'), 'to': g.get('name'), 'delta': None, 'better': None})
+        else:
+            add(f"Gear {g['slot']} enhance ({g['name']})", o.get('enhance'), g.get('enhance'))
+            add(f"Gear {g['slot']} power ({g['name']})", o.get('power'), g.get('power'))
     ta, tb = flat_train(a.get('train_numeric')), flat_train(b.get('train_numeric'))
     for k in sorted(set(ta) & set(tb)):
         add(k, ta[k], tb[k])
@@ -244,8 +309,8 @@ def rebuild():
                 base = rec['hist'].get(hsid, {})
                 merged = dict(base)
                 for k, v in he.items():   # prefer the scanner's history values when given
-                    if k == 'images':
-                        continue
+                    if k in ('images', 'items', 'gear', 'items_deduped'):
+                        continue   # ours are deduped; images come from img_index
                     if v is not None or k not in merged:
                         merged[k] = v
                 if 'list_power' not in merged or ('power' in he and base == {}):
@@ -271,6 +336,8 @@ def rebuild():
         for h in hist:
             if h.get('class') and (not classes or classes[-1]['class'] != h['class']):
                 classes.append({'class': h['class'], 'scan_id': h['scan_id']})
+        for h in hist[:-1]:          # full item details only for the newest scan; the scan files keep the rest
+            h.pop('items', None)
         out = {
             'name': rec['name'], 'slug': slug, 'names_seen': rec['names'],
             'is_me': bool(last.get('is_me')),
@@ -289,6 +356,15 @@ def rebuild():
     for f in os.listdir(PLAYERS):
         if f.endswith('.json') and f not in keep:
             os.remove(os.path.join(PLAYERS, f))
+    # drop pictures of players that are in no scan any more (e.g. a removed sample)
+    for slug in list(img_index):
+        if slug not in people:
+            del img_index[slug]
+    save(IMG_INDEX, img_index)
+    if os.path.isdir(IMG):
+        for d in os.listdir(IMG):
+            if d not in people:
+                shutil.rmtree(os.path.join(IMG, d), ignore_errors=True)
     print(f'rebuilt: {len(scans)} scans, {len(people)} players')
 
 

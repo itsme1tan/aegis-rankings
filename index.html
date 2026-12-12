@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AEGIS Top 100 Rankings</title><meta name="theme-color" content="#0a0d14"><link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=1"><script src="common.js?v=1"></script></head>
+<link rel="stylesheet" href="style.css?v=4"><script src="common.js?v=4"></script></head>
 <body>
 <script>document.write(A.header('rank'))</script>
 <main class="wrap">
@@ -13,6 +13,7 @@
   <select id="fclan" aria-label="Clan"><option value="">All clans</option></select>
   <span id="pick"></span>
  </div>
+ <p class="sub swipe">Swipe the table sideways for more columns.</p>
  <div class="tblwrap"><table id="t"><thead><tr>
   <th data-k="rank" class="num sticky">#</th><th data-k="name">Name</th><th data-k="class">Class</th><th data-k="level" class="num">Lv</th>
   <th data-k="listPower" class="num" title="Power shown on the in-game ranking list">Power (list)</th>
@@ -42,10 +43,10 @@
   uniq(p => p.clan).forEach(c => fl.add(new Option(c, c)));
   if (!fc.options[1]) { fc.options[0].text = 'Class (not captured)'; fc.disabled = true; }
   let key = 'rank', asc = true;
-  const val = (p, k) => k === 'flags' ? (A.badges(p) ? 1 : 0) : k === 'class' ? (cls(p) || null) : p[k];
+  const val = (p, k) => k === 'name' ? (p.name || null) : k === 'flags' ? (A.badges(p) ? 1 : 0) : k === 'class' ? (cls(p) || null) : p[k];
   function draw() {
     const q = document.getElementById('q').value.trim().toLowerCase();
-    const list = rows.filter(p => (!q || (p.name || '').toLowerCase().includes(q) || (p.clan || '').toLowerCase().includes(q)) &&
+    const list = rows.filter(p => (!q || (p.name || '').toLowerCase().includes(q) || (!p.name && 'name not captured'.includes(q)) || (p.clan || '').toLowerCase().includes(q)) &&
       (!fc.value || cls(p) === fc.value) && (!fl.value || p.clan === fl.value));
     list.sort((a, b) => {
       const x = val(a, key), y = val(b, key);
@@ -57,7 +58,7 @@
     document.querySelectorAll('#t th').forEach(th => { th.classList.toggle('s', th.dataset.k === key); th.classList.toggle('asc', th.dataset.k === key && asc); });
     document.querySelector('#t tbody').innerHTML = list.length ? list.map(p => '<tr>' +
       '<td class="num rk sticky r' + p.rank + '">' + A.fmt(p.rank) + '</td>' +
-      '<td class="nm"><a href="player.html?p=' + encodeURIComponent(p.slug) + '">' + A.esc(p.name) + '</a>' + (p.isNew ? ' <span class="badge b-mut">New</span>' : '') + '</td>' +
+      '<td class="nm"><a href="player.html?p=' + encodeURIComponent(p.slug) + '">' + A.nm(p) + '</a>' + (p.isNew ? ' <span class="badge b-mut">New</span>' : '') + '</td>' +
       '<td>' + A.classCell(p) + '</td><td class="num">' + A.fmt(p.level) + '</td>' +
       '<td class="num">' + A.fmt(p.listPower) + '</td><td class="num">' + A.fmt(p.profilePower) + '</td>' +
       '<td>' + A.show(p.clan) + '</td><td class="num" title="' + (p.chgKind ? A.esc(p.chgKind) + ' power' : '') + '">' + A.delta(p.chg) + '</td>' +

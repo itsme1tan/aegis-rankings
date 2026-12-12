@@ -1,0 +1,791 @@
+{
+ "name": "GlaiveRiftz",
+ "slug": "glaiveriftz",
+ "names_seen": [
+  "GlaiveRiftz"
+ ],
+ "is_me": false,
+ "main_class": null,
+ "class_switch": null,
+ "possible_leveling_alt": null,
+ "gear_anomaly": {
+  "flag": false,
+  "reasons": []
+ },
+ "class_history": [
+  {
+   "class": "Lancer",
+   "scan_id": "2026-12-12"
+  }
+ ],
+ "images": {
+  "character": {
+   "path": "img/glaiveriftz/character.webp",
+   "scan_id": "2026-12-12",
+   "w": 625,
+   "h": 1000
+  },
+  "equip": {
+   "path": "img/glaiveriftz/equip.webp",
+   "scan_id": "2026-12-12",
+   "w": 625,
+   "h": 1000
+  },
+  "equip_set2": {
+   "path": "img/glaiveriftz/equip_set2.webp",
+   "scan_id": "2026-12-12",
+   "w": 625,
+   "h": 1000
+  },
+  "train": {
+   "path": "img/glaiveriftz/train.webp",
+   "scan_id": "2026-12-12",
+   "w": 625,
+   "h": 1000
+  }
+ },
+ "history": [
+  {
+   "rank": 19,
+   "level": 111,
+   "class": "Lancer",
+   "main_class": null,
+   "class_switch": null,
+   "possible_leveling_alt": null,
+   "clan": "Kaizen",
+   "clan_position": "Elder",
+   "alias": "Elder",
+   "rankings": {
+    "Level": "46",
+    "Power Score": "19",
+    "Codex": "58",
+    "Clan": "13",
+    "Collection Catalog": "5"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 15",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Locked",
+     "Northern Profound Art": "Locked",
+     "Toad Stance": "Tier 3"
+    },
+    "solitude": "Tier 160(Profound Realm Stage 10)",
+    "conquests": {
+     "Tower of Conquest": "Stage 13",
+     "Forge": "Stage 11",
+     "Mine": "Stage 11",
+     "Millennial Tree": "Stage 13",
+     "Training Sanctum": "Stage 13",
+     "Tower of Quintessence": "Stage 12",
+     "Tower of Victory": "Stage 12",
+     "Holy Shrine": "Stage 8",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Locked"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "110",
+     "secondary": "80",
+     "pvp": "132"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Locked",
+     "Heavenly Worship": "Locked",
+     "One Earth": "Locked",
+     "United Protection": "Locked"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(22 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "4",
+     "Haryeon": "6",
+     "Yuwoon": "4",
+     "Gangrim": "6"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 15,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": null,
+     "Northern Profound Art": null,
+     "Toad Stance": 3
+    },
+    "solitude": {
+     "tier": 160,
+     "realm": "Profound Realm",
+     "realm_stage": 10
+    },
+    "conquests": {
+     "Tower of Conquest": 13,
+     "Forge": 11,
+     "Mine": 11,
+     "Millennial Tree": 13,
+     "Training Sanctum": 13,
+     "Tower of Quintessence": 12,
+     "Tower of Victory": 12,
+     "Holy Shrine": 8,
+     "Portal": 10,
+     "Sanctuary of Hydra": null
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 110,
+     "secondary": 80,
+     "pvp": 132
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": null,
+     "Heavenly Worship": null,
+     "One Earth": null,
+     "United Protection": null
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 22
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 4,
+     "Haryeon": 6,
+     "Yuwoon": 4,
+     "Gangrim": 6
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": {
+     "1": 297969,
+     "2": 297969
+    },
+    "diff_scores": {
+     "Magic Stone": 0.06,
+     "Spirit": 0.13,
+     "Magical Soul Orb": 0.19,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 3.79
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "scan_id": "2026-12-12",
+   "scanned_at": "2026-12-12T04:06:34-08:00",
+   "read_at": "2026-12-12T04:13:36-08:00",
+   "list_power": 270321,
+   "profile_power": 297969,
+   "power": 297969,
+   "items": [
+    {
+     "slot": "ring",
+     "name": "Dragon Frenzy Halberd",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 9023,
+     "power_base": 5140,
+     "power_bonus": 3883,
+     "item_type": "Lancer Weapon",
+     "base_stats": {
+      "PHYS ATK": "1,198",
+      "Spell ATK": "1,198",
+      "Accuracy": "278",
+      "Skill ATK DMG Boost": "61.9%",
+      "Skill DMG Reduction": "61.9%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 1198,
+      "Spell ATK": 1198,
+      "Accuracy": 278,
+      "Skill ATK DMG Boost": 61.9,
+      "Skill DMG Reduction": 61.9
+     },
+     "additional": {
+      "Skill ATK DMG Boost": "0.5%",
+      "Skill DMG Reduction": "1.5%",
+      "All ATK DMG Boost": "0.3%",
+      "Silence RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "Skill ATK DMG Boost": 0.5,
+      "Skill DMG Reduction": 1.5,
+      "All ATK DMG Boost": 0.3,
+      "Silence RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "Skill ATK DMG Boost": "C",
+      "Skill DMG Reduction": "A",
+      "All ATK DMG Boost": "C",
+      "Silence RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.83,
+     "idx": 1,
+     "set": 1,
+     "page": "armor",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Skytiger Combat Uniform",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 5807,
+     "power_base": 2774,
+     "power_bonus": 3033,
+     "item_type": "Lancer Bottoms",
+     "base_stats": {
+      "PHYS DEF": "291",
+      "PvP DMG Reduction": "20.2%",
+      "EVA": "258"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 291,
+      "PvP DMG Reduction": 20.2,
+      "EVA": 258
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "7.2%",
+      "Monster DMG Reduction": "0.5%",
+      "Silence Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 7.2,
+      "Monster DMG Reduction": 0.5,
+      "Silence Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "S",
+      "Monster DMG Reduction": "C",
+      "Silence Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "unread_rows": [
+      {
+       "part": "base_stats",
+       "value": "13,647"
+      }
+     ],
+     "power_conf": 0.8,
+     "idx": 2,
+     "set": 1,
+     "page": "armor",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.22
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Skytear Short Polearm",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3608,
+     "power_base": 1718,
+     "power_bonus": 1890,
+     "item_type": "Lancer Secondary Weapon",
+     "base_stats": {
+      "PHYS ATK": "461",
+      "Spell ATK": "461",
+      "Basic ATK DMG Boost": "37.4%",
+      "Monster ATK DMG Boost": "39.6%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 461,
+      "Spell ATK": 461,
+      "Basic ATK DMG Boost": 37.4,
+      "Monster ATK DMG Boost": 39.6
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "1.6%",
+      "PvP DMG Reduction": "0.4%",
+      "Monster DMG Reduction": "0.7%",
+      "Debilitation RES Boost": "4.5%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 1.6,
+      "PvP DMG Reduction": 0.4,
+      "Monster DMG Reduction": 0.7,
+      "Debilitation RES Boost": 4.5
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "C",
+      "PvP DMG Reduction": "C",
+      "Monster DMG Reduction": "B",
+      "Debilitation RES Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 3,
+     "set": 1,
+     "page": "armor",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.22
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Skytiger Combat Gloves",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3610,
+     "power_base": 1715,
+     "power_bonus": 1895,
+     "item_type": "Lancer Gloves",
+     "base_stats": {
+      "Accuracy": "258",
+      "Monster ATK DMG Boost": "75.3%",
+      "PvP DMG Reduction": "20.2%"
+     },
+     "base_stats_num": {
+      "Accuracy": 258,
+      "Monster ATK DMG Boost": 75.3,
+      "PvP DMG Reduction": 20.2
+     },
+     "additional": {
+      "Bash DMG Reduction": "4.8%",
+      "All DMG Reduction": "0.4%",
+      "Stun RES Boost": "2.2%",
+      "Knockdown Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 4.8,
+      "All DMG Reduction": 0.4,
+      "Stun RES Boost": 2.2,
+      "Knockdown Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "A",
+      "All DMG Reduction": "B",
+      "Stun RES Boost": "B",
+      "Knockdown Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "unread_rows": [
+      {
+       "part": "base_stats",
+       "value": "6,820"
+      }
+     ],
+     "power_conf": 0.82,
+     "idx": 4,
+     "set": 1,
+     "page": "armor",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.23
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "True Demon Combat Uniform",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 5192,
+     "power_base": 2539,
+     "power_bonus": 2653,
+     "item_type": "Lancer Top",
+     "base_stats": {
+      "PHYS DEF": "585",
+      "Spell DEF": "585",
+      "Monster DMG Reduction": "75.3%",
+      "CRIT ATK DMG Boost": "92.9%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 585,
+      "Spell DEF": 585,
+      "Monster DMG Reduction": 75.3,
+      "CRIT ATK DMG Boost": 92.9
+     },
+     "additional": {},
+     "additional_num": {},
+     "additional_rarity": {},
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "set": 1,
+     "page": "armor",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.22
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Skytiger Combat Boots",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3908,
+     "power_base": 1855,
+     "power_bonus": 2053,
+     "item_type": "Lancer Boots",
+     "base_stats": {
+      "PHYS DEF": "291",
+      "EVA": "258",
+      "All DMG Reduction": "18.5%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 291,
+      "EVA": 258,
+      "All DMG Reduction": 18.5
+     },
+     "additional": {
+      "Skill DMG Reduction": "0.7%",
+      "All DMG Reduction": "0.3%",
+      "Stun RES Boost": "4.5%",
+      "Knockdown Success Boost": "4.5%"
+     },
+     "additional_num": {
+      "Skill DMG Reduction": 0.7,
+      "All DMG Reduction": 0.3,
+      "Stun RES Boost": 4.5,
+      "Knockdown Success Boost": 4.5
+     },
+     "additional_rarity": {
+      "Skill DMG Reduction": "B",
+      "All DMG Reduction": "C",
+      "Stun RES Boost": "A",
+      "Knockdown Success Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "unread_rows": [
+      {
+       "part": "base_stats",
+       "value": "6,820"
+      }
+     ],
+     "power_conf": 0.8,
+     "idx": 6,
+     "set": 1,
+     "page": "armor",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.22
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Spacetime Necklace",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 4406,
+     "power_base": 2315,
+     "power_bonus": 2091,
+     "item_type": "Common Necklace",
+     "base_stats": {
+      "PHYS ATK": "536",
+      "Boss DMG Reduction": "69.8%",
+      "MP": "1,840"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 536,
+      "Boss DMG Reduction": 69.8,
+      "MP": 1840
+     },
+     "additional": {},
+     "additional_num": {},
+     "additional_rarity": {},
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 1,
+     "set": 2,
+     "page": "accessory",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 2033,
+     "power_base": 1058,
+     "power_bonus": 975,
+     "item_type": "Common Earrings",
+     "base_stats": {
+      "PHYS DEF": "220",
+      "Spell DEF": "220",
+      "Basic DMG Reduction": "34.6%",
+      "Monster DMG Reduction": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 220,
+      "Spell DEF": 220,
+      "Basic DMG Reduction": 34.6,
+      "Monster DMG Reduction": 36.7
+     },
+     "additional": {},
+     "additional_num": {},
+     "additional_rarity": {},
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.82,
+     "idx": 2,
+     "set": 2,
+     "page": "accessory",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.21
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "grade": null,
+     "bound": null,
+     "tier": null,
+     "power": 5751,
+     "power_base": 3026,
+     "power_bonus": 2725,
+     "item_type": "Common Bracelet",
+     "base_stats": {
+      "Spell ATK": "536",
+      "Spell DEF": "542",
+      "Bash ATK DMG Boost": "86.1%",
+      "MP": "1,840"
+     },
+     "base_stats_num": {
+      "Spell ATK": 536,
+      "Spell DEF": 542,
+      "Bash ATK DMG Boost": 86.1,
+      "MP": 1840
+     },
+     "additional": {},
+     "additional_num": {},
+     "additional_rarity": {},
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 3,
+     "set": 2,
+     "page": "accessory",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.28
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 7,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": "I",
+     "power": 5662,
+     "power_base": 2958,
+     "power_bonus": 2704,
+     "item_type": "Common Ring",
+     "base_stats": {
+      "PHYS ATK": "650",
+      "Spell ATK": "650",
+      "Boss ATK DMG Boost": "88.8%",
+      "All ATK DMG Boost": "20.5%",
+      "All DMG Reduction": "20.5%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 650,
+      "Spell ATK": 650,
+      "Boss ATK DMG Boost": 88.8,
+      "All ATK DMG Boost": 20.5,
+      "All DMG Reduction": 20.5
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "1.6%",
+      "Monster DMG Reduction": "0.5%",
+      "Skill ATK DMG Boost": "1.5%",
+      "All ATK DMG Boost": "0.9%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 1.6,
+      "Monster DMG Reduction": 0.5,
+      "Skill ATK DMG Boost": 1.5,
+      "All ATK DMG Boost": 0.9
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "C",
+      "Monster DMG Reduction": "C",
+      "Skill ATK DMG Boost": "A",
+      "All ATK DMG Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "set": 2,
+     "page": "accessory",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 249,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.22
+     }
+    }
+   ],
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": 1,
+     "slot": "Weapon",
+     "name": "Dragon Frenzy Halberd",
+     "enhance": 6,
+     "power": 9023
+    },
+    {
+     "set": 1,
+     "slot": "Bottoms",
+     "name": "Skytiger Combat Uniform",
+     "enhance": 8,
+     "power": 5807
+    },
+    {
+     "set": 1,
+     "slot": "Secondary Weapon",
+     "name": "Skytear Short Polearm",
+     "enhance": 8,
+     "power": 3608
+    },
+    {
+     "set": 1,
+     "slot": "Gloves",
+     "name": "Skytiger Combat Gloves",
+     "enhance": 8,
+     "power": 3610
+    },
+    {
+     "set": 1,
+     "slot": "Top",
+     "name": "True Demon Combat Uniform",
+     "enhance": 8,
+     "power": 5192
+    },
+    {
+     "set": 1,
+     "slot": "Boots",
+     "name": "Skytiger Combat Boots",
+     "enhance": 8,
+     "power": 3908
+    },
+    {
+     "set": 2,
+     "slot": "Necklace",
+     "name": "Spacetime Necklace",
+     "enhance": 7,
+     "power": 4406
+    },
+    {
+     "set": 2,
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2033
+    },
+    {
+     "set": 2,
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "power": 5751
+    },
+    {
+     "set": 2,
+     "slot": "Ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 7,
+     "power": 5662
+    }
+   ],
+   "equip_fp": {
+    "Magic Stone": "000000002d5a3f7e3ffe3ffe2d7a40005e847ebc7fbc7ebc5aa4000000000000",
+    "Spirit": "7ffe5ffe7ffe7db67ffe0000000008006db67f2e003601fe7dfe6c007c000000",
+    "Magical Soul Orb": "000035a0000040004a5600000000000069a47ffe7ffe7ffe7ffe7fde7ffe0000",
+    "Ancient Treasure": "ff809000ec20edb4edb6edb6e9248000f800fc00fc00f000f000f000f000f000"
+   },
+   "started_at": "2026-12-12T04:06:34-08:00",
+   "resumed_at": null
+  }
+ ],
+ "changes": [],
+ "scanner_changes": []
+}

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AEGIS Player</title><meta name="theme-color" content="#0a0d14"><link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=1"><script src="common.js?v=1"></script></head>
+<link rel="stylesheet" href="style.css?v=4"><script src="common.js?v=4"></script></head>
 <body>
 <script>document.write(A.header(''))</script>
 <main class="wrap" id="out"><p class="sub">Loading...</p></main>
@@ -30,6 +30,31 @@ function fig(img, label, extra) {
   if (!img) return '<figure><div class="empty" style="aspect-ratio:63/100;display:flex;align-items:center;justify-content:center">Not captured</div><figcaption><b>' + label + '</b></figcaption></figure>';
   return '<figure><img src="' + A.esc(img.path) + '" data-zoom="' + A.esc(img.path) + '" alt="' + A.esc(label) + '"><figcaption><b>' + label + '</b>' + (extra || '') + '</figcaption></figure>';
 }
+const GRADE = {Legendary:'#f2c14e', Epic:'#c58cff', Primal:'#ff7a7a', Divine:'#7fe3ff', Rare:'#5aa9ff'};
+function itemHTML(it, crops) {
+  const crop = crops && crops[it.page + '_' + it.pos];
+  const stats = it.base_stats ? Object.entries(it.base_stats) : [];
+  const add = it.additional ? Object.entries(it.additional) : [];
+  const un = Array.isArray(it.unread_rows) ? it.unread_rows : [];
+  const g = it.grade ? '<span class="badge" style="color:' + (GRADE[it.grade] || '#8f9bb3') + ';border-color:currentColor">' + A.esc(it.grade) + '</span>' : '';
+  const det = (stats.length || add.length || un.length) ? '<details><summary>Stats</summary><dl class="kv">' +
+    stats.map(([k, v]) => '<dt>' + A.esc(k) + '</dt><dd>' + A.esc(v) + '</dd>').join('') +
+    add.map(([k, v]) => '<dt>' + A.esc(k) + (it.additional_rarity && it.additional_rarity[k] ? ' <span class="badge b-mut">' + A.esc(it.additional_rarity[k]) + '</span>' : '') + '</dt><dd>' + A.esc(v) + '</dd>').join('') +
+    '</dl>' + (un.length ? '<p class="sub">Not read: ' + A.esc(un.map(u => typeof u === 'string' ? u : (u.part || '') + (u.value ? ' (' + u.value + ')' : '')).join(', ')) + '</p>' : '') + '</details>' : '';
+  return '<div class="item">' + (crop ? '<img src="' + A.esc(crop.path) + '" data-zoom="' + A.esc(crop.path) + '" alt="' + A.esc(it.name) + '">' : '<div class="nocrop">No crop</div>') +
+    '<div class="ib"><div><b>' + A.show(it.name) + '</b> ' + (A.isNum(it.enhance) ? '<span class="up">+' + it.enhance + '</span>' : '') + ' ' + g + '</div>' +
+    '<div class="sub">' + A.esc(it.sk) + (it.item_type ? ' &middot; ' + A.esc(it.item_type) : '') + '</div>' +
+    '<div>Power <b>' + A.fmt(it.power) + '</b>' + (A.isNum(it.power_base) ? ' <span class="sub">(base ' + A.fmt(it.power_base) + ' + bonus ' + A.fmt(it.power_bonus) + ')</span>' : '') + '</div>' + det + '</div></div>';
+}
+function gearHTML(h, crops) {
+  const dd = A.dedupeItems(h.items); dd.dropped += (h.items_deduped || 0);
+  if (!dd.items.length) return '<p class="sub">Item details not captured.</p>';
+  const groups = [['armor', 'Armor'], ['accessory', 'Accessories']];
+  return groups.map(([pg, label]) => {
+    const list = dd.items.filter(i => i.page === pg);
+    return list.length ? '<h3 style="font-size:13px;margin:12px 0 6px;color:#e8ecf5">' + label + ' <span class="sub">(' + list.length + ' items, scanner set ' + A.esc(list[0].set) + ')</span></h3><div class="items">' + list.map(i => itemHTML(i, crops)).join('') + '</div>' : '';
+  }).join('') + (dd.dropped ? '<p class="note">' + dd.dropped + ' duplicate item row' + (dd.dropped === 1 ? '' : 's') + ' from the scan were hidden (same set, type and name).</p>' : '');
+}
 function regions(r) {
   if (!Array.isArray(r) || !r.length) return '';
   return '<ul class="chg">' + r.map(x => '<li>' + A.esc(typeof x === 'string' ? x : (x.region || x.name || x.slot || JSON.stringify(x))) + '</li>').join('') + '</ul>';
@@ -40,7 +65,7 @@ function regions(r) {
   let d;
   try { d = await A.j('data/players/' + encodeURIComponent(slug || '') + '.json'); }
   catch (e) { out.innerHTML = '<div class="card empty"><b>Player not found</b>No data for "' + A.esc(slug) + '". <a href="index.html">Back to rankings</a></div>'; return; }
-  document.title = d.name + ' | AEGIS';
+  document.title = A.nmText(d) + ' | AEGIS';
   const H = d.history || [], h = H[H.length - 1] || {};
   const cur = Object.assign({}, h, {main_class: d.main_class, class_switch: d.class_switch, possible_leveling_alt: d.possible_leveling_alt, gear_anomaly: d.gear_anomaly, is_me: d.is_me});
   const img = d.images || {};
@@ -63,8 +88,8 @@ function regions(r) {
       A.chart(pts(x => x.rank), {title: 'Rank', lowBetter: true}), A.chart(pts(x => x.level), {title: 'Level'})].filter(Boolean).join('') : '';
   const changes = (d.changes || []).slice().reverse();
   out.innerHTML =
-    '<div class="card"><div class="hero"><div class="rkbig">#' + (A.isNum(h.rank) ? h.rank : '-') + '</div><div><div class="big">' + A.esc(d.name) + '</div>' +
-      '<div>' + A.classCell(cur) + ' ' + A.badges(cur) + '</div><div class="sub">Scanned ' + A.esc(A.fmtPT(h.scanned_at)) + '</div></div></div></div>' +
+    '<div class="card"><div class="hero"><div class="rkbig">#' + (A.isNum(h.rank) ? h.rank : '-') + '</div><div><div class="big">' + A.nm(d) + '</div>' +
+      '<div>' + A.classCell(cur) + ' ' + A.badges(cur) + '</div><div class="sub">Scan started ' + A.esc(A.fmtPT(h.scanned_at)) + '</div>' + (h.read_at ? '<div class="sub">Profile read ' + A.esc(A.fmtPT(h.read_at)) + '</div>' : '') + '</div></div></div>' +
     '<div class="card"><h2>Profile</h2><dl class="kv">' +
       '<dt>Level</dt><dd>' + A.fmt(h.level) + '</dd><dt>Power (ranking list)</dt><dd>' + A.fmt(h.list_power) + '</dd>' +
       '<dt>Power (profile)</dt><dd>' + A.fmt(h.profile_power) + '</dd><dt>Class</dt><dd>' + A.show(h.class) + '</dd>' +
@@ -75,6 +100,7 @@ function regions(r) {
     '<div class="card"><h2>Train</h2>' + trainHTML(h) + '</div>' +
     '<div class="card"><h2>Gear sets</h2>' + setNote + ((img.equip || img.equip_set2) ? '<div class="pics two">' + fig(img.equip, 'Set 1', setCap(1)) + fig(img.equip_set2, 'Set 2', setCap(2)) + '</div>' : '') +
       (gearFlags.length ? '<ul class="chg">' + gearFlags.join('') + '</ul>' : '<p class="sub">No gear flags.</p>') + '</div>' +
+    '<div class="card"><h2>Gear items</h2>' + gearHTML(h, img.items) + '</div>' +
     '<div class="card"><h2>Screens</h2>' + (Object.keys(img).length ? '<p class="sub">Tap to enlarge.</p><div class="pics">' + fig(img.character, 'Character') + fig(img.equip, 'Equip set 1') + fig(img.equip_set2, 'Equip set 2') + fig(img.train, 'Train') + '</div>' : '<p class="sub">Screens not captured.</p>') + '</div>' +
     '<div class="card"><h2>Class history</h2>' + (d.class_history && d.class_history.length ? '<ul class="chg">' + d.class_history.map(c => '<li>' + A.esc(c.class) + ' <span class="sub">from ' + A.esc(c.scan_id) + '</span></li>').join('') + '</ul>' : '<p class="sub">Class not captured yet.</p>') +
       (d.class_switch ? '<p><span class="badge b-cls">Class switch</span> ' + A.esc(typeof d.class_switch === 'string' ? d.class_switch : 'Class changed between scans') + '</p>' : '') + '</div>' +

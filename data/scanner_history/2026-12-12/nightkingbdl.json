@@ -1,0 +1,758 @@
+{
+ "name": "NightKingBDL",
+ "key": "nightkingbdl",
+ "slug": "nightkingbdl",
+ "history": [
+  {
+   "scanned_at": "2026-12-12T04:06:34-08:00",
+   "scan_id": "2026-12-12",
+   "rank": 12,
+   "level": 124,
+   "power": 264768,
+   "class": "Darkist",
+   "clan": "BADALHOKAS",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "12",
+    "Power Score": "12",
+    "Codex": "25",
+    "Clan": "2",
+    "Collection Catalog": "16"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 15",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 12",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 2",
+     "Northern Profound Art": "Tier 2",
+     "Toad Stance": "Tier 6"
+    },
+    "solitude": "Tier 184(Limbo Realm Stage 3)",
+    "conquests": {
+     "Tower of Conquest": "Stage 15",
+     "Forge": "Stage 15",
+     "Mine": "Stage 15",
+     "Millennial Tree": "Stage 15",
+     "Training Sanctum": "Stage 15",
+     "Tower of Quintessence": "Stage 14",
+     "Tower of Victory": "Stage 14",
+     "Holy Shrine": "Stage 11",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Stage 4"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "120",
+     "secondary": "87",
+     "pvp": "109"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 2",
+     "Heavenly Worship": "Tier 2",
+     "One Earth": "Tier 2",
+     "United Protection": "Tier 2"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(27 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "32",
+     "Haryeon": "5",
+     "Yuwoon": "19",
+     "Gangrim": "8"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 15,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 12,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 2,
+     "Northern Profound Art": 2,
+     "Toad Stance": 6
+    },
+    "solitude": {
+     "tier": 184,
+     "realm": "Limbo Realm",
+     "realm_stage": 3
+    },
+    "conquests": {
+     "Tower of Conquest": 15,
+     "Forge": 15,
+     "Mine": 15,
+     "Millennial Tree": 15,
+     "Training Sanctum": 15,
+     "Tower of Quintessence": 14,
+     "Tower of Victory": 14,
+     "Holy Shrine": 11,
+     "Portal": 10,
+     "Sanctuary of Hydra": 4
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 120,
+     "secondary": 87,
+     "pvp": 109
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 2,
+     "Heavenly Worship": 2,
+     "One Earth": 2,
+     "United Protection": 2
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 27
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 32,
+     "Haryeon": 5,
+     "Yuwoon": 19,
+     "Gangrim": 8
+    }
+   },
+   "equip_fp": {
+    "Magic Stone": "000000003d5a3f7e3ffe3ffe3d7a00005e847ffc7ffc7efc5aa4000000000000",
+    "Spirit": "25a46ffe6ff66fb67ffe0000c00000006fb6fffe002e0dfe7ffa6c007c000000",
+    "Magical Soul Orb": "000035a80000400042d600000000000069a47ffe7ffe7ffe7ffe7ffe7ffe0000",
+    "Ancient Treasure": "fe00f000fc24fdb4fdb6fdb6e9248000f800fc00e000e000f000f000f001f001"
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": {
+     "1": 264768,
+     "2": 264768
+    },
+    "diff_scores": {
+     "Magic Stone": 0.05,
+     "Spirit": 0.1,
+     "Magical Soul Orb": 0.12,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 5.99
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "items": [
+    {
+     "slot": "ring",
+     "name": "Divine Blood Spectral Spirit Torch",
+     "enhance": 7,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5900,
+     "power_base": 3085,
+     "power_bonus": 2815,
+     "item_type": "Darkist Weapon",
+     "base_stats": {
+      "Spell ATK": "1,301",
+      "Accuracy": "302",
+      "Skill ATK DMG Boost": "67.2%",
+      "Skill DMG Reduction": "67.2%"
+     },
+     "base_stats_num": {
+      "Spell ATK": 1301,
+      "Accuracy": 302,
+      "Skill ATK DMG Boost": 67.2,
+      "Skill DMG Reduction": 67.2
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "1.6%",
+      "PvP DMG Reduction": "0.6%",
+      "All ATK DMG Boost": "0.9%",
+      "Skill ATK DMG Boost": "0.5%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 1.6,
+      "PvP DMG Reduction": 0.6,
+      "All ATK DMG Boost": 0.9,
+      "Skill ATK DMG Boost": 0.5
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "C",
+      "PvP DMG Reduction": "B",
+      "All ATK DMG Boost": "A",
+      "Skill ATK DMG Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 1,
+     "set": 1,
+     "page": "armor",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 244,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Soulscatter Spirit Outfit Bottoms",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 5319,
+     "power_base": 2774,
+     "power_bonus": 2545,
+     "item_type": "Darkist Bottoms",
+     "base_stats": {
+      "PHYS DEF": "270",
+      "PvP ATK DMG Boost": "18.7%",
+      "EVA": "239"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 270,
+      "PvP ATK DMG Boost": 18.7,
+      "EVA": 239
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "1.6%",
+      "Boss DMG Reduction": "0.6%",
+      "Debilitation RES Boost": "2.2%",
+      "Hunting EXP Boost": "3.45%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 1.6,
+      "Boss DMG Reduction": 0.6,
+      "Debilitation RES Boost": 2.2,
+      "Hunting EXP Boost": 3.45
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "C",
+      "Boss DMG Reduction": "C",
+      "Debilitation RES Boost": "B",
+      "Hunting EXP Boost": "S"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "unread_rows": [
+      {
+       "part": "base_stats",
+       "value": "12,648"
+      }
+     ],
+     "power_conf": 0.8,
+     "idx": 2,
+     "set": 1,
+     "page": "armor",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 253,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.29
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Soulscatter Spirit Outfit TOP",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 5265,
+     "power_base": 2539,
+     "power_bonus": 2726,
+     "item_type": "Darkist Top",
+     "base_stats": {
+      "PHYS DEF": "585",
+      "Spell DEF": "585",
+      "Monster DMG Reduction": "75.3%",
+      "CRIT ATK DMG Boost": "92.9%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 585,
+      "Spell DEF": 585,
+      "Monster DMG Reduction": 75.3,
+      "CRIT ATK DMG Boost": 92.9
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "4.8%",
+      "All DMG Reduction": "0.3%",
+      "Debilitation Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 4.8,
+      "All DMG Reduction": 0.3,
+      "Debilitation Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "A",
+      "All DMG Reduction": "C",
+      "Debilitation Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 3,
+     "set": 1,
+     "page": "armor",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.23
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Skyearth Sage Outfit BootS",
+     "enhance": 5,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 4117,
+     "power_base": 2535,
+     "power_bonus": 1582,
+     "item_type": "Darkist Boots",
+     "base_stats": {
+      "PHYS DEF": "291",
+      "EVA": "254",
+      "All ATK DMG Boost": "17.3%",
+      "All DMG Reduction": "17.3%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 291,
+      "EVA": 254,
+      "All ATK DMG Boost": 17.3,
+      "All DMG Reduction": 17.3
+     },
+     "additional": {
+      "CRIT": "12",
+      "Boss ATK DMG Boost": "0.6%",
+      "Skill DMG Reduction": "3.5%",
+      "Basic ATK DMG Boost": "0.4%",
+      "Drop Chance Boost": "0.5%"
+     },
+     "additional_num": {
+      "CRIT": 12,
+      "Boss ATK DMG Boost": 0.6,
+      "Skill DMG Reduction": 3.5,
+      "Basic ATK DMG Boost": 0.4,
+      "Drop Chance Boost": 0.5
+     },
+     "additional_rarity": {
+      "CRIT": "A",
+      "Boss ATK DMG Boost": "C",
+      "Skill DMG Reduction": "S",
+      "Basic ATK DMG Boost": "B",
+      "Drop Chance Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "unread_rows": [
+      {
+       "part": "base_stats",
+       "value": "6,625"
+      }
+     ],
+     "power_conf": 0.8,
+     "idx": 4,
+     "set": 1,
+     "page": "armor",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 240,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.21
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5644,
+     "power_base": null,
+     "power_bonus": null,
+     "item_type": "Common Necklace",
+     "base_stats": {
+      "PHYS ATK": "599",
+      "CRIT": "515",
+      "Boss DMG Reduction": "81.8%",
+      "CRIT EVA": "515",
+      "MP": "2,149"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 599,
+      "CRIT": 515,
+      "Boss DMG Reduction": 81.8,
+      "CRIT EVA": 515,
+      "MP": 2149
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "4.8%",
+      "All DMG Reduction": "0.4%",
+      "Drop Chance Boost": "0.5%",
+      "Basic ATK DMG Boost": "0.3%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 4.8,
+      "All DMG Reduction": 0.4,
+      "Drop Chance Boost": 0.5,
+      "Basic ATK DMG Boost": 0.3
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "A",
+      "All DMG Reduction": "B",
+      "Drop Chance Boost": "C",
+      "Basic ATK DMG Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.0,
+     "idx": 1,
+     "set": 2,
+     "page": "accessory",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 247,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 2096,
+     "power_base": 1058,
+     "power_bonus": 1038,
+     "item_type": "Common Earrings",
+     "base_stats": {
+      "PHYS DEF": "220",
+      "Spell DEF": "220",
+      "Basic DMG Reduction": "34.6%",
+      "Monster DMG Reduction": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 220,
+      "Spell DEF": 220,
+      "Basic DMG Reduction": 34.6,
+      "Monster DMG Reduction": 36.7
+     },
+     "additional": {
+      "CRIT DMG Reduction": "1.2%",
+      "Boss DMG Reduction": "0.9%",
+      "All ATK DMG Boost": "0.4%",
+      "All DMG Reduction": "0.3%",
+      "PvP ATK DMG Boost": "2.8%"
+     },
+     "additional_num": {
+      "CRIT DMG Reduction": 1.2,
+      "Boss DMG Reduction": 0.9,
+      "All ATK DMG Boost": 0.4,
+      "All DMG Reduction": 0.3,
+      "PvP ATK DMG Boost": 2.8
+     },
+     "additional_rarity": {
+      "CRIT DMG Reduction": "C",
+      "Boss DMG Reduction": "B",
+      "All ATK DMG Boost": "B",
+      "All DMG Reduction": "C",
+      "PvP ATK DMG Boost": "S"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 2,
+     "set": 2,
+     "page": "accessory",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.22
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "grade": null,
+     "bound": null,
+     "tier": null,
+     "power": 5828,
+     "power_base": 3026,
+     "power_bonus": 2802,
+     "item_type": "Common Bracelet",
+     "base_stats": {
+      "Spell ATK": "536",
+      "Spell DEF": "542",
+      "Bash ATK DMG Boost": "86.1%",
+      "MP": "1,840"
+     },
+     "base_stats_num": {
+      "Spell ATK": 536,
+      "Spell DEF": 542,
+      "Bash ATK DMG Boost": 86.1,
+      "MP": 1840
+     },
+     "additional": {
+      "CRIT DMG Reduction": "1.2%",
+      "Skill DMG Reduction": "3.5%",
+      "Silence RES Boost": "1.5%",
+      "Basic ATK DMG Boost": "0.9%",
+      "All DMG Reduction": "0.3%"
+     },
+     "additional_num": {
+      "CRIT DMG Reduction": 1.2,
+      "Skill DMG Reduction": 3.5,
+      "Silence RES Boost": 1.5,
+      "Basic ATK DMG Boost": 0.9,
+      "All DMG Reduction": 0.3
+     },
+     "additional_rarity": {
+      "CRIT DMG Reduction": "C",
+      "Skill DMG Reduction": "S",
+      "Silence RES Boost": "C",
+      "Basic ATK DMG Boost": "A",
+      "All DMG Reduction": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 3,
+     "set": 2,
+     "page": "accessory",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.21
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Flying Tiger Medallion",
+     "enhance": null,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 1290,
+     "power_base": 700,
+     "power_bonus": 590,
+     "item_type": "Common Medallion",
+     "base_stats": {
+      "Monster ATK DMG Boost": "37.5%",
+      "CRIT EVA": "245",
+      "Monster Accuracy Boost": "74",
+      "CRIT ATK DMG Boost": "45.6%"
+     },
+     "base_stats_num": {
+      "Monster ATK DMG Boost": 37.5,
+      "CRIT EVA": 245,
+      "Monster Accuracy Boost": 74,
+      "CRIT ATK DMG Boost": 45.6
+     },
+     "additional": {
+      "Boss DMG Reduction": "0.9%",
+      "Skill DMG Reduction": "1.5%",
+      "Stun RES Boost": "2.2%",
+      "Silence RES Boost": "1.5%",
+      "Skill ATK DMG Boost": "0.5%"
+     },
+     "additional_num": {
+      "Boss DMG Reduction": 0.9,
+      "Skill DMG Reduction": 1.5,
+      "Stun RES Boost": 2.2,
+      "Silence RES Boost": 1.5,
+      "Skill ATK DMG Boost": 0.5
+     },
+     "additional_rarity": {
+      "Boss DMG Reduction": "B",
+      "Skill DMG Reduction": "A",
+      "Stun RES Boost": "B",
+      "Silence RES Boost": "C",
+      "Skill ATK DMG Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 4,
+     "set": 2,
+     "page": "accessory",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": true,
+      "waited_s": 0.22
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Spacetime Ring",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 4735,
+     "power_base": 2224,
+     "power_bonus": 2511,
+     "item_type": "Common Ring",
+     "base_stats": {
+      "PHYS ATK": "579",
+      "Spell ATK": "579",
+      "Boss ATK DMG Boost": "75.3%",
+      "All ATK DMG Boost": "18.5%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 579,
+      "Spell ATK": 579,
+      "Boss ATK DMG Boost": 75.3,
+      "All ATK DMG Boost": 18.5
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "2.4%",
+      "All DMG Reduction": "2.7%",
+      "Knockdown Success Boost": "1.5%",
+      "BOSS ATK DMG Boost": "4.1%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 2.4,
+      "All DMG Reduction": 2.7,
+      "Knockdown Success Boost": 1.5,
+      "BOSS ATK DMG Boost": 4.1
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "B",
+      "All DMG Reduction": "S",
+      "Knockdown Success Boost": "C",
+      "BOSS ATK DMG Boost": "S"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "set": 2,
+     "page": "accessory",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.23
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Primal Charm",
+     "enhance": 7,
+     "grade": "Primal",
+     "bound": null,
+     "tier": null,
+     "power": 1434,
+     "power_base": 700,
+     "power_bonus": 734,
+     "item_type": "Common Charm",
+     "base_stats": {
+      "Monster DMG Reduction": "40.7%",
+      "CRIT": "266",
+      "Bash ATK DMG Boost": "49.5%"
+     },
+     "base_stats_num": {
+      "Monster DMG Reduction": 40.7,
+      "CRIT": 266,
+      "Bash ATK DMG Boost": 49.5
+     },
+     "additional": {
+      "BOSS ATK DMG Boost": "0.9%",
+      "Stun RES Boost": "1.5%",
+      "Ebilitation Success Boost": "4.5%",
+      "Debilitation RES Boost": "2.2%",
+      "Stun Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "BOSS ATK DMG Boost": 0.9,
+      "Stun RES Boost": 1.5,
+      "Ebilitation Success Boost": 4.5,
+      "Debilitation RES Boost": 2.2,
+      "Stun Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "BOSS ATK DMG Boost": "B",
+      "Stun RES Boost": "C",
+      "Ebilitation Success Boost": "A",
+      "Debilitation RES Boost": "B",
+      "Stun Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 6,
+     "set": 2,
+     "page": "accessory",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.29
+     }
+    }
+   ],
+   "list_power": null,
+   "profile_power": 264768,
+   "started_at": "2026-12-12T04:06:34-08:00",
+   "resumed_at": null,
+   "images": {
+    "character": "images/2026-12-12/nightkingbdl_character.png",
+    "equip": "images/2026-12-12/nightkingbdl_equip.png",
+    "equip_set2": "images/2026-12-12/nightkingbdl_equip_set2.png",
+    "train": "images/2026-12-12/nightkingbdl_train.png"
+   }
+  }
+ ],
+ "main_class": null,
+ "class_switch": null,
+ "possible_leveling_alt": null,
+ "gear_anomaly": {
+  "flag": false,
+  "reasons": []
+ },
+ "changes": [],
+ "latest": {
+  "rank": 12,
+  "level": 124,
+  "power": 264768,
+  "class": "Darkist",
+  "clan": "BADALHOKAS",
+  "scanned_at": "2026-12-12T04:06:34-08:00"
+ }
+}

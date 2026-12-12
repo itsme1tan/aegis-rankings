@@ -56,6 +56,28 @@ const A = (() => {
     const good = lowBetter ? d < 0 : d > 0;
     return '<span class="' + (good ? 'up' : 'down') + '">' + (d > 0 ? '+' : '') + d.toLocaleString('en-US') + '</span>';
   };
+  // Short list of names: first n, then "+N more"
+  const names = (arr, n = 3) => arr.length <= n ? arr.join(', ') : arr.slice(0, n).join(', ') + ' +' + (arr.length - n) + ' more';
+  const nm = p => (p && p.name) ? esc(p.name) : '<i class="dash">Name not captured</i>';
+  const nmText = p => (p && p.name) ? p.name : 'Name not captured';
+  // The scanner's slot is "ring" for every item, so the real slot comes from item_type.
+  const SLOT_RE = /(Secondary Weapon|Weapon|Top|Bottoms|Gloves|Boots)$/;
+  function slotKey(it) {
+    const t = it.item_type || '';
+    if (t.indexOf('Common ') === 0) return t.slice(7);
+    const m = SLOT_RE.exec(t);
+    return m ? m[1] : (it.page + ':' + it.pos);
+  }
+  // Drop identical entries (same set, item type, name). The scanner re-reads the last rows when it scrolls.
+  function dedupeItems(items) {
+    const seen = new Set(), out = [];
+    (items || []).forEach(it => {
+      const k = [it.set, it.item_type || it.slot, it.name].join('|');
+      if (seen.has(k)) return; seen.add(k); out.push(Object.assign({sk: slotKey(it)}, it));
+    });
+    return {items: out, dropped: (items || []).length - out.length};
+  }
+  const itemsOf = p => dedupeItems(p.items).items;
   function tempGear(p) { return p.suspect_temp_gear === true || (Array.isArray(p.temp_items) && p.temp_items.length > 0); }
   function badges(p) {
     const b = [];
@@ -150,7 +172,7 @@ const A = (() => {
     'Ranking list power refreshes at 12:00 server time and can differ from profile power. Fan made, not affiliated with Wemade.</footer>';
   function lightbox() {
     const el = document.createElement('div');
-    el.className = 'lb'; el.innerHTML = '<span class="x" aria-label="Close">&#215;</span><img alt="">';
+    el.className = 'lb'; el.innerHTML = '<span class="x" aria-label="Close">&#215;</span><img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">';
     document.body.appendChild(el);
     el.addEventListener('click', () => el.classList.remove('on'));
     document.addEventListener('click', e => {
@@ -166,5 +188,5 @@ const A = (() => {
     return '<select id="scanpick" aria-label="Scan">' + opts + '</select>';
   }
   return {esc, isNum, fmt, show, nc, dash, fmtPT, fmtDay, j, qs, norm, loadIndex, loadScan, prevScanId, powerChange, delta,
-    badges, classCell, tempGear, statDefs, leaders, chart, header, footer, lightbox, scanPicker, GLABEL, GROUPS, dig, rankNum};
+    names, nm, nmText, slotKey, dedupeItems, itemsOf, badges, classCell, tempGear, statDefs, leaders, chart, header, footer, lightbox, scanPicker, GLABEL, GROUPS, dig, rankNum};
 })();

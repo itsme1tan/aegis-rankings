@@ -1,13 +1,19 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>My Character | AEGIS</title><meta name="theme-color" content="#0a0d14"><link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=1"><script src="common.js?v=1"></script></head>
+<link rel="stylesheet" href="style.css?v=4"><script src="common.js?v=4"></script></head>
 <body>
 <script>document.write(A.header('me'))</script>
 <main class="wrap" id="out"><p class="sub">Loading...</p></main>
 <script>document.write(A.footer())</script>
 <script>
 const ME = 'enzoya';
+function gapCell(gap, best) {
+  if (!A.isNum(gap)) return A.dash;
+  if (gap <= 0) return '<span class="up">Top</span><div class="gapbar"><i style="width:100%"></i></div>';
+  const pct = best ? Math.max(0, 1 - gap / best) : 0;
+  return '<span class="down">-' + A.fmt(gap) + '</span><div class="gapbar"><i style="width:' + Math.round(pct * 100) + '%"></i></div>';
+}
 (async () => {
   const out = document.getElementById('out');
   const idx = await A.loadIndex();
@@ -22,35 +28,63 @@ const ME = 'enzoya';
       '<a href="index.html">See the rankings</a> &middot; <a href="leaders.html">See server leaders</a></div>';
     return;
   }
-  const others = P.filter(p => p !== me);
   const top10 = P.filter(p => A.isNum(p.rank) && p.rank <= 10 && p !== me);
+  const avgOf = vals => { const v = vals.filter(A.isNum); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
+  const r1 = n => A.isNum(n) ? A.fmt(Math.round(n * 10) / 10) : A.dash;
+
   const defs = A.statDefs(P).filter(d => d.group !== 'ranking');
   const rows = defs.map(d => {
-    const mine = d.get(me);
+    const locked = !!(d.path && d.group !== 'solitude' && A.dig(me.train, d.path) === 'Locked');
+    const mine = locked ? 0 : d.get(me);
     const L = A.leaders(P, d, 1);
     const best = L.rows.length ? L.rows[0].v : null;
-    const who = L.rows.map(x => x.p.name).join(', ');
-    const tv = top10.map(d.get).filter(A.isNum);
-    const avg = tv.length ? tv.reduce((a, b) => a + b, 0) / tv.length : null;
+    const who = A.names(L.rows.map(x => A.nmText(x.p)));
+    const avg = avgOf(top10.map(d.get));
     const gap = A.isNum(mine) && A.isNum(best) ? best - mine : null;
     const pct = A.isNum(gap) && best ? Math.max(0, gap / best) : null;
-    return {d, mine, best, who, avg, n: tv.length, gap, pct};
+    return {d, mine, locked, best, who, avg, gap, pct};
   }).filter(r => A.isNum(r.best));
   rows.sort((a, b) => (b.pct ?? -1) - (a.pct ?? -1) || (b.gap ?? 0) - (a.gap ?? 0));
+
+  const itemsBy = p => { const m = {}; A.itemsOf(p).forEach(i => { m[i.sk] = i; }); return m; };
+  const mineI = itemsBy(me), others = P.map(p => ({p, m: itemsBy(p)}));
+  const slots = [];
+  A.itemsOf(me).forEach(i => slots.push(i.sk));
+  others.forEach(o => Object.keys(o.m).forEach(k => slots.includes(k) || slots.push(k)));
+  function gearRows(field) {
+    return slots.map(sk => {
+      const vals = others.map(o => ({p: o.p, it: o.m[sk], v: o.m[sk] ? o.m[sk][field] : null})).filter(x => A.isNum(x.v));
+      if (!vals.length) return null;
+      const best = Math.max(...vals.map(x => x.v));
+      const bestX = vals.filter(x => x.v === best);
+      const avg = avgOf(top10.map(p => { const i = itemsBy(p)[sk]; return i ? i[field] : null; }));
+      const mi = mineI[sk], mine = mi ? mi[field] : null;
+      const gap = A.isNum(mine) ? best - mine : null;
+      const pct = A.isNum(gap) && best ? Math.max(0, gap / best) : null;
+      return {sk, mi, mine, best, who: A.names(bestX.map(x => A.nmText(x.p))), bestItem: bestX[0].it.name, avg, gap, pct};
+    }).filter(Boolean).sort((a, b) => (b.pct ?? -1) - (a.pct ?? -1) || (b.gap ?? 0) - (a.gap ?? 0));
+  }
+  const gearTable = (title, rr) => '<div class="card"><h2>' + title + '</h2><div class="tblwrap"><table class="cmp"><thead><tr><th>Slot</th><th class="num">Mine</th><th class="num">Server best</th><th class="num">Top 10 avg</th><th class="num">Gap</th></tr></thead><tbody>' +
+    rr.map(r => '<tr><td>' + A.esc(r.sk) + '</td><td class="num">' + (A.isNum(r.mine) ? A.fmt(r.mine) : A.dash) + '<div class="sub">' + (r.mi ? A.esc(r.mi.name || '') : 'No item read') + '</div></td>' +
+      '<td class="num">' + A.fmt(r.best) + '<div class="sub">' + A.esc(r.who) + '<br>' + A.esc(r.bestItem || '') + '</div></td><td class="num">' + r1(r.avg) + '</td><td class="num">' + gapCell(r.gap, r.best) + '</td></tr>').join('') +
+    '</tbody></table></div></div>';
+
   let hist = null; try { hist = await A.j('data/players/' + encodeURIComponent(me.slug) + '.json'); } catch (e) {}
   const H = hist ? hist.history : [];
   const pts = f => H.map(x => ({x: A.fmtDay(x.scanned_at), y: f(x)}));
   const charts = H.length >= 2 ? [A.chart(pts(x => x.profile_power), {title: 'Power (profile)'}), A.chart(pts(x => x.rank), {title: 'Rank', lowBetter: true}), A.chart(pts(x => x.level), {title: 'Level'})].filter(Boolean).join('') : '';
   const img = (hist && hist.images) || {};
-  out.innerHTML = '<h1>' + A.esc(me.name) + ' <span class="badge b-me">ME</span></h1><div class="sub">Rank #' + A.fmt(me.rank) + ' &middot; Scan ' + when + '</div>' +
-    '<div class="card"><h2>Where to improve</h2><p class="sub">Biggest gaps to the server high first. Top 10 avg uses ranks 1 to 10 that have the stat.</p><div class="tblwrap"><table class="cmp"><thead><tr><th>Stat</th><th class="num">Mine</th><th class="num">Server high</th><th class="num">Top 10 avg</th><th class="num">Gap</th></tr></thead><tbody>' +
-    rows.map(r => '<tr><td>' + A.esc(r.d.label) + '<div class="sub">' + A.esc(A.GLABEL[r.d.group] || '') + '</div></td><td class="num">' + A.fmt(r.mine) + '</td><td class="num" title="' + A.esc(r.who) + '">' + A.fmt(r.best) + '<div class="sub">' + A.esc(r.who) + '</div></td><td class="num">' + (A.isNum(r.avg) ? A.fmt(Math.round(r.avg * 10) / 10) : A.dash) + '</td><td class="num">' +
-      (A.isNum(r.gap) ? (r.gap > 0 ? '<span class="down">-' + A.fmt(r.gap) + '</span>' : '<span class="up">Top</span>') + '<div class="gapbar"><i style="width:' + Math.round((1 - (r.pct || 0)) * 100) + '%"></i></div>' : A.dash) + '</td></tr>').join('') +
+  out.innerHTML = '<h1>' + A.esc(me.name) + ' <span class="badge b-me">ME</span></h1><div class="sub">Rank #' + A.fmt(me.rank) + ' &middot; Power (profile) ' + A.fmt(me.profilePower) + ' &middot; Power (list) ' + A.fmt(me.listPower) + ' &middot; Scan ' + when + '</div>' +
+    '<div class="card"><h2>Where to improve</h2><p class="sub">Biggest gaps to the server high first. Locked means not unlocked yet. Top 10 avg uses the other players in ranks 1 to 10 that have the stat.</p><div class="tblwrap"><table class="cmp"><thead><tr><th>Stat</th><th class="num">Mine</th><th class="num">Server high</th><th class="num">Top 10 avg</th><th class="num">Gap</th></tr></thead><tbody>' +
+    rows.map(r => '<tr><td>' + A.esc(r.d.label) + '<div class="sub">' + A.esc(A.GLABEL[r.d.group] || '') + '</div></td><td class="num">' + (r.locked ? '<span class="down">Locked</span>' : A.fmt(r.mine)) + '</td><td class="num" title="' + A.esc(r.who) + '">' + A.fmt(r.best) + '<div class="sub">' + A.esc(r.who) + '</div></td><td class="num">' + r1(r.avg) + '</td><td class="num">' + gapCell(r.gap, r.best) + '</td></tr>').join('') +
     '</tbody></table></div></div>' +
-    '<div class="card"><h2>Gear</h2><p class="sub">The scan exports gear as screenshots, not item levels, so gear is compared by picture for now.</p><div class="pics two">' +
+    '<p class="sub">Gear is compared by slot across all classes, so weapons and armor from other classes count too.</p>' +
+    gearTable('Gear power by slot', gearRows('power')) + gearTable('Gear enhance by slot', gearRows('enhance')) +
+    '<div class="card"><h2>My gear sets</h2><div class="pics two">' +
       (img.equip ? '<figure><img src="' + img.equip.path + '" data-zoom="' + img.equip.path + '" alt="My gear set 1"><figcaption><b>My set 1</b></figcaption></figure>' : '') +
-      (img.equip_set2 ? '<figure><img src="' + img.equip_set2.path + '" data-zoom="' + img.equip_set2.path + '" alt="My gear set 2"><figcaption><b>My set 2</b></figcaption></figure>' : '') + '</div></div>' +
-    '<div class="card"><h2>Progress</h2>' + (charts ? '<div class="charts">' + charts + '</div>' : '<p class="sub">Charts show up after 2 or more scans.</p>') + '</div>';
+      (img.equip_set2 ? '<figure><img src="' + img.equip_set2.path + '" data-zoom="' + img.equip_set2.path + '" alt="My gear set 2"><figcaption><b>My set 2</b></figcaption></figure>' : '') + '</div>' +
+      '<p><a href="player.html?p=' + encodeURIComponent(me.slug) + '">See my item details</a></p></div>' +
+    '<div class="card"><h2>Progress</h2>' + (charts ? '<div class="charts">' + charts + '</div>' : '<p class="sub">Charts show up after 2 or more scans. This is the first scan.</p>') + '</div>';
   A.lightbox();
 })().catch(e => { document.getElementById('out').textContent = 'Could not load data: ' + e.message; console.error(e); });
 </script>

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AEGIS Server Leaders</title><meta name="theme-color" content="#0a0d14"><link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=1"><script src="common.js?v=1"></script></head>
+<link rel="stylesheet" href="style.css?v=4"><script src="common.js?v=4"></script></head>
 <body>
 <script>document.write(A.header('lead'))</script>
 <main class="wrap">
@@ -29,8 +29,8 @@
   const seq = order.filter(g => train.has(g)).concat(order.filter(g => !train.has(g)));
   out.innerHTML = seq.filter(g => groups[g]).map(g => '<section class="grp"><h2>' + A.esc(A.GLABEL[g] || 'Other') + '</h2><div class="grid">' +
     groups[g].map(([d, L]) => '<div class="stat"><h3>' + A.esc(d.label) + (d.lowBetter ? ' <span class="sub">(lower is better)</span>' : '') + '</h3><ol>' +
-      L.rows.map(x => '<li><span><span class="medal m' + x.pos + '">' + x.pos + '</span><a href="player.html?p=' + encodeURIComponent(x.p.slug) + '">' + A.esc(x.p.name) + '</a>' + (x.p.is_me ? ' <span class="badge b-me">ME</span>' : '') + '</span><b>' + A.fmt(x.v) + '</b></li>').join('') +
-      '</ol><div class="sub" style="margin-top:4px">' + L.count + ' player' + (L.count === 1 ? '' : 's') + ' captured</div></div>').join('') + '</div></section>').join('') ||
+      L.rows.filter((x, i) => L.rows.slice(0, i).filter(y => y.pos === x.pos).length < 3).map(x => '<li><span><span class="medal m' + x.pos + '">' + x.pos + '</span><a href="player.html?p=' + encodeURIComponent(x.p.slug) + '">' + A.nm(x.p) + '</a>' + (x.p.is_me ? ' <span class="badge b-me">ME</span>' : '') + '</span><b>' + A.fmt(x.v) + '</b></li>').join('') +
+      (() => { const tied = {}; L.rows.forEach(x => { tied[x.pos] = (tied[x.pos] || 0) + 1; }); return Object.keys(tied).filter(k => tied[k] > 3).map(k => '<li class="sub"><span>&nbsp;&nbsp;&nbsp;+' + (tied[k] - 3) + ' more tied at ' + A.fmt(L.rows.find(x => x.pos == k).v) + '</span></li>').join(''); })() + '</ol><div class="sub" style="margin-top:4px">' + L.count + ' player' + (L.count === 1 ? '' : 's') + ' captured</div></div>').join('') + '</div></section>').join('') ||
     '<div class="card empty"><b>No stats yet</b>This scan has no numeric stats.</div>';
 })().catch(e => { document.getElementById('meta').textContent = 'Could not load data: ' + e.message; console.error(e); });
 </script>

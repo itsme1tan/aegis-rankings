@@ -1,0 +1,849 @@
+{
+ "name": "Niel Cash",
+ "key": "niel cash",
+ "slug": "niel-cash",
+ "history": [
+  {
+   "scanned_at": "2026-12-12T04:06:34-08:00",
+   "scan_id": "2026-12-12",
+   "rank": 3,
+   "level": 135,
+   "power": 399204,
+   "class": "Spirit Summoner",
+   "clan": "INVICTUS ツ",
+   "clan_position": "Leader",
+   "alias": "Leader",
+   "rankings": {
+    "Level": "4",
+    "Power Score": "3",
+    "Codex": "5",
+    "Clan": "4",
+    "Collection Catalog": "3"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 19",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 2",
+     "Northern Profound Art": "Tier 2",
+     "Toad Stance": "Tier 6"
+    },
+    "solitude": "Tier 272(God Realm Stage 4)",
+    "conquests": {
+     "Tower of Conquest": "Stage 18",
+     "Forge": "Stage 18",
+     "Mine": "Stage 18",
+     "Millennial Tree": "Stage 17",
+     "Training Sanctum": "Stage 17",
+     "Tower of Quintessence": "Stage 18",
+     "Tower of Victory": "Stage 17",
+     "Holy Shrine": "Stage 8",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Locked"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "180",
+     "secondary": "165",
+     "pvp": "189"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 1",
+     "Heavenly Worship": "Tier 1",
+     "One Earth": "Tier 2",
+     "United Protection": "Tier 1"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(36 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "32",
+     "Haryeon": "11",
+     "Yuwoon": "3",
+     "Gangrim": "3"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 19,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 2,
+     "Northern Profound Art": 2,
+     "Toad Stance": 6
+    },
+    "solitude": {
+     "tier": 272,
+     "realm": "God Realm",
+     "realm_stage": 4
+    },
+    "conquests": {
+     "Tower of Conquest": 18,
+     "Forge": 18,
+     "Mine": 18,
+     "Millennial Tree": 17,
+     "Training Sanctum": 17,
+     "Tower of Quintessence": 18,
+     "Tower of Victory": 17,
+     "Holy Shrine": 8,
+     "Portal": 10,
+     "Sanctuary of Hydra": null
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 180,
+     "secondary": 165,
+     "pvp": 189
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 1,
+     "Heavenly Worship": 1,
+     "One Earth": 2,
+     "United Protection": 1
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 36
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 32,
+     "Haryeon": 11,
+     "Yuwoon": 3,
+     "Gangrim": 3
+    }
+   },
+   "equip_fp": {
+    "Magic Stone": "000000003d5a3d7e3ffe3ffe3d7a000052b47ef47ffc7efc5ab4000000000000",
+    "Spirit": "61807df65f7e5f7e5f7e5ffe7ffe20006c004c007fb47fb65ffe7fb600000000",
+    "Mystical Piece": "08006db47fbe7ffe7f364c266c7e7dfe7ffefffe00006c007c007c003c000000",
+    "Magical Soul Orb": "000035a000004a00785600000000000069a47ffe7ffe7ffe7ffe7ffe7ffe0000",
+    "Ancient Treasure": "fe00d000fc24fdb4fdb6fdb6e9248000f800fc00e000e000f000f000f001f001"
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": {
+     "1": 399204,
+     "2": 399204
+    },
+    "diff_scores": {
+     "Magic Stone": 0.09,
+     "Spirit": 0.17,
+     "Mystical Piece": 0.79,
+     "Magical Soul Orb": 0.26,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 5.4
+    },
+    "confirmed": true
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "items": [
+    {
+     "slot": "ring",
+     "name": "Mirage Butterfly Staff",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5523,
+     "power_base": 3085,
+     "power_bonus": 2438,
+     "item_type": "Spirit Summoner Weapon",
+     "base_stats": {
+      "Spell ATK": "1,198",
+      "Accuracy": "278",
+      "Skill ATK DMG Boost": "61.9%",
+      "Skill DMG Reduction": "61.9%"
+     },
+     "base_stats_num": {
+      "Spell ATK": 1198,
+      "Accuracy": 278,
+      "Skill ATK DMG Boost": 61.9,
+      "Skill DMG Reduction": 61.9
+     },
+     "additional": {
+      "Skill ATK DMG Boost": "1.5%",
+      "All ATK DMG Boost": "0.3%",
+      "All DMG Reduction": "0.3%"
+     },
+     "additional_num": {
+      "Skill ATK DMG Boost": 1.5,
+      "All ATK DMG Boost": 0.3,
+      "All DMG Reduction": 0.3
+     },
+     "additional_rarity": {
+      "Skill ATK DMG Boost": "A",
+      "All ATK DMG Boost": "C",
+      "All DMG Reduction": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 1,
+     "set": 1,
+     "page": "armor",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Divine Soul Bottoms",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 5709,
+     "power_base": 2774,
+     "power_bonus": 2935,
+     "item_type": "Spirit Summoner Bottoms",
+     "base_stats": {
+      "PHYS DEF": "291",
+      "PvP ATK DMG Boost": "20.2%",
+      "EVA": "258"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 291,
+      "PvP ATK DMG Boost": 20.2,
+      "EVA": 258
+     },
+     "additional": {
+      "Monster DMG Reduction": "0.5%",
+      "Boss DMG Reduction": "0.6%",
+      "Skill DMG Reduction": "0.7%"
+     },
+     "additional_num": {
+      "Monster DMG Reduction": 0.5,
+      "Boss DMG Reduction": 0.6,
+      "Skill DMG Reduction": 0.7
+     },
+     "additional_rarity": {
+      "Monster DMG Reduction": "C",
+      "Boss DMG Reduction": "C",
+      "Skill DMG Reduction": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "unread_rows": [
+      {
+       "part": "base_stats",
+       "value": "13,647"
+      }
+     ],
+     "power_conf": 0.8,
+     "idx": 2,
+     "set": 1,
+     "page": "armor",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.22
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Abyssal Specter Doll",
+     "enhance": 8,
+     "grade": null,
+     "bound": null,
+     "tier": null,
+     "power": 2096,
+     "power_base": 986,
+     "power_bonus": 1110,
+     "item_type": "Spirit Summoner Secondary Weapon",
+     "base_stats": {
+      "Spell ATK": "461",
+      "Basic ATK DMG Boost": "37.4%",
+      "Accuracy": "137"
+     },
+     "base_stats_num": {
+      "Spell ATK": 461,
+      "Basic ATK DMG Boost": 37.4,
+      "Accuracy": 137
+     },
+     "additional": {
+      "Monster ATK DMG Boost": "0.5%",
+      "Stun Success Boost": "1.5%",
+      "Debilitation RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "Monster ATK DMG Boost": 0.5,
+      "Stun Success Boost": 1.5,
+      "Debilitation RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "Monster ATK DMG Boost": "C",
+      "Stun Success Boost": "C",
+      "Debilitation RES Boost": "C"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 3,
+     "set": 1,
+     "page": "armor",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.21
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Divine Soul Gloves",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 3572,
+     "power_base": 1715,
+     "power_bonus": 1857,
+     "item_type": "Spirit Summoner Gloves",
+     "base_stats": {
+      "Accuracy": "258",
+      "Monster ATK DMG Boost": "75.3%",
+      "PvP ATK DMG Boost": "20.2%"
+     },
+     "base_stats_num": {
+      "Accuracy": 258,
+      "Monster ATK DMG Boost": 75.3,
+      "PvP ATK DMG Boost": 20.2
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "2.4%",
+      "Monster ATK DMG Boost": "0.7%",
+      "Boss DMG Reduction": "0.9%",
+      "Silence Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 2.4,
+      "Monster ATK DMG Boost": 0.7,
+      "Boss DMG Reduction": 0.9,
+      "Silence Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "B",
+      "Monster ATK DMG Boost": "B",
+      "Boss DMG Reduction": "B",
+      "Silence Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "unread_rows": [
+      {
+       "part": "base_stats",
+       "value": "6,820"
+      }
+     ],
+     "power_conf": 0.89,
+     "idx": 4,
+     "set": 1,
+     "page": "armor",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.28
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Divine Soul Top",
+     "enhance": 8,
+     "grade": "Divine",
+     "bound": null,
+     "tier": null,
+     "power": 5233,
+     "power_base": 2539,
+     "power_bonus": 2694,
+     "item_type": "Spirit Summoner Top",
+     "base_stats": {
+      "PHYS DEF": "585",
+      "Spell DEF": "585",
+      "Monster DMG Reduction": "75.3%",
+      "CRIT ATK DMG Boost": "92.9%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 585,
+      "Spell DEF": 585,
+      "Monster DMG Reduction": 75.3,
+      "CRIT ATK DMG Boost": 92.9
+     },
+     "additional": {
+      "PvP DMG Reduction": "0.4%",
+      "All DMG Reduction": "0.9%",
+      "Debilitation Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "PvP DMG Reduction": 0.4,
+      "All DMG Reduction": 0.9,
+      "Debilitation Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "PvP DMG Reduction": "C",
+      "All DMG Reduction": "A",
+      "Debilitation Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "set": 1,
+     "page": "armor",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.22
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Awakened Azure Spirit Boots",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 4605,
+     "power_base": 2535,
+     "power_bonus": 2070,
+     "item_type": "Spirit Summoner Boots",
+     "base_stats": {
+      "PHYS DEF": "319",
+      "EVA": "278",
+      "All ATK DMG Boost": "18.9%",
+      "All DMG Reduction": "18.9%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 319,
+      "EVA": 278,
+      "All ATK DMG Boost": 18.9,
+      "All DMG Reduction": 18.9
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "1.8%",
+      "All DMG Reduction": "0.3%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 1.8,
+      "All DMG Reduction": 0.3
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "B",
+      "All DMG Reduction": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "unread_rows": [
+      {
+       "part": "base_stats",
+       "value": "7,246"
+      }
+     ],
+     "power_conf": 0.8,
+     "idx": 6,
+     "set": 1,
+     "page": "armor",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 239,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.23
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5986,
+     "power_base": 3196,
+     "power_bonus": 2790,
+     "item_type": "Common Necklace",
+     "base_stats": {
+      "PHYS ATK": "599",
+      "CRIT": "515",
+      "Boss DMG Reduction": "81.8%",
+      "CRIT EVA": "515",
+      "MP": "2,149"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 599,
+      "CRIT": 515,
+      "Boss DMG Reduction": 81.8,
+      "CRIT EVA": 515,
+      "MP": 2149
+     },
+     "additional": {
+      "BOSS ATK DMG Boost": "0.9%",
+      "Monster DMG Reduction": "1.5%",
+      "Skill ATK DMG Boost": "1.5%",
+      "Knockdown Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "BOSS ATK DMG Boost": 0.9,
+      "Monster DMG Reduction": 1.5,
+      "Skill ATK DMG Boost": 1.5,
+      "Knockdown Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "BOSS ATK DMG Boost": "B",
+      "Monster DMG Reduction": "A",
+      "Skill ATK DMG Boost": "A",
+      "Knockdown Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 1,
+     "set": 2,
+     "page": "accessory",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 253,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 2088,
+     "power_base": 1058,
+     "power_bonus": 1030,
+     "item_type": "Common Earrings",
+     "base_stats": {
+      "PHYS DEF": "220",
+      "Spell DEF": "220",
+      "Basic DMG Reduction": "34.6%",
+      "Monster DMG Reduction": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 220,
+      "Spell DEF": 220,
+      "Basic DMG Reduction": 34.6,
+      "Monster DMG Reduction": 36.7
+     },
+     "additional": {
+      "CRIT": "12",
+      "Boss DMG Reduction": "0.6%",
+      "Silence Success Boost": "1.5%",
+      "Knockdown RES Boost": "2.2%"
+     },
+     "additional_num": {
+      "CRIT": 12,
+      "Boss DMG Reduction": 0.6,
+      "Silence Success Boost": 1.5,
+      "Knockdown RES Boost": 2.2
+     },
+     "additional_rarity": {
+      "CRIT": "A",
+      "Boss DMG Reduction": "C",
+      "Silence Success Boost": "C",
+      "Knockdown RES Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "unread_rows": [
+      {
+       "part": "additional",
+       "value": "7"
+      }
+     ],
+     "power_conf": 0.8,
+     "idx": 2,
+     "set": 2,
+     "page": "accessory",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.23
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Spacetime Bracelet",
+     "enhance": 8,
+     "grade": null,
+     "bound": null,
+     "tier": null,
+     "power": 6291,
+     "power_base": 3026,
+     "power_bonus": 3265,
+     "item_type": "Common Bracelet",
+     "base_stats": {
+      "Spell ATK": "579",
+      "Spell DEF": "585",
+      "Bash ATK DMG Boost": "92.9%",
+      "MP": "1,985"
+     },
+     "base_stats_num": {
+      "Spell ATK": 579,
+      "Spell DEF": 585,
+      "Bash ATK DMG Boost": 92.9,
+      "MP": 1985
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "4.8%",
+      "All ATK DMG Boost": "0.4%",
+      "All DMG Reduction": "0.3%",
+      "Stun Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 4.8,
+      "All ATK DMG Boost": 0.4,
+      "All DMG Reduction": 0.3,
+      "Stun Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "A",
+      "All ATK DMG Boost": "B",
+      "All DMG Reduction": "C",
+      "Stun Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "idx": 3,
+     "set": 2,
+     "page": "accessory",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.22
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Flying Tiger Medallion",
+     "enhance": null,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 1301,
+     "power_base": 700,
+     "power_bonus": 601,
+     "item_type": "Common Medallion",
+     "base_stats": {
+      "Monster ATK DMG Boost": "37.5%",
+      "CRIT EVA": "245",
+      "Monster Accuracy Boost": "74",
+      "CRIT ATK DMG Boost": "45.6%"
+     },
+     "base_stats_num": {
+      "Monster ATK DMG Boost": 37.5,
+      "CRIT EVA": 245,
+      "Monster Accuracy Boost": 74,
+      "CRIT ATK DMG Boost": 45.6
+     },
+     "additional": {
+      "CRIT EVA": "12",
+      "Bash DMG Reduction": "1.6%",
+      "PvP DMG Reduction": "0.4%",
+      "Stun Success Boost": "4.5%"
+     },
+     "additional_num": {
+      "CRIT EVA": 12,
+      "Bash DMG Reduction": 1.6,
+      "PvP DMG Reduction": 0.4,
+      "Stun Success Boost": 4.5
+     },
+     "additional_rarity": {
+      "CRIT EVA": "A",
+      "Bash DMG Reduction": "C",
+      "PvP DMG Reduction": "C",
+      "Stun Success Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "idx": 4,
+     "set": 2,
+     "page": "accessory",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": true,
+      "waited_s": 0.22
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 5,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 4779,
+     "power_base": 2958,
+     "power_bonus": 1821,
+     "item_type": "Common Ring",
+     "base_stats": {
+      "PHYS ATK": "548",
+      "Spell ATK": "548",
+      "Boss ATK DMG Boost": "74.8%",
+      "All ATK DMG Boost": "17.3%",
+      "All DMG Reduction": "17.3%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 548,
+      "Spell ATK": 548,
+      "Boss ATK DMG Boost": 74.8,
+      "All ATK DMG Boost": 17.3,
+      "All DMG Reduction": 17.3
+     },
+     "additional": {
+      "Skill ATK DMG Boost": "1.5%",
+      "All ATK DMG Boost": "0.4%",
+      "All DMG Reduction": "0.3%",
+      "Silence Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "Skill ATK DMG Boost": 1.5,
+      "All ATK DMG Boost": 0.4,
+      "All DMG Reduction": 0.3,
+      "Silence Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "Skill ATK DMG Boost": "A",
+      "All ATK DMG Boost": "B",
+      "All DMG Reduction": "C",
+      "Silence Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "set": 2,
+     "page": "accessory",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 247,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.22
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Primal Charm",
+     "enhance": 7,
+     "grade": "Primal",
+     "bound": null,
+     "tier": null,
+     "power": 1379,
+     "power_base": 700,
+     "power_bonus": 679,
+     "item_type": "Common Charm",
+     "base_stats": {
+      "Monster DMG Reduction": "40.7%",
+      "CRIT": "266",
+      "Bash ATK DMG Boost": "49.5%"
+     },
+     "base_stats_num": {
+      "Monster DMG Reduction": 40.7,
+      "CRIT": 266,
+      "Bash ATK DMG Boost": 49.5
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "1.6%",
+      "Monster ATK DMG Boost": "0.5%",
+      "Stun RES Boost": "1.5%",
+      "Silence Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 1.6,
+      "Monster ATK DMG Boost": 0.5,
+      "Stun RES Boost": 1.5,
+      "Silence Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "C",
+      "Monster ATK DMG Boost": "C",
+      "Stun RES Boost": "C",
+      "Silence Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.82,
+     "idx": 6,
+     "set": 2,
+     "page": "accessory",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.22
+     }
+    }
+   ],
+   "list_power": null,
+   "profile_power": 399204,
+   "started_at": "2026-12-12T04:06:34-08:00",
+   "resumed_at": null,
+   "images": {
+    "character": "images/2026-12-12/niel-cash_character.png",
+    "equip": "images/2026-12-12/niel-cash_equip.png",
+    "equip_set2": "images/2026-12-12/niel-cash_equip_set2.png",
+    "train": "images/2026-12-12/niel-cash_train.png"
+   }
+  }
+ ],
+ "main_class": null,
+ "class_switch": null,
+ "possible_leveling_alt": null,
+ "gear_anomaly": {
+  "flag": false,
+  "reasons": []
+ },
+ "changes": [],
+ "latest": {
+  "rank": 3,
+  "level": 135,
+  "power": 399204,
+  "class": "Spirit Summoner",
+  "clan": "INVICTUS ツ",
+  "scanned_at": "2026-12-12T04:06:34-08:00"
+ }
+}

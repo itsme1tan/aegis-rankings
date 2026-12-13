@@ -382,6 +382,10 @@ def rebuild():
                     continue
                 if hsid in rec['hist']:
                     continue     # the export itself is newer than the scanner's single-entry history files
+                # the scanner names a scan by day (2026-12-13) while our id can carry a time (2026-12-13_1025):
+                # same scanned_at means the same scan, so don't add it twice
+                if he.get('scanned_at') and any(x.get('scanned_at') == he.get('scanned_at') for x in rec['hist'].values()):
+                    continue
                 base = {}
                 merged = dict(base)
                 for k, v in he.items():   # prefer the scanner's history values when given

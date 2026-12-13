@@ -1,6 +1,6 @@
 {
  "server": "AEGIS",
- "generated_at": "2026-12-12T22:14:20-08:00",
+ "generated_at": "2026-12-13T10:19:11-08:00",
  "scans": [
   {
    "id": "2026-12-11_2307",
@@ -49,11 +49,441 @@
    "at": "2026-12-12T22:14:20-08:00",
    "source": "scan",
    "players": 20
+  },
+  {
+   "id": "2026-12-13 10:19",
+   "at": "2026-12-13T10:19:11-08:00",
+   "source": "scan",
+   "players": 11
   }
  ],
- "players_tracked": 23,
- "snapshots": 78,
+ "players_tracked": 25,
+ "snapshots": 89,
  "events": [
+  {
+   "id": "907a2b5b7bb7",
+   "player": "Merlinn",
+   "slug": "merlinn",
+   "ts": "2026-12-13T10:25:30-08:00",
+   "prev_ts": "2026-12-12T13:43:00-08:00",
+   "type": "stats",
+   "confidence": "high",
+   "slot": "bracelet",
+   "item": "Spacetime Bracelet",
+   "old": {
+    "CRIT": "28",
+    "CRIT ATK DMG Boost": "3.6%",
+    "Bash ATK DMG Boost": "2.4%",
+    "Monster ATK DMG Boost": "0.5%"
+   },
+   "new": {
+    "Monster DMG Reduction": "0.5%",
+    "All ATK DMG Boost": "0.4%",
+    "Stun Success Boost": "4.5%",
+    "Silence RES Boost": "2.2%"
+   },
+   "crops": {
+    "old": "img/_feed/907a2b5b7bb7_old.webp",
+    "new": "img/_feed/907a2b5b7bb7_new.webp"
+   }
+  },
+  {
+   "id": "8b679ccb42d0",
+   "player": "Merlinn",
+   "slug": "merlinn",
+   "ts": "2026-12-13T10:25:30-08:00",
+   "prev_ts": "2026-12-12T13:43:00-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 287351,
+   "new": 291997,
+   "delta": 4646,
+   "pct": 1.62,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "5c10c7b5b82e",
+   "player": "Merlinn",
+   "slug": "merlinn",
+   "ts": "2026-12-13T10:25:30-08:00",
+   "prev_ts": "2026-12-12T13:43:00-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 121,
+   "new": 123,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "19207d6ff751",
+   "player": "VK・ 鬼影",
+   "slug": "vk----",
+   "ts": "2026-12-13T10:24:59-08:00",
+   "prev_ts": "2026-12-12T04:13:01-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 276599,
+   "new": 292967,
+   "delta": 16368,
+   "pct": 5.92,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "0914af961073",
+   "player": "VK・ 鬼影",
+   "slug": "vk----",
+   "ts": "2026-12-13T10:24:59-08:00",
+   "prev_ts": "2026-12-12T04:13:01-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 115,
+   "new": 119,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "4f27b62d3040",
+   "player": "VK・ 鬼影",
+   "slug": "vk----",
+   "ts": "2026-12-13T10:24:59-08:00",
+   "prev_ts": "2026-12-12T04:13:01-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "necklace",
+   "old": "Spacetime Necklace",
+   "new": "Heavenly Connection Necklace",
+   "old_power": 4449,
+   "new_power": 5761,
+   "crops": {
+    "old": "img/_feed/4f27b62d3040_old.webp",
+    "new": "img/_feed/4f27b62d3040_new.webp"
+   }
+  },
+  {
+   "id": "58768733fbdb",
+   "player": "VK・ 鬼影",
+   "slug": "vk----",
+   "ts": "2026-12-13T10:24:59-08:00",
+   "prev_ts": "2026-12-12T04:13:01-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "earrings",
+   "old": "Spacetime Earrings",
+   "new": "Chakravarti Earrings",
+   "old_power": 2100,
+   "new_power": 1986,
+   "crops": {
+    "old": "img/_feed/58768733fbdb_old.webp",
+    "new": "img/_feed/58768733fbdb_new.webp"
+   }
+  },
+  {
+   "id": "957922cc9b99",
+   "player": "VK・ 鬼影",
+   "slug": "vk----",
+   "ts": "2026-12-13T10:24:59-08:00",
+   "prev_ts": "2026-12-12T04:13:01-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "ring",
+   "old": "Spacetime Ring",
+   "new": "Heavenly Connection Ring",
+   "old_power": 4310,
+   "new_power": 5238,
+   "crops": {
+    "old": "img/_feed/957922cc9b99_old.webp",
+    "new": "img/_feed/957922cc9b99_new.webp"
+   }
+  },
+  {
+   "id": "41030cdf4865",
+   "player": "NightKingBDL",
+   "slug": "nightkingbdl",
+   "ts": "2026-12-13T10:24:27-08:00",
+   "prev_ts": "2026-12-12T13:42:30-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 290610,
+   "new": 295178,
+   "delta": 4568,
+   "pct": 1.57,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "b9dc79c0a972",
+   "player": "NightKingBDL",
+   "slug": "nightkingbdl",
+   "ts": "2026-12-13T10:24:27-08:00",
+   "prev_ts": "2026-12-12T13:42:30-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 125,
+   "new": 127,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "1750cb02f050",
+   "player": "Mizeravao",
+   "slug": "mizeravao",
+   "ts": "2026-12-13T10:22:47-08:00",
+   "prev_ts": "2026-12-12T13:44:03-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 284290,
+   "new": 307775,
+   "delta": 23485,
+   "pct": 8.26,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "29388d5e07e6",
+   "player": "Mizeravao",
+   "slug": "mizeravao",
+   "ts": "2026-12-13T10:22:47-08:00",
+   "prev_ts": "2026-12-12T13:44:03-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 108,
+   "new": 111,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "19fc50819136",
+   "player": "Mizeravao",
+   "slug": "mizeravao",
+   "ts": "2026-12-13T10:22:47-08:00",
+   "prev_ts": "2026-12-12T13:44:03-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "boots",
+   "old": "Heavenly Horse Boots",
+   "new": "Transcender's Boots",
+   "old_power": 3636,
+   "new_power": 4619,
+   "crops": {
+    "old": "img/_feed/19fc50819136_old.webp",
+    "new": "img/_feed/19fc50819136_new.webp",
+    "old_from": "previous scan crop (feed left it empty)"
+   }
+  },
+  {
+   "id": "87454c76860f",
+   "player": "GlaiveRiftz",
+   "slug": "glaiveriftz",
+   "ts": "2026-12-13T10:22:14-08:00",
+   "prev_ts": "2026-12-12T13:41:00-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 300505,
+   "new": 314479,
+   "delta": 13974,
+   "pct": 4.65,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "12ae989a3d85",
+   "player": "GlaiveRiftz",
+   "slug": "glaiveriftz",
+   "ts": "2026-12-13T10:22:14-08:00",
+   "prev_ts": "2026-12-12T13:41:00-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 112,
+   "new": 116,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "070208201799",
+   "player": "fireangel",
+   "slug": "fireangel",
+   "ts": "2026-12-13T10:21:38-08:00",
+   "prev_ts": "2026-12-12T13:40:24-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 128,
+   "new": 130,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "75048898c42f",
+   "player": "fireangel",
+   "slug": "fireangel",
+   "ts": "2026-12-13T10:21:38-08:00",
+   "prev_ts": "2026-12-12T13:40:24-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "top",
+   "old": "Divine Soul Top",
+   "new": "Awakened Azure Spirit TOP",
+   "old_power": 5262,
+   "new_power": 5221,
+   "crops": {
+    "old": "img/_feed/75048898c42f_old.webp",
+    "new": "img/_feed/75048898c42f_new.webp"
+   }
+  },
+  {
+   "id": "69549f9e3835",
+   "player": "BuBuZiNhO",
+   "slug": "bubuzinho",
+   "ts": "2026-12-13T10:20:56-08:00",
+   "prev_ts": "2026-12-12T13:41:32-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 296830,
+   "new": 317466,
+   "delta": 20636,
+   "pct": 6.95,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "685204e89791",
+   "player": "BuBuZiNhO",
+   "slug": "bubuzinho",
+   "ts": "2026-12-13T10:20:56-08:00",
+   "prev_ts": "2026-12-12T13:41:32-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 128,
+   "new": 130,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "cb6534d49fb9",
+   "player": "BuBuZiNhO",
+   "slug": "bubuzinho",
+   "ts": "2026-12-13T10:20:56-08:00",
+   "prev_ts": "2026-12-12T13:41:32-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "necklace",
+   "item": "Heavenly Connection Necklace",
+   "old": 5,
+   "new": 6,
+   "crops": {
+    "old": "img/_feed/cb6534d49fb9_old.webp",
+    "new": "img/_feed/cb6534d49fb9_new.webp"
+   }
+  },
+  {
+   "id": "986ac59d204e",
+   "player": "ToqueFatalヅ",
+   "slug": "toquefatal-",
+   "ts": "2026-12-13T10:20:24-08:00",
+   "prev_ts": "2026-12-12T13:39:50-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 286735,
+   "new": 271316,
+   "delta": -15419,
+   "pct": -5.38,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "6607b843d8f3",
+   "player": "ToqueFatalヅ",
+   "slug": "toquefatal-",
+   "ts": "2026-12-13T10:20:24-08:00",
+   "prev_ts": "2026-12-12T13:39:50-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 127,
+   "new": 130,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "336b2f168cab",
+   "player": "ToqueFatalヅ",
+   "slug": "toquefatal-",
+   "ts": "2026-12-13T10:20:24-08:00",
+   "prev_ts": "2026-12-12T13:39:50-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "necklace",
+   "old": "Spacetime Necklace",
+   "new": "Heavenly Connection Necklace",
+   "old_power": 4834,
+   "new_power": 5205,
+   "crops": {
+    "old": "img/_feed/336b2f168cab_old.webp",
+    "new": "img/_feed/336b2f168cab_new.webp"
+   }
+  },
+  {
+   "id": "979b628a7757",
+   "player": "enzoya",
+   "slug": "enzoya",
+   "ts": "2026-12-13T10:19:52-08:00",
+   "prev_ts": "2026-12-12T13:39:21-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 293394,
+   "new": 298024,
+   "delta": 4630,
+   "pct": 1.58,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "ad00840e9bce",
+   "player": "enzoya",
+   "slug": "enzoya",
+   "ts": "2026-12-13T10:19:52-08:00",
+   "prev_ts": "2026-12-12T13:39:21-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 118,
+   "new": 120,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
   {
    "id": "cce70c1d1314",
    "player": "LEPRECHAUN",

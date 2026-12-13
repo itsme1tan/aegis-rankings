@@ -1,0 +1,1037 @@
+{
+ "name": "Lakoko",
+ "slug": "lakoko",
+ "names_seen": [
+  "Lakoko"
+ ],
+ "is_me": false,
+ "best_power": 280753,
+ "best_power_at": "2026-12-13T10:23:20-08:00",
+ "main_class": null,
+ "class_switch": null,
+ "possible_leveling_alt": null,
+ "gear_anomaly": null,
+ "class_history": [
+  {
+   "class": "Arbalist",
+   "scan_id": "2026-12-13_1025"
+  }
+ ],
+ "images": {
+  "character": {
+   "path": "img/lakoko/character.webp",
+   "scan_id": "2026-12-13_1025",
+   "w": 625,
+   "h": 1000
+  },
+  "equip": {
+   "path": "img/lakoko/equip.webp",
+   "scan_id": "2026-12-13_1025",
+   "w": 625,
+   "h": 1000
+  },
+  "equip_set2": {
+   "path": "img/lakoko/equip_set2.webp",
+   "scan_id": "2026-12-13_1025",
+   "w": 625,
+   "h": 1000
+  },
+  "train": {
+   "path": "img/lakoko/train.webp",
+   "scan_id": "2026-12-13_1025",
+   "w": 625,
+   "h": 1000
+  },
+  "items": {
+   "armor_top-left": {
+    "path": "img/lakoko/items/armor_top-left.webp",
+    "scan_id": "2026-12-13_1025"
+   },
+   "armor_top-right": {
+    "path": "img/lakoko/items/armor_top-right.webp",
+    "scan_id": "2026-12-13_1025"
+   },
+   "armor_mid-left": {
+    "path": "img/lakoko/items/armor_mid-left.webp",
+    "scan_id": "2026-12-13_1025"
+   },
+   "armor_mid-right": {
+    "path": "img/lakoko/items/armor_mid-right.webp",
+    "scan_id": "2026-12-13_1025"
+   },
+   "armor_bottom-left": {
+    "path": "img/lakoko/items/armor_bottom-left.webp",
+    "scan_id": "2026-12-13_1025"
+   },
+   "armor_bottom-right": {
+    "path": "img/lakoko/items/armor_bottom-right.webp",
+    "scan_id": "2026-12-13_1025"
+   },
+   "accessories_top-left": {
+    "path": "img/lakoko/items/accessories_top-left.webp",
+    "scan_id": "2026-12-13_1025"
+   },
+   "accessories_top-right": {
+    "path": "img/lakoko/items/accessories_top-right.webp",
+    "scan_id": "2026-12-13_1025"
+   },
+   "accessories_mid-left": {
+    "path": "img/lakoko/items/accessories_mid-left.webp",
+    "scan_id": "2026-12-13_1025"
+   },
+   "accessories_mid-right": {
+    "path": "img/lakoko/items/accessories_mid-right.webp",
+    "scan_id": "2026-12-13_1025"
+   },
+   "accessories_bottom-left": {
+    "path": "img/lakoko/items/accessories_bottom-left.webp",
+    "scan_id": "2026-12-13_1025"
+   },
+   "accessories_bottom-right": {
+    "path": "img/lakoko/items/accessories_bottom-right.webp",
+    "scan_id": "2026-12-13_1025"
+   }
+  }
+ },
+ "history": [
+  {
+   "rank": 22,
+   "level": 123,
+   "class": "Arbalist",
+   "main_class": null,
+   "class_switch": null,
+   "possible_leveling_alt": null,
+   "clan": "INVICTUS ツ",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "16",
+    "Power Score": "16",
+    "Codex": "9",
+    "Clan": "4",
+    "Collection Catalog": "8"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 15",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 4",
+     "Northern Profound Art": "Tier 2",
+     "Toad Stance": "Tier 7"
+    },
+    "solitude": "Tier 216(Limbo Realm Stage 7)",
+    "conquests": {
+     "Tower of Conquest": "Stage 15",
+     "Forge": "Stage 14",
+     "Mine": "Stage 14",
+     "Millennial Tree": "Stage 14",
+     "Training Sanctum": "Stage 14",
+     "Tower of Quintessence": "Stage 14",
+     "Tower of Victory": "Stage 15",
+     "Holy Shrine": "Stage 11",
+     "Portal": "Stage 11",
+     "Sanctuary of Hydra": "Stage 2"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "181",
+     "secondary": "178",
+     "pvp": "169"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 1",
+     "Heavenly Worship": "Tier 1",
+     "One Earth": "Tier 1",
+     "United Protection": "Tier 1"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(21 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "22",
+     "Haryeon": "7",
+     "Yuwoon": "4",
+     "Gangrim": "6"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 15,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 4,
+     "Northern Profound Art": 2,
+     "Toad Stance": 7
+    },
+    "solitude": {
+     "tier": 216,
+     "realm": "Limbo Realm",
+     "realm_stage": 7
+    },
+    "conquests": {
+     "Tower of Conquest": 15,
+     "Forge": 14,
+     "Mine": 14,
+     "Millennial Tree": 14,
+     "Training Sanctum": 14,
+     "Tower of Quintessence": 14,
+     "Tower of Victory": 15,
+     "Holy Shrine": 11,
+     "Portal": 11,
+     "Sanctuary of Hydra": 2
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 181,
+     "secondary": 178,
+     "pvp": 169
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 1,
+     "Heavenly Worship": 1,
+     "One Earth": 1,
+     "United Protection": 1
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 21
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 22,
+     "Haryeon": 7,
+     "Yuwoon": 4,
+     "Gangrim": 6
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "diff_scores": {
+     "Magic Stone": 0.02,
+     "Spirit": 0.86,
+     "Magical Soul Orb": 0.12,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 3.58
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": null,
+   "is_me": false,
+   "best_power": 280753,
+   "best_power_at": "2026-12-13T10:23:20-08:00",
+   "last_seen_rank": 16,
+   "last_seen_rank_date": "2026-12-13",
+   "page_power": {
+    "armor": 25308,
+    "accessories": 21291
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 4
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-13 10:19",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-13_1025",
+   "scanned_at": "2026-12-13T10:19:11-08:00",
+   "read_at": "2026-12-13T10:23:20-08:00",
+   "list_power": 297145,
+   "profile_power": 280753,
+   "power": 280753,
+   "items": [
+    {
+     "slot": "weapon",
+     "name": "Demonic Dragon Horn BOW",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5811,
+     "power_base": 3085,
+     "power_bonus": 2726,
+     "item_type": "Arbalist Weapon",
+     "base_stats": {
+      "PHYS ATK": "1,198",
+      "Accuracy": "278",
+      "Skill ATK DMG Boost": "61.9%",
+      "Skill DMG Reduction": "61.9%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 1198,
+      "Accuracy": 278,
+      "Skill ATK DMG Boost": 61.9,
+      "Skill DMG Reduction": 61.9
+     },
+     "additional": {
+      "Monster ATK DMG Boost": "0.5%",
+      "Boss ATK DMG Boost": "0.6%",
+      "Silence Success Boost": "2.2%",
+      "Drop Chance Boost": "0.75%",
+      "CRIT DMG Reduction": "8.3%"
+     },
+     "additional_num": {
+      "Monster ATK DMG Boost": 0.5,
+      "Boss ATK DMG Boost": 0.6,
+      "Silence Success Boost": 2.2,
+      "Drop Chance Boost": 0.75,
+      "CRIT DMG Reduction": 8.3
+     },
+     "additional_rarity": {
+      "Monster ATK DMG Boost": "C",
+      "Boss ATK DMG Boost": "C",
+      "Silence Success Boost": "B",
+      "Drop Chance Boost": "B",
+      "CRIT DMG Reduction": "S"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 1,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 254,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/lakoko_item_armor_top-left.png"
+    },
+    {
+     "slot": "bottoms",
+     "name": "Countless Evil Martial Uniform Bottom",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 5315,
+     "power_base": 2774,
+     "power_bonus": 2541,
+     "item_type": "Arbalist Bottoms",
+     "base_stats": {
+      "PHYS DEF": "270",
+      "PvP DMG Reduction": "18.7%",
+      "EVA": "239",
+      "HP": "12,648"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 270,
+      "PvP DMG Reduction": 18.7,
+      "EVA": 239,
+      "HP": 12648
+     },
+     "additional": {
+      "Skill ATK DMG Boost": "0.5%",
+      "Debilitation Success Boost": "2.2%",
+      "Debilitation RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "Skill ATK DMG Boost": 0.5,
+      "Debilitation Success Boost": 2.2,
+      "Debilitation RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "Skill ATK DMG Boost": "C",
+      "Debilitation Success Boost": "B",
+      "Debilitation RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 2,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 246,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/lakoko_item_armor_top-right.png"
+    },
+    {
+     "slot": "secondary_weapon",
+     "name": "Two Moons Quiver",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 2047,
+     "power_base": 1046,
+     "power_bonus": 1001,
+     "item_type": "Arbalist Secondary Weapon",
+     "base_stats": {
+      "PHYS ATK": "427",
+      "Basic ATK DMG Boost": "34.6%",
+      "Monster ATK DMG Boost": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 427,
+      "Basic ATK DMG Boost": 34.6,
+      "Monster ATK DMG Boost": 36.7
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "1.8%",
+      "Monster DMG Reduction": "0.5%",
+      "Stun Success Boost": "1.5%",
+      "Knockdown Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 1.8,
+      "Monster DMG Reduction": 0.5,
+      "Stun Success Boost": 1.5,
+      "Knockdown Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "B",
+      "Monster DMG Reduction": "C",
+      "Stun Success Boost": "C",
+      "Knockdown Success Boost": "C"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 3,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/lakoko_item_armor_mid-left.png"
+    },
+    {
+     "slot": "gloves",
+     "name": "Countless Evil Martial Uniform Gloves",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3291,
+     "power_base": 1715,
+     "power_bonus": 1576,
+     "item_type": "Arbalist Gloves",
+     "base_stats": {
+      "Accuracy": "239",
+      "Monster ATK DMG Boost": "69.8%",
+      "PvP DMG Reduction": "18.7%",
+      "HP": "6,321"
+     },
+     "base_stats_num": {
+      "Accuracy": 239,
+      "Monster ATK DMG Boost": 69.8,
+      "PvP DMG Reduction": 18.7,
+      "HP": 6321
+     },
+     "additional": {
+      "Boss DMG Reduction": "0.6%",
+      "All DMG Reduction": "0.9%"
+     },
+     "additional_num": {
+      "Boss DMG Reduction": 0.6,
+      "All DMG Reduction": 0.9
+     },
+     "additional_rarity": {
+      "Boss DMG Reduction": "C",
+      "All DMG Reduction": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "idx": 4,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 253,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/lakoko_item_armor_mid-right.png"
+    },
+    {
+     "slot": "top",
+     "name": "Countless Evil Martial Uniform TOP",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 5252,
+     "power_base": 2539,
+     "power_bonus": 2713,
+     "item_type": "Arbalist Top",
+     "base_stats": {
+      "PHYS DEF": "585",
+      "Spell DEF": "585",
+      "Monster DMG Reduction": "75.3%",
+      "CRIT DMG Reduction": "92.9%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 585,
+      "Spell DEF": 585,
+      "Monster DMG Reduction": 75.3,
+      "CRIT DMG Reduction": 92.9
+     },
+     "additional": {
+      "Skill ATK DMG Boost": "1.5%",
+      "Stun RES Boost": "1.5%",
+      "Debilitation RES Boost": "1.5%",
+      "Silence Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Skill ATK DMG Boost": 1.5,
+      "Stun RES Boost": 1.5,
+      "Debilitation RES Boost": 1.5,
+      "Silence Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Skill ATK DMG Boost": "A",
+      "Stun RES Boost": "C",
+      "Debilitation RES Boost": "C",
+      "Silence Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 254,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/lakoko_item_armor_bottom-left.png"
+    },
+    {
+     "slot": "boots",
+     "name": "Countless Evil Martial Uniform Shoes",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3592,
+     "power_base": 1855,
+     "power_bonus": 1737,
+     "item_type": "Arbalist Boots",
+     "base_stats": {
+      "PHYS DEF": "270",
+      "EVA": "239",
+      "All DMG Reduction": "17.1%",
+      "HP": "6,321"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 270,
+      "EVA": 239,
+      "All DMG Reduction": 17.1,
+      "HP": 6321
+     },
+     "additional": {
+      "Bash DMG Reduction": "2.4%",
+      "Monster DMG Reduction": "0.5%",
+      "Stun RES Boost": "2.2%",
+      "Silence Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 2.4,
+      "Monster DMG Reduction": 0.5,
+      "Stun RES Boost": 2.2,
+      "Silence Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "B",
+      "Monster DMG Reduction": "C",
+      "Stun RES Boost": "B",
+      "Silence Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.83,
+     "idx": 6,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 244,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/lakoko_item_armor_bottom-right.png"
+    },
+    {
+     "slot": "necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5650,
+     "power_base": 3196,
+     "power_bonus": 2454,
+     "item_type": "Common Necklace",
+     "base_stats": {
+      "PHYS ATK": "599",
+      "CRIT": "515",
+      "Boss DMG Reduction": "81.8%",
+      "CRIT EVA": "515",
+      "MP": "2,149"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 599,
+      "CRIT": 515,
+      "Boss DMG Reduction": 81.8,
+      "CRIT EVA": 515,
+      "MP": 2149
+     },
+     "additional": {
+      "All DMG Reduction": "0.3%",
+      "Debilitation Success Boost": "2.2%",
+      "Debilitation RES Boost": "2.2%",
+      "Skill DMG Reduction": "1.5%"
+     },
+     "additional_num": {
+      "All DMG Reduction": 0.3,
+      "Debilitation Success Boost": 2.2,
+      "Debilitation RES Boost": 2.2,
+      "Skill DMG Reduction": 1.5
+     },
+     "additional_rarity": {
+      "All DMG Reduction": "C",
+      "Debilitation Success Boost": "B",
+      "Debilitation RES Boost": "B",
+      "Skill DMG Reduction": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 1,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 246,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/lakoko_item_accessories_top-left.png"
+    },
+    {
+     "slot": "earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 2122,
+     "power_base": 1058,
+     "power_bonus": 1064,
+     "item_type": "Common Earrings",
+     "base_stats": {
+      "PHYS DEF": "220",
+      "Spell DEF": "220",
+      "Basic DMG Reduction": "34.6%",
+      "Monster DMG Reduction": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 220,
+      "Spell DEF": 220,
+      "Basic DMG Reduction": 34.6,
+      "Monster DMG Reduction": 36.7
+     },
+     "additional": {
+      "Monster DMG Reduction": "0.7%",
+      "Ebilitation Success Boost": "4.5%",
+      "Silence Success Boost": "2.2%",
+      "Knockdown Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Monster DMG Reduction": 0.7,
+      "Ebilitation Success Boost": 4.5,
+      "Silence Success Boost": 2.2,
+      "Knockdown Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Monster DMG Reduction": "B",
+      "Ebilitation Success Boost": "A",
+      "Silence Success Boost": "B",
+      "Knockdown Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 2,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/lakoko_item_accessories_top-right.png"
+    },
+    {
+     "slot": "bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 5813,
+     "power_base": 3026,
+     "power_bonus": 2787,
+     "item_type": "Common Bracelet",
+     "base_stats": {
+      "Spell ATK": "536",
+      "Spell DEF": "542",
+      "Bash ATK DMG Boost": "86.1%",
+      "MP": "1,840"
+     },
+     "base_stats_num": {
+      "Spell ATK": 536,
+      "Spell DEF": 542,
+      "Bash ATK DMG Boost": 86.1,
+      "MP": 1840
+     },
+     "additional": {
+      "PvP DMG Reduction": "0.6%",
+      "Boss ATK DMG Boost": "0.6%",
+      "Skill ATK DMG Boost": "0.5%",
+      "Silence Success Boost": "4.5%"
+     },
+     "additional_num": {
+      "PvP DMG Reduction": 0.6,
+      "Boss ATK DMG Boost": 0.6,
+      "Skill ATK DMG Boost": 0.5,
+      "Silence Success Boost": 4.5
+     },
+     "additional_rarity": {
+      "PvP DMG Reduction": "B",
+      "Boss ATK DMG Boost": "C",
+      "Skill ATK DMG Boost": "C",
+      "Silence Success Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "grade_source": "title_color",
+     "idx": 3,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/lakoko_item_accessories_mid-left.png"
+    },
+    {
+     "slot": "medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": null,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 1650,
+     "power_base": 700,
+     "power_bonus": 950,
+     "item_type": "Common Medallion",
+     "base_stats": {
+      "Monster ATK DMG Boost": "43.9%",
+      "CRIT EVA": "287",
+      "CRIT ATK DMG Boost": "53.4%"
+     },
+     "base_stats_num": {
+      "Monster ATK DMG Boost": 43.9,
+      "CRIT EVA": 287,
+      "CRIT ATK DMG Boost": 53.4
+     },
+     "additional": {
+      "Bash DMG Reduction": "2.4%",
+      "Monster DMG Reduction": "0.7%",
+      "Skill DMG Reduction": "0.7%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 2.4,
+      "Monster DMG Reduction": 0.7,
+      "Skill DMG Reduction": 0.7
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "B",
+      "Monster DMG Reduction": "B",
+      "Skill DMG Reduction": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 4,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": true,
+      "waited_s": 0.16
+     },
+     "crop": "items/lakoko_item_accessories_mid-right.png"
+    },
+    {
+     "slot": "ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 5,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 4785,
+     "power_base": 2958,
+     "power_bonus": 1827,
+     "item_type": "Common Ring",
+     "base_stats": {
+      "PHYS ATK": "548",
+      "Spell ATK": "548",
+      "Boss ATK DMG Boost": "74.8%",
+      "All ATK DMG Boost": "17.3%",
+      "All DMG Reduction": "17.3%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 548,
+      "Spell ATK": 548,
+      "Boss ATK DMG Boost": 74.8,
+      "All ATK DMG Boost": 17.3,
+      "All DMG Reduction": 17.3
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "1.2%",
+      "Boss DMG Reduction": "0.9%",
+      "Stun Success Boost": "1.5%",
+      "Silence RES Boost": "1.5%",
+      "Boss ATK DMG Boost": "0.6%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 1.2,
+      "Boss DMG Reduction": 0.9,
+      "Stun Success Boost": 1.5,
+      "Silence RES Boost": 1.5,
+      "Boss ATK DMG Boost": 0.6
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "C",
+      "Boss DMG Reduction": "B",
+      "Stun Success Boost": "C",
+      "Silence RES Boost": "C",
+      "Boss ATK DMG Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 249,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/lakoko_item_accessories_bottom-left.png"
+    },
+    {
+     "slot": "charm",
+     "name": "Primal Charm",
+     "enhance": null,
+     "grade": "Primal",
+     "bound": null,
+     "tier": null,
+     "power": 1271,
+     "power_base": 700,
+     "power_bonus": 571,
+     "item_type": "Common Charm",
+     "base_stats": {
+      "Monster DMG Reduction": "37.5%",
+      "CRIT": "245",
+      "Monster EVA Boost": "74",
+      "Bash ATK DMG Boost": "45.6%"
+     },
+     "base_stats_num": {
+      "Monster DMG Reduction": 37.5,
+      "CRIT": 245,
+      "Monster EVA Boost": 74,
+      "Bash ATK DMG Boost": 45.6
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "1.8%",
+      "PvP ATK DMG Boost": "0.4%",
+      "Monster ATK DMG Boost": "0.7%",
+      "All DMG Reduction": "0.9%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 1.8,
+      "PvP ATK DMG Boost": 0.4,
+      "Monster ATK DMG Boost": 0.7,
+      "All DMG Reduction": 0.9
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "B",
+      "PvP ATK DMG Boost": "C",
+      "Monster ATK DMG Boost": "B",
+      "All DMG Reduction": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "idx": 6,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": true,
+      "waited_s": 0.16
+     },
+     "crop": "items/lakoko_item_accessories_bottom-right.png"
+    }
+   ],
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Demonic Dragon Horn BOW",
+     "enhance": 6,
+     "power": 5811
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Countless Evil Martial Uniform Bottom",
+     "enhance": 7,
+     "power": 5315
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Two Moons Quiver",
+     "enhance": 7,
+     "power": 2047
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Countless Evil Martial Uniform Gloves",
+     "enhance": 7,
+     "power": 3291
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Countless Evil Martial Uniform TOP",
+     "enhance": 8,
+     "power": 5252
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Countless Evil Martial Uniform Shoes",
+     "enhance": 7,
+     "power": 3592
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "power": 5650
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2122
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "power": 5813
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": null,
+     "power": 1650
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 5,
+     "power": 4785
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": null,
+     "power": 1271
+    }
+   ]
+  }
+ ],
+ "changes": [],
+ "scanner_changes": []
+}

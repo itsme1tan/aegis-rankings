@@ -5,8 +5,8 @@
   "fireangel"
  ],
  "is_me": false,
- "best_power": 268970,
- "best_power_at": "2026-12-12T13:45:14-08:00",
+ "best_power": 311589,
+ "best_power_at": "2026-12-13T10:21:38-08:00",
  "main_class": null,
  "class_switch": null,
  "possible_leveling_alt": null,
@@ -17,240 +17,86 @@
  "class_history": [
   {
    "class": "Spirit Summoner",
-   "scan_id": "2026-12-12"
+   "scan_id": "2026-12-12_1345"
   }
  ],
  "images": {
   "character": {
    "path": "img/fireangel/character.webp",
-   "scan_id": "2026-12-12_2220",
+   "scan_id": "2026-12-13_1025",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/fireangel/equip.webp",
-   "scan_id": "2026-12-12_2220",
+   "scan_id": "2026-12-13_1025",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/fireangel/equip_set2.webp",
-   "scan_id": "2026-12-12_2220",
+   "scan_id": "2026-12-13_1025",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/fireangel/train.webp",
-   "scan_id": "2026-12-12_2220",
+   "scan_id": "2026-12-13_1025",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/fireangel/items/armor_top-left.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "armor_top-right": {
     "path": "img/fireangel/items/armor_top-right.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "armor_mid-left": {
     "path": "img/fireangel/items/armor_mid-left.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "armor_mid-right": {
     "path": "img/fireangel/items/armor_mid-right.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "armor_bottom-left": {
     "path": "img/fireangel/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "armor_bottom-right": {
     "path": "img/fireangel/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "accessories_top-left": {
     "path": "img/fireangel/items/accessories_top-left.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "accessories_top-right": {
     "path": "img/fireangel/items/accessories_top-right.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "accessories_mid-left": {
     "path": "img/fireangel/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "accessories_mid-right": {
     "path": "img/fireangel/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "accessories_bottom-left": {
     "path": "img/fireangel/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "accessories_bottom-right": {
     "path": "img/fireangel/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    }
   }
  },
  "history": [
-  {
-   "scanned_at": "2026-12-12T13:45:14-08:00",
-   "scan_id": "2026-12-12",
-   "rank": 12,
-   "level": 128,
-   "power": 268970,
-   "class": "Spirit Summoner",
-   "clan": "Vikings",
-   "clan_position": "Clan Member",
-   "alias": "Clan Member",
-   "rankings": {
-    "Level": "9",
-    "Power Score": "12",
-    "Codex": "36",
-    "Clan": "1",
-    "Collection Catalog": "20"
-   },
-   "train": {
-    "training": {
-     "Constitution": "Tier 15",
-     "Muscle STR M.": "Tier 11",
-     "Nine Yin M.": "Tier 11",
-     "Nine Yang M.": "Tier 11",
-     "Violet Mist Art": "Tier 3",
-     "Northern Profound Art": "Tier 3",
-     "Toad Stance": "Tier 5"
-    },
-    "solitude": "Tier 192(Limbo Realm Stage 4)",
-    "conquests": {
-     "Tower of Conquest": "Stage 15",
-     "Forge": "Stage 13",
-     "Mine": "Stage 13",
-     "Millennial Tree": "Stage 15",
-     "Training Sanctum": "Stage 15",
-     "Tower of Quintessence": "Stage 14",
-     "Tower of Victory": "Stage 14",
-     "Holy Shrine": "Stage 8",
-     "Portal": "Stage 10",
-     "Sanctuary of Hydra": "Locked"
-    },
-    "mystique": {
-     "Unicorn Lion Mystique": "Stage 1",
-     "Vermilion Bird Mystique": "Stage 1",
-     "Black Tortoise Mystique": "Stage 1",
-     "White Tiger Mystique": "Stage 1",
-     "Blue Dragon Mystique": "Stage 1"
-    },
-    "potential": {
-     "hunt": "138",
-     "secondary": "144",
-     "pvp": "128"
-    },
-    "cosmic_harmony": {
-     "Heaven and Earth": "Tier 2",
-     "Heavenly Worship": "Tier 2",
-     "One Earth": "Tier 2",
-     "United Protection": "Tier 1"
-    },
-    "divine_dragon_descent": {
-     "Pressure Points": "6 unlocked(22 stat(s))"
-    },
-    "divine_chart": {
-     "Hwayang": "9",
-     "Haryeon": "8",
-     "Yuwoon": "7",
-     "Gangrim": "6"
-    }
-   },
-   "train_numeric": {
-    "training": {
-     "Constitution": 15,
-     "Muscle STR M.": 11,
-     "Nine Yin M.": 11,
-     "Nine Yang M.": 11,
-     "Violet Mist Art": 3,
-     "Northern Profound Art": 3,
-     "Toad Stance": 5
-    },
-    "solitude": {
-     "tier": 192,
-     "realm": "Limbo Realm",
-     "realm_stage": 4
-    },
-    "conquests": {
-     "Tower of Conquest": 15,
-     "Forge": 13,
-     "Mine": 13,
-     "Millennial Tree": 15,
-     "Training Sanctum": 15,
-     "Tower of Quintessence": 14,
-     "Tower of Victory": 14,
-     "Holy Shrine": 8,
-     "Portal": 10,
-     "Sanctuary of Hydra": null
-    },
-    "mystique": {
-     "Unicorn Lion Mystique": 1,
-     "Vermilion Bird Mystique": 1,
-     "Black Tortoise Mystique": 1,
-     "White Tiger Mystique": 1,
-     "Blue Dragon Mystique": 1
-    },
-    "potential": {
-     "hunt": 138,
-     "secondary": 144,
-     "pvp": 128
-    },
-    "cosmic_harmony": {
-     "Heaven and Earth": 2,
-     "Heavenly Worship": 2,
-     "One Earth": 2,
-     "United Protection": 1
-    },
-    "divine_dragon_descent": {
-     "pressure_points": {
-      "unlocked": 6,
-      "stats": 22
-     }
-    },
-    "divine_chart": {
-     "Hwayang": 9,
-     "Haryeon": 8,
-     "Yuwoon": 7,
-     "Gangrim": 6
-    }
-   },
-   "equip_fp": {
-    "Magic Stone": "0000200031423d7e3d7e3d7e3d5a50007aa47ebc7efc7efc5ea4000000000000",
-    "Spirit": "0000658e6dbe7dfe7dfe7dbe7dbe000020006da46fb67ffe7ffe4ff600000000",
-    "Mystical Piece": "00006d366dfe7dfe7ffe000001b66fbe7ffefffe40007c007c00fc007c000000",
-    "Magical Soul Orb": "000035a8000040000ad600000000000029a47ffe7ffe7ffe7ffe7ffe7ffe0000",
-    "Ancient Treasure": "fe00d000fc24fdb4fdb6fdb6e9248000f800fc00e000e000f000f000f001f001"
-   },
-   "equip_sets": {
-    "active": 1,
-    "differs": false,
-    "diff_regions": [],
-    "power_by_set": null,
-    "diff_scores": {
-     "Magic Stone": 0.07,
-     "Spirit": 0.05,
-     "Mystical Piece": 0.09,
-     "Magical Soul Orb": 0.13,
-     "Ancient Treasure": 0.0,
-     "gear ring (info only)": 5.67
-    }
-   },
-   "temp_items": null,
-   "suspect_temp_gear": false,
-   "list_power": null,
-   "profile_power": 268970,
-   "started_at": "2026-12-12T13:34:10-08:00",
-   "resumed_at": "2026-12-12T13:45:14-08:00"
-  },
   {
    "rank": 20,
    "level": 128,
@@ -713,6 +559,280 @@
    "list_power": 301105,
    "profile_power": 268970,
    "power": 268970,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Mirage Butterfly Staff",
+     "enhance": 6,
+     "power": 5579
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Divine Soul Bottoms",
+     "enhance": 7,
+     "power": 5409
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Heaven's Starlight Doll",
+     "enhance": 7,
+     "power": 2037
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Divine Soul Gloves",
+     "enhance": 7,
+     "power": 3330
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Divine Soul Top",
+     "enhance": 8,
+     "power": 5262
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Divine Boots",
+     "enhance": 7,
+     "power": 3617
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "power": 5697
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2082
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 8,
+     "power": 6257
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": null,
+     "power": 1292
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Spacetime Ring",
+     "enhance": 7,
+     "power": 4326
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": null,
+     "power": 1381
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "level": 130,
+   "class": "Spirit Summoner",
+   "main_class": null,
+   "class_switch": null,
+   "possible_leveling_alt": null,
+   "clan": "Vikings",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "11",
+    "Power Score": "13",
+    "Codex": "37",
+    "Clan": "1",
+    "Collection Catalog": "20"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 15",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 3",
+     "Northern Profound Art": "Tier 3",
+     "Toad Stance": "Tier 5"
+    },
+    "solitude": "Tier 200(Limbo Realm Stage 5)",
+    "conquests": {
+     "Tower of Conquest": "Stage 15",
+     "Forge": "Stage 14",
+     "Mine": "Stage 14",
+     "Millennial Tree": "Stage 15",
+     "Training Sanctum": "Stage 15",
+     "Tower of Quintessence": "Stage 14",
+     "Tower of Victory": "Stage 14",
+     "Holy Shrine": "Stage 8",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Locked"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "138",
+     "secondary": "146",
+     "pvp": "129"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 2",
+     "Heavenly Worship": "Tier 2",
+     "One Earth": "Tier 2",
+     "United Protection": "Tier 2"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(22 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "10",
+     "Haryeon": "8",
+     "Yuwoon": "8",
+     "Gangrim": "7"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 15,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 3,
+     "Northern Profound Art": 3,
+     "Toad Stance": 5
+    },
+    "solitude": {
+     "tier": 200,
+     "realm": "Limbo Realm",
+     "realm_stage": 5
+    },
+    "conquests": {
+     "Tower of Conquest": 15,
+     "Forge": 14,
+     "Mine": 14,
+     "Millennial Tree": 15,
+     "Training Sanctum": 15,
+     "Tower of Quintessence": 14,
+     "Tower of Victory": 14,
+     "Holy Shrine": 8,
+     "Portal": 10,
+     "Sanctuary of Hydra": null
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 138,
+     "secondary": 146,
+     "pvp": 129
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 2,
+     "Heavenly Worship": 2,
+     "One Earth": 2,
+     "United Protection": 2
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 22
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 10,
+     "Haryeon": 8,
+     "Yuwoon": 8,
+     "Gangrim": 7
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "diff_scores": {
+     "Magic Stone": 0.01,
+     "Spirit": 0.02,
+     "Mystical Piece": 0.08,
+     "Magical Soul Orb": 0.06,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 8.0
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 311589,
+   "best_power_at": "2026-12-13T10:21:38-08:00",
+   "last_seen_rank": 13,
+   "last_seen_rank_date": "2026-12-13",
+   "page_power": {
+    "armor": 25193,
+    "accessories": 21035
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 6
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-13 10:19",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-13_1025",
+   "scanned_at": "2026-12-13T10:19:11-08:00",
+   "read_at": "2026-12-13T10:21:38-08:00",
+   "list_power": 310897,
+   "profile_power": 311589,
+   "power": 311589,
    "items": [
     {
      "slot": "weapon",
@@ -763,7 +883,7 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 246,
+      "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -822,7 +942,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/fireangel_item_armor_top-right.png"
     },
@@ -935,44 +1055,46 @@
     },
     {
      "slot": "top",
-     "name": "Divine Soul Top",
-     "enhance": 8,
-     "grade": "Divine",
-     "bound": null,
-     "tier": null,
-     "power": 5262,
-     "power_base": 2539,
-     "power_bonus": 2723,
+     "name": "Awakened Azure Spirit TOP",
+     "enhance": 3,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": "I",
+     "power": 5221,
+     "power_base": 3794,
+     "power_bonus": 1427,
      "item_type": "Spirit Summoner Top",
      "base_stats": {
-      "PHYS DEF": "585",
-      "Spell DEF": "585",
-      "Monster DMG Reduction": "75.3%",
-      "CRIT ATK DMG Boost": "92.9%"
+      "PHYS DEF": "490",
+      "Spell DEF": "490",
+      "Monster DMG Reduction": "63.6%",
+      "CRIT ATK DMG Boost": "78.7%",
+      "CRIT DMG Reduction": "78.7%"
      },
      "base_stats_num": {
-      "PHYS DEF": 585,
-      "Spell DEF": 585,
-      "Monster DMG Reduction": 75.3,
-      "CRIT ATK DMG Boost": 92.9
+      "PHYS DEF": 490,
+      "Spell DEF": 490,
+      "Monster DMG Reduction": 63.6,
+      "CRIT ATK DMG Boost": 78.7,
+      "CRIT DMG Reduction": 78.7
      },
      "additional": {
-      "Skill ATK DMG Boost": "0.5%",
-      "Skill DMG Reduction": "0.5%",
-      "Debilitation RES Boost": "1.5%",
-      "Knockdown RES Boost": "4.5%"
+      "Monster DMG Reduction": "0.5%",
+      "All DMG Reduction": "1.8%",
+      "Stun RES Boost": "1.5%",
+      "Silence Success Boost": "1.5%"
      },
      "additional_num": {
-      "Skill ATK DMG Boost": 0.5,
-      "Skill DMG Reduction": 0.5,
-      "Debilitation RES Boost": 1.5,
-      "Knockdown RES Boost": 4.5
+      "Monster DMG Reduction": 0.5,
+      "All DMG Reduction": 1.8,
+      "Stun RES Boost": 1.5,
+      "Silence Success Boost": 1.5
      },
      "additional_rarity": {
-      "Skill ATK DMG Boost": "C",
-      "Skill DMG Reduction": "C",
-      "Debilitation RES Boost": "C",
-      "Knockdown RES Boost": "A"
+      "Monster DMG Reduction": "C",
+      "All DMG Reduction": "S",
+      "Stun RES Boost": "C",
+      "Silence Success Boost": "C"
      },
      "primal_force_header": false,
      "more_below": false,
@@ -982,10 +1104,10 @@
      "page_name": "armor",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 255,
+      "bright": 243,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/fireangel_item_armor_bottom-left.png"
     },
@@ -1038,10 +1160,10 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 255,
+      "bright": 253,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/fireangel_item_armor_bottom-right.png"
     },
@@ -1093,7 +1215,7 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 251,
+      "bright": 252,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -1127,28 +1249,25 @@
       "PvP DMG Reduction": "0.4%",
       "Monster ATK DMG Boost": "1.5%",
       "Stun Success Boost": "1.5%",
-      "Debilitation Success Boost": "1.5%"
+      "Debilitation Success Boost": "1.5%",
+      "SILI'/": "6"
      },
      "additional_num": {
       "PvP DMG Reduction": 0.4,
       "Monster ATK DMG Boost": 1.5,
       "Stun Success Boost": 1.5,
-      "Debilitation Success Boost": 1.5
+      "Debilitation Success Boost": 1.5,
+      "SILI'/": 6
      },
      "additional_rarity": {
       "PvP DMG Reduction": "C",
       "Monster ATK DMG Boost": "A",
       "Stun Success Boost": "C",
-      "Debilitation Success Boost": "C"
+      "Debilitation Success Boost": "C",
+      "SILI'/": "B"
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "additional",
-       "value": "6"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 2,
      "page": 2,
@@ -1158,7 +1277,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/fireangel_item_accessories_top-right.png"
     },
@@ -1202,6 +1321,12 @@
      },
      "primal_force_header": false,
      "more_below": false,
+     "unread_rows": [
+      {
+       "part": "additional",
+       "value": "6"
+      }
+     ],
      "power_conf": 0.8,
      "grade_source": "title_color",
      "idx": 3,
@@ -1212,7 +1337,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/fireangel_item_accessories_mid-left.png"
     },
@@ -1298,12 +1423,14 @@
      "additional": {
       "All ATK DMG Boost": "1.8%",
       "Debilitation RES Boost": "1.5%",
-      "Knockdown Success Boost": "1.5%"
+      "Knockdown Success Boost": "1.5%",
+      "Fin-til/'": "6"
      },
      "additional_num": {
       "All ATK DMG Boost": 1.8,
       "Debilitation RES Boost": 1.5,
-      "Knockdown Success Boost": 1.5
+      "Knockdown Success Boost": 1.5,
+      "Fin-til/'": 6
      },
      "additional_rarity": {
       "All ATK DMG Boost": "S",
@@ -1321,7 +1448,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/fireangel_item_accessories_bottom-left.png"
     },
@@ -1351,17 +1478,20 @@
      "additional": {
       "PvP ATK DMG Boost": "0.4%",
       "Boss ATK DMG Boost": "0.6%",
-      "Stun RES Boost": "1.5%"
+      "Stun RES Boost": "1.5%",
+      "E--..«qrr": "6"
      },
      "additional_num": {
       "PvP ATK DMG Boost": 0.4,
       "Boss ATK DMG Boost": 0.6,
-      "Stun RES Boost": 1.5
+      "Stun RES Boost": 1.5,
+      "E--..«qrr": 6
      },
      "additional_rarity": {
       "PvP ATK DMG Boost": "C",
       "Boss ATK DMG Boost": "C",
-      "Stun RES Boost": "C"
+      "Stun RES Boost": "C",
+      "E--..«qrr": "B"
      },
      "primal_force_header": false,
      "more_below": false,
@@ -1373,7 +1503,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/fireangel_item_accessories_bottom-right.png"
     }
@@ -1411,9 +1541,9 @@
     {
      "set": "armor",
      "slot": "Top",
-     "name": "Divine Soul Top",
-     "enhance": 8,
-     "power": 5262
+     "name": "Awakened Azure Spirit TOP",
+     "enhance": 3,
+     "power": 5221
     },
     {
      "set": "armor",
@@ -1467,6 +1597,149 @@
    ]
   }
  ],
- "changes": [],
- "scanner_changes": []
+ "changes": [
+  {
+   "from_scan": "2026-12-12_2220",
+   "to_scan": "2026-12-13_1025",
+   "scanned_at": "2026-12-13T10:19:11-08:00",
+   "changes": [
+    {
+     "stat": "In-game rank",
+     "from": 12,
+     "to": 13,
+     "delta": 1,
+     "better": false
+    },
+    {
+     "stat": "Best power",
+     "from": 268970,
+     "to": 311589,
+     "delta": 42619,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 128,
+     "to": 130,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 301105,
+     "to": 310897,
+     "delta": 9792,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 268970,
+     "to": 311589,
+     "delta": 42619,
+     "better": true
+    },
+    {
+     "stat": "Gear Top",
+     "from": "Divine Soul Top",
+     "to": "Awakened Azure Spirit TOP",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Conquests: Forge",
+     "from": 13,
+     "to": 14,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Mine",
+     "from": 13,
+     "to": 14,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Cosmic Harmony: United Protection",
+     "from": 1,
+     "to": 2,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Gangrim",
+     "from": 6,
+     "to": 7,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Hwayang",
+     "from": 9,
+     "to": 10,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Yuwoon",
+     "from": 7,
+     "to": 8,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Potential: pvp",
+     "from": 128,
+     "to": 129,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Potential: secondary",
+     "from": 144,
+     "to": 146,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Solitude: realm_stage",
+     "from": 4,
+     "to": 5,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Solitude: tier",
+     "from": 192,
+     "to": 200,
+     "delta": 8,
+     "better": true
+    }
+   ]
+  }
+ ],
+ "scanner_changes": [
+  {
+   "scan": "2026-12-13",
+   "scanned_at": "2026-12-13T10:19:11-08:00",
+   "changes": [
+    "Rank 12 -> 13",
+    "Level 128 -> 130 (+2)",
+    "Power 268,970 -> 311,589 (+42,619)",
+    "conquests: Forge 13 -> 14 (+1)",
+    "conquests: Mine 13 -> 14 (+1)",
+    "cosmic_harmony: United Protection 1 -> 2 (+1)",
+    "divine_chart: Gangrim 6 -> 7 (+1)",
+    "divine_chart: Hwayang 9 -> 10 (+1)",
+    "divine_chart: Yuwoon 7 -> 8 (+1)",
+    "potential: pvp 128 -> 129 (+1)",
+    "potential: secondary 144 -> 146 (+2)",
+    "solitude: realm_stage 4 -> 5 (+1)",
+    "solitude: tier 192 -> 200 (+8)",
+    "Equip changed: Magic Stone",
+    "Equip changed: Mystical Piece",
+    "Equip changed: Spirit"
+   ]
+  }
+ ]
 }

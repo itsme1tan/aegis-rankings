@@ -5,8 +5,8 @@
   "Mizeravao"
  ],
  "is_me": false,
- "best_power": 284290,
- "best_power_at": "2026-12-12T13:44:03-08:00",
+ "best_power": 307775,
+ "best_power_at": "2026-12-13T10:22:47-08:00",
  "main_class": null,
  "class_switch": null,
  "possible_leveling_alt": null,
@@ -27,76 +27,76 @@
  "images": {
   "character": {
    "path": "img/mizeravao/character.webp",
-   "scan_id": "2026-12-12_2220",
+   "scan_id": "2026-12-13_1025",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/mizeravao/equip.webp",
-   "scan_id": "2026-12-12_2220",
+   "scan_id": "2026-12-13_1025",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/mizeravao/equip_set2.webp",
-   "scan_id": "2026-12-12_2220",
+   "scan_id": "2026-12-13_1025",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/mizeravao/train.webp",
-   "scan_id": "2026-12-12_2220",
+   "scan_id": "2026-12-13_1025",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/mizeravao/items/armor_top-left.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "armor_top-right": {
     "path": "img/mizeravao/items/armor_top-right.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "armor_mid-left": {
     "path": "img/mizeravao/items/armor_mid-left.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "armor_mid-right": {
     "path": "img/mizeravao/items/armor_mid-right.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "armor_bottom-left": {
     "path": "img/mizeravao/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "armor_bottom-right": {
     "path": "img/mizeravao/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "accessories_top-left": {
     "path": "img/mizeravao/items/accessories_top-left.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "accessories_top-right": {
     "path": "img/mizeravao/items/accessories_top-right.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "accessories_mid-left": {
     "path": "img/mizeravao/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "accessories_mid-right": {
     "path": "img/mizeravao/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "accessories_bottom-left": {
     "path": "img/mizeravao/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "accessories_bottom-right": {
     "path": "img/mizeravao/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    }
   }
  },
@@ -836,6 +836,280 @@
    "list_power": 282383,
    "profile_power": 284290,
    "power": 284290,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Harmony Dragon Sword",
+     "enhance": 8,
+     "power": 10792
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Heavenly Horse Robe",
+     "enhance": 7,
+     "power": 5399
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Tathagata's Fly -Whisk",
+     "enhance": 7,
+     "power": 3398
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Heavenly Horse Gloves",
+     "enhance": 7,
+     "power": 3353
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Heavenly Horse Robe",
+     "enhance": 8,
+     "power": 5273
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Heavenly Horse Boots",
+     "enhance": 7,
+     "power": 3636
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 7,
+     "power": 6123
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2138
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Chakravarti Bracelet",
+     "enhance": 7,
+     "power": 5847
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Crimson Bloom Medallion",
+     "enhance": null,
+     "power": 1493
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Chakravarti Ring",
+     "enhance": 7,
+     "power": 4342
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Roar Charm",
+     "enhance": null,
+     "power": 1615
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "level": 111,
+   "class": "Taoist",
+   "main_class": null,
+   "class_switch": null,
+   "possible_leveling_alt": null,
+   "clan": "Vikings",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "53",
+    "Power Score": "15",
+    "Codex": "21",
+    "Clan": "1",
+    "Collection Catalog": "69"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 14",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 12",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 4",
+     "Northern Profound Art": "Tier 4",
+     "Toad Stance": "Tier 7"
+    },
+    "solitude": "Tier 176(Limbo Realm Stage 2)",
+    "conquests": {
+     "Tower of Conquest": "Stage 14",
+     "Forge": "Stage 14",
+     "Mine": "Stage 13",
+     "Millennial Tree": "Stage 14",
+     "Training Sanctum": "Stage 14",
+     "Tower of Quintessence": "Stage 13",
+     "Tower of Victory": "Stage 14",
+     "Holy Shrine": "Stage 11",
+     "Portal": "Stage 12",
+     "Sanctuary of Hydra": "Stage 4"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "105",
+     "secondary": "101",
+     "pvp": "119"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 1",
+     "Heavenly Worship": "Tier 1",
+     "One Earth": "Tier 1",
+     "United Protection": "Tier 1"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(1 5 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "22",
+     "Haryeon": "5",
+     "Yuwoon": "8",
+     "Gangrim": "11"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 14,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 12,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 4,
+     "Northern Profound Art": 4,
+     "Toad Stance": 7
+    },
+    "solitude": {
+     "tier": 176,
+     "realm": "Limbo Realm",
+     "realm_stage": 2
+    },
+    "conquests": {
+     "Tower of Conquest": 14,
+     "Forge": 14,
+     "Mine": 13,
+     "Millennial Tree": 14,
+     "Training Sanctum": 14,
+     "Tower of Quintessence": 13,
+     "Tower of Victory": 14,
+     "Holy Shrine": 11,
+     "Portal": 12,
+     "Sanctuary of Hydra": 4
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 105,
+     "secondary": 101,
+     "pvp": 119
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 1,
+     "Heavenly Worship": 1,
+     "One Earth": 1,
+     "United Protection": 1
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": null
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 22,
+     "Haryeon": 5,
+     "Yuwoon": 8,
+     "Gangrim": 11
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "diff_scores": {
+     "Magic Stone": 0.0,
+     "Spirit": 0.29,
+     "Mystical Piece": 0.0,
+     "Magical Soul Orb": 0.0,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 3.55
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 307775,
+   "best_power_at": "2026-12-13T10:22:47-08:00",
+   "last_seen_rank": 15,
+   "last_seen_rank_date": "2026-12-13",
+   "page_power": {
+    "armor": 32834,
+    "accessories": 21558
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 6
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-13 10:19",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-13_1025",
+   "scanned_at": "2026-12-13T10:19:11-08:00",
+   "read_at": "2026-12-13T10:22:47-08:00",
+   "list_power": 304093,
+   "profile_power": 307775,
+   "power": 307775,
    "items": [
     {
      "slot": "weapon",
@@ -1063,7 +1337,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/mizeravao_item_armor_mid-right.png"
     },
@@ -1125,57 +1399,56 @@
     },
     {
      "slot": "boots",
-     "name": "Heavenly Horse Boots",
-     "enhance": 7,
-     "grade": "Epic",
+     "name": "Transcender's Boots",
+     "enhance": 6,
+     "grade": "Legendary",
      "bound": true,
      "tier": null,
-     "power": 3636,
-     "power_base": 1855,
-     "power_bonus": 1781,
+     "power": 4619,
+     "power_base": 2535,
+     "power_bonus": 2084,
      "item_type": "Taoist Boots",
      "base_stats": {
-      "PHYS DEF": "270",
-      "EVA": "239",
-      "All DMG Reduction": "17.1%",
-      "HP": "6,321"
+      "PHYS DEF": "319",
+      "EVA": "278",
+      "All ATK DMG Boost": "18.9%",
+      "All DMG Reduction": "18.9%",
+      "HP": "7,246"
      },
      "base_stats_num": {
-      "PHYS DEF": 270,
-      "EVA": 239,
-      "All DMG Reduction": 17.1,
-      "HP": 6321
+      "PHYS DEF": 319,
+      "EVA": 278,
+      "All ATK DMG Boost": 18.9,
+      "All DMG Reduction": 18.9,
+      "HP": 7246
      },
      "additional": {
-      "CRIT EVA": "28",
-      "GJ CRIT DMG Reduction": "3.6%",
-      "BOSS ATK DMG Boost": "0.9%",
-      "Debilitation Success Boost": "1.5%",
-      "Silence Success Boost": "2.2%"
+      "Monster ATK DMG Boost": "0.7%",
+      "Stun Success Boost": "10.4%",
+      "Debilitation RES Boost": "1.5%",
+      "Silence RES Boost": "4.5%"
      },
      "additional_num": {
-      "CRIT EVA": 28,
-      "GJ CRIT DMG Reduction": 3.6,
-      "BOSS ATK DMG Boost": 0.9,
-      "Debilitation Success Boost": 1.5,
-      "Silence Success Boost": 2.2
+      "Monster ATK DMG Boost": 0.7,
+      "Stun Success Boost": 10.4,
+      "Debilitation RES Boost": 1.5,
+      "Silence RES Boost": 4.5
      },
      "additional_rarity": {
-      "CRIT EVA": "S",
-      "GJ CRIT DMG Reduction": "A",
-      "BOSS ATK DMG Boost": "B",
-      "Debilitation Success Boost": "C",
-      "Silence Success Boost": "B"
+      "Monster ATK DMG Boost": "B",
+      "Stun Success Boost": "S",
+      "Debilitation RES Boost": "C",
+      "Silence RES Boost": "A"
      },
      "primal_force_header": false,
      "more_below": false,
-     "power_conf": 0.89,
+     "power_conf": 0.8,
      "idx": 6,
      "page": 1,
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 255,
+      "bright": 246,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -1236,10 +1509,10 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 248,
+      "bright": 249,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/mizeravao_item_accessories_top-left.png"
     },
@@ -1415,7 +1688,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.17
+      "waited_s": 0.16
      },
      "crop": "items/mizeravao_item_accessories_mid-right.png"
     },
@@ -1528,7 +1801,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.17
+      "waited_s": 0.16
      },
      "crop": "items/mizeravao_item_accessories_bottom-right.png"
     }
@@ -1573,9 +1846,9 @@
     {
      "set": "armor",
      "slot": "Boots",
-     "name": "Heavenly Horse Boots",
-     "enhance": 7,
-     "power": 3636
+     "name": "Transcender's Boots",
+     "enhance": 6,
+     "power": 4619
     },
     {
      "set": "accessories",
@@ -1734,7 +2007,140 @@
      "better": true
     }
    ]
+  },
+  {
+   "from_scan": "2026-12-12_2220",
+   "to_scan": "2026-12-13_1025",
+   "scanned_at": "2026-12-13T10:19:11-08:00",
+   "changes": [
+    {
+     "stat": "In-game rank",
+     "from": 19,
+     "to": 15,
+     "delta": -4,
+     "better": true
+    },
+    {
+     "stat": "Best power",
+     "from": 284290,
+     "to": 307775,
+     "delta": 23485,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 108,
+     "to": 111,
+     "delta": 3,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 282383,
+     "to": 304093,
+     "delta": 21710,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 284290,
+     "to": 307775,
+     "delta": 23485,
+     "better": true
+    },
+    {
+     "stat": "Gear Boots",
+     "from": "Heavenly Horse Boots",
+     "to": "Transcender's Boots",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Conquests: Holy Shrine",
+     "from": 10,
+     "to": 11,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Gangrim",
+     "from": 9,
+     "to": 11,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Haryeon",
+     "from": 2,
+     "to": 5,
+     "delta": 3,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Hwayang",
+     "from": 4,
+     "to": 22,
+     "delta": 18,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Yuwoon",
+     "from": 2,
+     "to": 8,
+     "delta": 6,
+     "better": true
+    },
+    {
+     "stat": "Potential: pvp",
+     "from": 118,
+     "to": 119,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Solitude: realm_stage",
+     "from": 10,
+     "to": 2,
+     "delta": -8,
+     "better": false
+    },
+    {
+     "stat": "Solitude: tier",
+     "from": 160,
+     "to": 176,
+     "delta": 16,
+     "better": true
+    },
+    {
+     "stat": "Training: Nine Yin M.",
+     "from": 11,
+     "to": 12,
+     "delta": 1,
+     "better": true
+    }
+   ]
   }
  ],
- "scanner_changes": []
+ "scanner_changes": [
+  {
+   "scan": "2026-12-13",
+   "scanned_at": "2026-12-13T10:19:11-08:00",
+   "changes": [
+    "Rank 19 -> 15",
+    "Level 108 -> 111 (+3)",
+    "Power 284,290 -> 307,775 (+23,485)",
+    "conquests: Holy Shrine 10 -> 11 (+1)",
+    "divine_chart: Gangrim 9 -> 11 (+2)",
+    "divine_chart: Haryeon 2 -> 5 (+3)",
+    "divine_chart: Hwayang 4 -> 22 (+18)",
+    "divine_chart: Yuwoon 2 -> 8 (+6)",
+    "potential: pvp 118 -> 119 (+1)",
+    "solitude: realm Profound Realm -> Limbo Realm",
+    "solitude: realm_stage 10 -> 2 (-8)",
+    "solitude: tier 160 -> 176 (+16)",
+    "training: Nine Yin M. 11 -> 12 (+1)",
+    "Equip changed: Spirit"
+   ]
+  }
+ ]
 }

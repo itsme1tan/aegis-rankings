@@ -5,8 +5,8 @@
   "BuBuZiNhO"
  ],
  "is_me": false,
- "best_power": 296830,
- "best_power_at": "2026-12-12T13:41:32-08:00",
+ "best_power": 317466,
+ "best_power_at": "2026-12-13T10:20:56-08:00",
  "main_class": null,
  "class_switch": null,
  "possible_leveling_alt": null,
@@ -23,76 +23,76 @@
  "images": {
   "character": {
    "path": "img/bubuzinho/character.webp",
-   "scan_id": "2026-12-12_2220",
+   "scan_id": "2026-12-13_1025",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/bubuzinho/equip.webp",
-   "scan_id": "2026-12-12_2220",
+   "scan_id": "2026-12-13_1025",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/bubuzinho/equip_set2.webp",
-   "scan_id": "2026-12-12_2220",
+   "scan_id": "2026-12-13_1025",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/bubuzinho/train.webp",
-   "scan_id": "2026-12-12_2220",
+   "scan_id": "2026-12-13_1025",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/bubuzinho/items/armor_top-left.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "armor_top-right": {
     "path": "img/bubuzinho/items/armor_top-right.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "armor_mid-left": {
     "path": "img/bubuzinho/items/armor_mid-left.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "armor_mid-right": {
     "path": "img/bubuzinho/items/armor_mid-right.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "armor_bottom-left": {
     "path": "img/bubuzinho/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "armor_bottom-right": {
     "path": "img/bubuzinho/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "accessories_top-left": {
     "path": "img/bubuzinho/items/accessories_top-left.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "accessories_top-right": {
     "path": "img/bubuzinho/items/accessories_top-right.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "accessories_mid-left": {
     "path": "img/bubuzinho/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "accessories_mid-right": {
     "path": "img/bubuzinho/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "accessories_bottom-left": {
     "path": "img/bubuzinho/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    },
    "accessories_bottom-right": {
     "path": "img/bubuzinho/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-12_2220"
+    "scan_id": "2026-12-13_1025"
    }
   }
  },
@@ -831,47 +831,318 @@
    "list_power": 296644,
    "profile_power": 296830,
    "power": 296830,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Demonic Dragon",
+     "enhance": null,
+     "power": 4992
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Spirit Suppression Martial Uniform Bottom",
+     "enhance": 7,
+     "power": 5347
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Two Moons Quiver",
+     "enhance": 7,
+     "power": 2049
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Spirit Suppression Martial Uniform Gloves",
+     "enhance": 7,
+     "power": 3342
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Spirit Suppression Martial Uniform Top",
+     "enhance": 7,
+     "power": 4961
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Spirit Suppression Martial Uniform Shoes",
+     "enhance": 7,
+     "power": 3649
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 5,
+     "power": 5155
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2138
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "power": 5913
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": null,
+     "power": 1352
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Spacetime Ring",
+     "enhance": 7,
+     "power": 4332
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": 7,
+     "power": 1455
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "level": 130,
+   "class": "Arbalist",
+   "main_class": null,
+   "class_switch": null,
+   "possible_leveling_alt": null,
+   "clan": "INVICTUS ツ",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "9",
+    "Power Score": "12",
+    "Codex": "15",
+    "Clan": "4",
+    "Collection Catalog": "5"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 14",
+     "Muscle STR M.": "Tier 12",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 1",
+     "Northern Profound Art": "Tier 1",
+     "Toad Stance": "Tier 7"
+    },
+    "solitude": "Tier 194(Limbo Realm Stage 4)",
+    "conquests": {
+     "Tower of Conquest": "Stage 15",
+     "Forge": "Stage 14",
+     "Mine": "Stage 14",
+     "Millennial Tree": "Stage 15",
+     "Training Sanctum": "Stage 15",
+     "Tower of Quintessence": "Stage 15",
+     "Tower of Victory": "Stage 14",
+     "Holy Shrine": "Stage 8",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Locked"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "145",
+     "secondary": "117",
+     "pvp": "148"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 2",
+     "Heavenly Worship": "Tier 2",
+     "One Earth": "Tier 2",
+     "United Protection": "Tier 2"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(36 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "19",
+     "Haryeon": "7",
+     "Yuwoon": "9",
+     "Gangrim": null
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 14,
+     "Muscle STR M.": 12,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 1,
+     "Northern Profound Art": 1,
+     "Toad Stance": 7
+    },
+    "solitude": {
+     "tier": 194,
+     "realm": "Limbo Realm",
+     "realm_stage": 4
+    },
+    "conquests": {
+     "Tower of Conquest": 15,
+     "Forge": 14,
+     "Mine": 14,
+     "Millennial Tree": 15,
+     "Training Sanctum": 15,
+     "Tower of Quintessence": 15,
+     "Tower of Victory": 14,
+     "Holy Shrine": 8,
+     "Portal": 10,
+     "Sanctuary of Hydra": null
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 145,
+     "secondary": 117,
+     "pvp": 148
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 2,
+     "Heavenly Worship": 2,
+     "One Earth": 2,
+     "United Protection": 2
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 36
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 19,
+     "Haryeon": 7,
+     "Yuwoon": 9,
+     "Gangrim": null
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "diff_scores": {
+     "Magic Stone": 0.08,
+     "Spirit": 0.06,
+     "Mystical Piece": 0.06,
+     "Magical Soul Orb": 0.16,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 3.38
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 317466,
+   "best_power_at": "2026-12-13T10:20:56-08:00",
+   "last_seen_rank": 12,
+   "last_seen_rank_date": "2026-12-13",
+   "page_power": {
+    "armor": 24810,
+    "accessories": 20874
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 6
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-13 10:19",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-13_1025",
+   "scanned_at": "2026-12-13T10:19:11-08:00",
+   "read_at": "2026-12-13T10:20:56-08:00",
+   "list_power": 317280,
+   "profile_power": 317466,
+   "power": 317466,
    "items": [
     {
      "slot": "weapon",
-     "name": "Demonic Dragon",
-     "enhance": null,
+     "name": "Demonic Dragon Horn BOW",
+     "enhance": 6,
      "grade": "Legendary",
-     "bound": null,
+     "bound": true,
      "tier": null,
-     "power": 4992,
+     "power": 5462,
      "power_base": 3085,
-     "power_bonus": 1907,
+     "power_bonus": 2377,
      "item_type": "Arbalist Weapon",
      "base_stats": {
-      "PHYS ATK": "1,095",
-      "Accuracy": "254",
-      "Skill ATK DMG Boost": "56.6%",
-      "Skill DMG Reduction": "56.6%"
+      "PHYS ATK": "1,198",
+      "Accuracy": "278",
+      "Skill ATK DMG Boost": "61.9%",
+      "Skill DMG Reduction": "61.9%"
      },
      "base_stats_num": {
-      "PHYS ATK": 1095,
-      "Accuracy": 254,
-      "Skill ATK DMG Boost": 56.6,
-      "Skill DMG Reduction": 56.6
+      "PHYS ATK": 1198,
+      "Accuracy": 278,
+      "Skill ATK DMG Boost": 61.9,
+      "Skill DMG Reduction": 61.9
      },
      "additional": {
-      "CRIT EVA": "12",
-      "PvP ATK DMG Boost": "0.4%",
-      "Boss DMG Reduction": "0.6%",
-      "Stun Success Boost": "4.5%"
+      "Bash DMG Reduction": "1.6%",
+      "Monster DMG Reduction": "0.7%",
+      "Ebilitation Success Boost": "4.5%"
      },
      "additional_num": {
-      "CRIT EVA": 12,
-      "PvP ATK DMG Boost": 0.4,
-      "Boss DMG Reduction": 0.6,
-      "Stun Success Boost": 4.5
+      "Bash DMG Reduction": 1.6,
+      "Monster DMG Reduction": 0.7,
+      "Ebilitation Success Boost": 4.5
      },
      "additional_rarity": {
-      "CRIT EVA": "A",
-      "PvP ATK DMG Boost": "C",
-      "Boss DMG Reduction": "C",
-      "Stun Success Boost": "A"
+      "Bash DMG Reduction": "C",
+      "Monster DMG Reduction": "B",
+      "Ebilitation Success Boost": "A"
      },
      "primal_force_header": false,
      "more_below": false,
@@ -881,10 +1152,10 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 255,
+      "bright": 250,
       "settled": true,
-      "reread": true,
-      "waited_s": 0.16
+      "reread": false,
+      "waited_s": 0.15
      },
      "crop": "items/bubuzinho_item_armor_top-left.png"
     },
@@ -991,7 +1262,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/bubuzinho_item_armor_mid-left.png"
     },
@@ -1044,7 +1315,7 @@
      "page_name": "armor",
      "pos": "mid-right",
      "read_quality": {
-      "bright": 246,
+      "bright": 253,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -1103,10 +1374,10 @@
      "page_name": "armor",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 253,
+      "bright": 248,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/bubuzinho_item_armor_bottom-left.png"
     },
@@ -1153,37 +1424,37 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 243,
+      "bright": 244,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/bubuzinho_item_armor_bottom-right.png"
     },
     {
      "slot": "necklace",
      "name": "Heavenly Connection Necklace",
-     "enhance": 5,
+     "enhance": 6,
      "grade": "Legendary",
      "bound": true,
      "tier": null,
-     "power": 5155,
+     "power": 5684,
      "power_base": 3196,
-     "power_bonus": 1959,
+     "power_bonus": 2488,
      "item_type": "Common Necklace",
      "base_stats": {
-      "PHYS ATK": "548",
-      "CRIT": "471",
-      "Boss DMG Reduction": "74.8%",
-      "CRIT EVA": "471",
-      "MP": "1,965"
+      "PHYS ATK": "599",
+      "CRIT": "515",
+      "Boss DMG Reduction": "81.8%",
+      "CRIT EVA": "515",
+      "MP": "2,149"
      },
      "base_stats_num": {
-      "PHYS ATK": 548,
-      "CRIT": 471,
-      "Boss DMG Reduction": 74.8,
-      "CRIT EVA": 471,
-      "MP": 1965
+      "PHYS ATK": 599,
+      "CRIT": 515,
+      "Boss DMG Reduction": 81.8,
+      "CRIT EVA": 515,
+      "MP": 2149
      },
      "additional": {
       "Monster ATK DMG Boost": "0.7%",
@@ -1205,7 +1476,7 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "power_conf": 0.82,
+     "power_conf": 0.8,
      "idx": 1,
      "page": 2,
      "page_name": "accessories",
@@ -1264,7 +1535,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/bubuzinho_item_accessories_top-right.png"
     },
@@ -1318,7 +1589,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/bubuzinho_item_accessories_mid-left.png"
     },
@@ -1430,7 +1701,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/bubuzinho_item_accessories_bottom-left.png"
     },
@@ -1481,7 +1752,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/bubuzinho_item_accessories_bottom-right.png"
     }
@@ -1491,9 +1762,9 @@
     {
      "set": "armor",
      "slot": "Weapon",
-     "name": "Demonic Dragon",
-     "enhance": null,
-     "power": 4992
+     "name": "Demonic Dragon Horn BOW",
+     "enhance": 6,
+     "power": 5462
     },
     {
      "set": "armor",
@@ -1534,8 +1805,8 @@
      "set": "accessories",
      "slot": "Necklace",
      "name": "Heavenly Connection Necklace",
-     "enhance": 5,
-     "power": 5155
+     "enhance": 6,
+     "power": 5684
     },
     {
      "set": "accessories",
@@ -1610,7 +1881,153 @@
      "better": true
     }
    ]
+  },
+  {
+   "from_scan": "2026-12-12_2220",
+   "to_scan": "2026-12-13_1025",
+   "scanned_at": "2026-12-13T10:19:11-08:00",
+   "changes": [
+    {
+     "stat": "In-game rank",
+     "from": 14,
+     "to": 12,
+     "delta": -2,
+     "better": true
+    },
+    {
+     "stat": "Best power",
+     "from": 296830,
+     "to": 317466,
+     "delta": 20636,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 128,
+     "to": 130,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 296644,
+     "to": 317280,
+     "delta": 20636,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 296830,
+     "to": 317466,
+     "delta": 20636,
+     "better": true
+    },
+    {
+     "stat": "Gear Weapon",
+     "from": "Demonic Dragon",
+     "to": "Demonic Dragon Horn BOW",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Necklace enhance (Heavenly Connection Necklace)",
+     "from": 5,
+     "to": 6,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Gear Necklace power (Heavenly Connection Necklace)",
+     "from": 5155,
+     "to": 5684,
+     "delta": 529,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Forge",
+     "from": 13,
+     "to": 14,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Millennial Tree",
+     "from": 14,
+     "to": 15,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Mine",
+     "from": 13,
+     "to": 14,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Tower of Quintessence",
+     "from": 14,
+     "to": 15,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Training Sanctum",
+     "from": 14,
+     "to": 15,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Dragon Descent: pressure_points: stats",
+     "from": 27,
+     "to": 36,
+     "delta": 9,
+     "better": true
+    },
+    {
+     "stat": "Potential: pvp",
+     "from": 146,
+     "to": 148,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Solitude: realm_stage",
+     "from": 3,
+     "to": 4,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Solitude: tier",
+     "from": 184,
+     "to": 194,
+     "delta": 10,
+     "better": true
+    }
+   ]
   }
  ],
- "scanner_changes": []
+ "scanner_changes": [
+  {
+   "scan": "2026-12-13",
+   "scanned_at": "2026-12-13T10:19:11-08:00",
+   "changes": [
+    "Rank 14 -> 12",
+    "Level 128 -> 130 (+2)",
+    "Power 296,830 -> 317,466 (+20,636)",
+    "conquests: Forge 13 -> 14 (+1)",
+    "conquests: Millennial Tree 14 -> 15 (+1)",
+    "conquests: Mine 13 -> 14 (+1)",
+    "conquests: Tower of Quintessence 14 -> 15 (+1)",
+    "conquests: Training Sanctum 14 -> 15 (+1)",
+    "divine_dragon_descent: pressure_points.stats 27 -> 36 (+9)",
+    "potential: pvp 146 -> 148 (+2)",
+    "solitude: realm_stage 3 -> 4 (+1)",
+    "solitude: tier 184 -> 194 (+10)",
+    "Equip changed: Spirit"
+   ]
+  }
+ ]
 }

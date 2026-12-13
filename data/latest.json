@@ -1,8 +1,8 @@
 {
  "server": "AEGIS",
- "scanned_at": "2026-12-12T13:45:14-08:00",
- "started_at": "2026-12-12T13:34:10-08:00",
- "resumed_at": "2026-12-12T13:45:14-08:00",
+ "scanned_at": "2026-12-12T22:14:20-08:00",
+ "started_at": "2026-12-12T22:14:20-08:00",
+ "resumed_at": null,
  "scanner_version": "1",
  "order": "best_power",
  "players": [
@@ -16,9 +16,9 @@
    "slug": "sheikzadatv",
    "is_me": false,
    "level": 135,
-   "profile_power": 410223,
+   "profile_power": 415550,
    "list_power": 434857,
-   "power": 410223,
+   "power": 415550,
    "prev_power": null,
    "class": "Spirit Summoner",
    "main_class": null,
@@ -44,17 +44,17 @@
      "Northern Profound Art": "Tier 3",
      "Toad Stance": "Tier 7"
     },
-    "solitude": "Tier 290(God Realm Stage 6)",
+    "solitude": "Tier 316(God Realm Stage 9)",
     "conquests": {
-     "Tower of Conquest": "Stage 17",
-     "Forge": "Stage 17",
-     "Mine": "Stage 17",
+     "Tower of Conquest": "Stage 18",
+     "Forge": "Stage 18",
+     "Mine": "Stage 18",
      "Millennial Tree": "Stage 17",
-     "Training Sanctum": "Stage 17",
-     "Tower of Quintessence": "Stage 17",
-     "Tower of Victory": "Stage 16",
+     "Training Sanctum": "Stage 18",
+     "Tower of Quintessence": "Stage 18",
+     "Tower of Victory": "Stage 17",
      "Holy Shrine": "Stage 11",
-     "Portal": "Stage 10",
+     "Portal": "Stage 13",
      "Sanctuary of Hydra": "Stage 1"
     },
     "mystique": {
@@ -75,14 +75,14 @@
      "One Earth": "Tier 3",
      "United Protection": "Tier 2"
     },
-    "divine_chart": {
-     "Hwayang": "22",
-     "Haryeon": "5",
-     "Yuwoon": "3",
-     "Gangrim": "7"
-    },
     "divine_dragon_descent": {
      "Pressure Points": "6 unlocked(41 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "25",
+     "Haryeon": "8",
+     "Yuwoon": "4",
+     "Gangrim": "7"
     }
    },
    "train_numeric": {
@@ -96,20 +96,20 @@
      "Toad Stance": 7
     },
     "solitude": {
-     "tier": 290,
+     "tier": 316,
      "realm": "God Realm",
-     "realm_stage": 6
+     "realm_stage": 9
     },
     "conquests": {
-     "Tower of Conquest": 17,
-     "Forge": 17,
-     "Mine": 17,
+     "Tower of Conquest": 18,
+     "Forge": 18,
+     "Mine": 18,
      "Millennial Tree": 17,
-     "Training Sanctum": 17,
-     "Tower of Quintessence": 17,
-     "Tower of Victory": 16,
+     "Training Sanctum": 18,
+     "Tower of Quintessence": 18,
+     "Tower of Victory": 17,
      "Holy Shrine": 11,
-     "Portal": 10,
+     "Portal": 13,
      "Sanctuary of Hydra": 1
     },
     "mystique": {
@@ -137,9 +137,9 @@
      }
     },
     "divine_chart": {
-     "Hwayang": 22,
-     "Haryeon": 5,
-     "Yuwoon": 3,
+     "Hwayang": 25,
+     "Haryeon": 8,
+     "Yuwoon": 4,
      "Gangrim": 7
     }
    },
@@ -148,14 +148,13 @@
     "differs": false,
     "diff_regions": [],
     "power_by_set": null,
-    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
     "diff_scores": {
-     "Magic Stone": 0.07,
-     "Spirit": 0.09,
-     "Mystical Piece": 0.28,
-     "Magical Soul Orb": 0.13,
+     "Magic Stone": 0.0,
+     "Spirit": 0.08,
+     "Mystical Piece": 0.62,
+     "Magical Soul Orb": 0.0,
      "Ancient Treasure": 0.0,
-     "gear ring (info only)": 6.32
+     "gear ring (info only)": 5.89
     }
    },
    "temp_items": null,
@@ -166,7 +165,7 @@
    },
    "page_power": {
     "armor": 26898,
-    "accessories": 21326
+    "accessories": 21491
    },
    "ring_pages": {
     "armor": {
@@ -184,7 +183,7 @@
      "read": 6,
      "empty": 0,
      "unread": [],
-     "circles_detected": 4
+     "circles_detected": 6
     },
     "pages_read": [
      1,
@@ -241,10 +240,10 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 247,
+      "bright": 254,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/sheikzadatv_item_armor_top-left.png"
     },
@@ -300,7 +299,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.16
      },
      "crop": "items/sheikzadatv_item_armor_top-right.png"
     },
@@ -355,7 +354,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/sheikzadatv_item_armor_mid-left.png"
     },
@@ -457,7 +456,7 @@
      "read_quality": {
       "bright": 255,
       "settled": true,
-      "reread": false,
+      "reread": true,
       "waited_s": 0.15
      },
      "crop": "items/sheikzadatv_item_armor_bottom-left.png"
@@ -510,7 +509,7 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 232,
+      "bright": 231,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -568,35 +567,35 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 253,
+      "bright": 250,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/sheikzadatv_item_accessories_top-left.png"
     },
     {
      "slot": "earrings",
      "name": "Spacetime Earrings",
-     "enhance": 7,
+     "enhance": 8,
      "grade": "Epic",
      "bound": true,
      "tier": "IV",
-     "power": 2086,
+     "power": 2251,
      "power_base": 1058,
-     "power_bonus": 1028,
+     "power_bonus": 1193,
      "item_type": "Common Earrings",
      "base_stats": {
-      "PHYS DEF": "220",
-      "Spell DEF": "220",
-      "Basic DMG Reduction": "34.6%",
-      "Monster DMG Reduction": "36.7%"
+      "PHYS DEF": "238",
+      "Spell DEF": "238",
+      "Basic DMG Reduction": "37.4%",
+      "Monster DMG Reduction": "39.6%"
      },
      "base_stats_num": {
-      "PHYS DEF": 220,
-      "Spell DEF": 220,
-      "Basic DMG Reduction": 34.6,
-      "Monster DMG Reduction": 36.7
+      "PHYS DEF": 238,
+      "Spell DEF": 238,
+      "Basic DMG Reduction": 37.4,
+      "Monster DMG Reduction": 39.6
      },
      "additional": {
       "CRIT ATK DMG Boost": "1.8%",
@@ -618,7 +617,7 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "power_conf": 0.8,
+     "power_conf": 0.82,
      "idx": 2,
      "page": 2,
      "page_name": "accessories",
@@ -627,7 +626,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/sheikzadatv_item_accessories_top-right.png"
     },
@@ -738,7 +737,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/sheikzadatv_item_accessories_mid-right.png"
     },
@@ -793,7 +792,7 @@
       "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/sheikzadatv_item_accessories_bottom-left.png"
     },
@@ -855,8 +854,8 @@
     "train": "sheikzadatv_train.png"
    },
    "power_check": {
-    "header": 410223,
-    "general": 410223,
+    "header": 415550,
+    "general": 415550,
     "rereads": 0
    },
    "name_source": "copy_name",
@@ -910,8 +909,10 @@
     "train.divine_chart.Gangrim": 1.0,
     "class": 1.0
    },
-   "read_at": "2026-12-12T13:34:49-08:00",
-   "scan_seconds": 33.1
+   "read_at": "2026-12-12T22:14:59-08:00",
+   "scan_seconds": 33.1,
+   "items_source": "2026-12-12 22:14",
+   "items_partial_scan": true
   },
   {
    "rank": 2,
@@ -922,10 +923,10 @@
    "last_seen_rank_date": "2026-12-12",
    "slug": "28383283",
    "is_me": false,
-   "level": 135,
-   "profile_power": 421916,
+   "level": 136,
+   "profile_power": 406868,
    "list_power": 430654,
-   "power": 421916,
+   "power": 406868,
    "prev_power": null,
    "class": "Arbalist",
    "main_class": null,
@@ -953,13 +954,13 @@
     },
     "solitude": "Tier 313(God Realm Stage 9)",
     "conquests": {
-     "Tower of Conquest": "Stage 17",
+     "Tower of Conquest": "Stage 18",
      "Forge": "Stage 16",
      "Mine": "Stage 16",
      "Millennial Tree": "Stage 17",
      "Training Sanctum": "Stage 15",
      "Tower of Quintessence": "Stage 17",
-     "Tower of Victory": "Stage 16",
+     "Tower of Victory": "Stage 17",
      "Holy Shrine": "Stage 11",
      "Portal": "Stage 12",
      "Sanctuary of Hydra": "Stage 1"
@@ -982,14 +983,14 @@
      "One Earth": "Tier 3",
      "United Protection": "Tier 2"
     },
-    "divine_chart": {
-     "Hwayang": "13",
-     "Haryeon": "14",
-     "Yuwoon": "5",
-     "Gangrim": "5"
-    },
     "divine_dragon_descent": {
      "Pressure Points": "6 unlocked(43 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "13",
+     "Haryeon": "16",
+     "Yuwoon": "5",
+     "Gangrim": "6"
     }
    },
    "train_numeric": {
@@ -1008,13 +1009,13 @@
      "realm_stage": 9
     },
     "conquests": {
-     "Tower of Conquest": 17,
+     "Tower of Conquest": 18,
      "Forge": 16,
      "Mine": 16,
      "Millennial Tree": 17,
      "Training Sanctum": 15,
      "Tower of Quintessence": 17,
-     "Tower of Victory": 16,
+     "Tower of Victory": 17,
      "Holy Shrine": 11,
      "Portal": 12,
      "Sanctuary of Hydra": 1
@@ -1045,17 +1046,24 @@
     },
     "divine_chart": {
      "Hwayang": 13,
-     "Haryeon": 14,
+     "Haryeon": 16,
      "Yuwoon": 5,
-     "Gangrim": 5
+     "Gangrim": 6
     }
    },
    "equip_sets": {
     "active": 1,
-    "differs": null,
+    "differs": false,
     "diff_regions": [],
     "power_by_set": null,
-    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power"
+    "diff_scores": {
+     "Magic Stone": 0.05,
+     "Spirit": 0.12,
+     "Mystical Piece": 0.28,
+     "Magical Soul Orb": 0.13,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 3.32
+    }
    },
    "temp_items": null,
    "suspect_temp_gear": false,
@@ -1064,7 +1072,8 @@
     "reasons": []
    },
    "page_power": {
-    "armor": 26385
+    "armor": 26385,
+    "accessories": 21789
    },
    "ring_pages": {
     "armor": {
@@ -1075,9 +1084,18 @@
      "unread": [],
      "circles_detected": 5
     },
-    "circles_changed_after_toggle": 3,
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 6
+    },
     "pages_read": [
-     1
+     1,
+     2
     ]
    },
    "items": [
@@ -1130,7 +1148,7 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 254,
+      "bright": 251,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -1239,7 +1257,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/28383283_item_armor_mid-left.png"
     },
@@ -1288,10 +1306,10 @@
      "page_name": "armor",
      "pos": "mid-right",
      "read_quality": {
-      "bright": 247,
+      "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/28383283_item_armor_mid-right.png"
     },
@@ -1344,7 +1362,7 @@
      "page_name": "armor",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 253,
+      "bright": 248,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
@@ -1408,6 +1426,340 @@
       "waited_s": 0.15
      },
      "crop": "items/28383283_item_armor_bottom-right.png"
+    },
+    {
+     "slot": "necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 7,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 6185,
+     "power_base": 3196,
+     "power_bonus": 2989,
+     "item_type": "Common Necklace",
+     "base_stats": {
+      "PHYS ATK": "650",
+      "CRIT": "559",
+      "Boss DMG Reduction": "88.8%",
+      "CRIT EVA": "559",
+      "MP": "2,333"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 650,
+      "CRIT": 559,
+      "Boss DMG Reduction": 88.8,
+      "CRIT EVA": 559,
+      "MP": 2333
+     },
+     "additional": {
+      "CRIT": "12",
+      "All ATK DMG Boost": "0.9%",
+      "Stun Success Boost": "1.5%",
+      "Debilitation Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "CRIT": 12,
+      "All ATK DMG Boost": 0.9,
+      "Stun Success Boost": 1.5,
+      "Debilitation Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "CRIT": "A",
+      "All ATK DMG Boost": "A",
+      "Stun Success Boost": "C",
+      "Debilitation Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 1,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 246,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/28383283_item_accessories_top-left.png"
+    },
+    {
+     "slot": "earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 2070,
+     "power_base": 1058,
+     "power_bonus": 1012,
+     "item_type": "Common Earrings",
+     "base_stats": {
+      "PHYS DEF": "220",
+      "Spell DEF": "220",
+      "Basic DMG Reduction": "34.6%",
+      "Monster DMG Reduction": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 220,
+      "Spell DEF": 220,
+      "Basic DMG Reduction": 34.6,
+      "Monster DMG Reduction": 36.7
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "1.2%",
+      "Monster ATK DMG Boost": "0.5%",
+      "Monster DMG Reduction": "0.5%",
+      "Silence RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 1.2,
+      "Monster ATK DMG Boost": 0.5,
+      "Monster DMG Reduction": 0.5,
+      "Silence RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "C",
+      "Monster ATK DMG Boost": "C",
+      "Monster DMG Reduction": "C",
+      "Silence RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 2,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/28383283_item_accessories_top-right.png"
+    },
+    {
+     "slot": "bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 5800,
+     "power_base": 3026,
+     "power_bonus": 2774,
+     "item_type": "Common Bracelet",
+     "base_stats": {
+      "Spell ATK": "536",
+      "Spell DEF": "542",
+      "Bash ATK DMG Boost": "86.1%",
+      "MP": "1,840"
+     },
+     "base_stats_num": {
+      "Spell ATK": 536,
+      "Spell DEF": 542,
+      "Bash ATK DMG Boost": 86.1,
+      "MP": 1840
+     },
+     "additional": {
+      "Boss ATK DMG Boost": "0.6%",
+      "Skill ATK DMG Boost": "1.5%",
+      "Stun Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "Boss ATK DMG Boost": 0.6,
+      "Skill ATK DMG Boost": 1.5,
+      "Stun Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "Boss ATK DMG Boost": "C",
+      "Skill ATK DMG Boost": "A",
+      "Stun Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "grade_source": "title_color",
+     "idx": 3,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/28383283_item_accessories_mid-left.png"
+    },
+    {
+     "slot": "medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": null,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 1259,
+     "power_base": 700,
+     "power_bonus": 559,
+     "item_type": "Common Medallion",
+     "base_stats": {
+      "Monster ATK DMG Boost": "37.5%",
+      "CRIT EVA": "245",
+      "Monster Accuracy Boost": "74",
+      "CRIT ATK DMG Boost": "45.6%"
+     },
+     "base_stats_num": {
+      "Monster ATK DMG Boost": 37.5,
+      "CRIT EVA": 245,
+      "Monster Accuracy Boost": 74,
+      "CRIT ATK DMG Boost": 45.6
+     },
+     "additional": {
+      "Bash DMG Reduction": "1.6%",
+      "Monster ATK DMG Boost": "0.7%",
+      "All DMG Reduction": "0.3%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 1.6,
+      "Monster ATK DMG Boost": 0.7,
+      "All DMG Reduction": 0.3
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "C",
+      "Monster ATK DMG Boost": "B",
+      "All DMG Reduction": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.82,
+     "idx": 4,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": true,
+      "waited_s": 0.15
+     },
+     "crop": "items/28383283_item_accessories_mid-right.png"
+    },
+    {
+     "slot": "ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5204,
+     "power_base": 2958,
+     "power_bonus": 2246,
+     "item_type": "Common Ring",
+     "base_stats": {
+      "PHYS ATK": "599",
+      "Spell ATK": "599",
+      "Boss ATK DMG Boost": "81.8%",
+      "All ATK DMG Boost": "18.9%",
+      "All DMG Reduction": "18.9%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 599,
+      "Spell ATK": 599,
+      "Boss ATK DMG Boost": 81.8,
+      "All ATK DMG Boost": 18.9,
+      "All DMG Reduction": 18.9
+     },
+     "additional": {
+      "CRIT DMG Reduction": "1.2%",
+      "PvP DMG Reduction": "0.4%",
+      "Monster ATK DMG Boost": "0.5%",
+      "Skill ATK DMG Boost": "1.5%"
+     },
+     "additional_num": {
+      "CRIT DMG Reduction": 1.2,
+      "PvP DMG Reduction": 0.4,
+      "Monster ATK DMG Boost": 0.5,
+      "Skill ATK DMG Boost": 1.5
+     },
+     "additional_rarity": {
+      "CRIT DMG Reduction": "C",
+      "PvP DMG Reduction": "C",
+      "Monster ATK DMG Boost": "C",
+      "Skill ATK DMG Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 246,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/28383283_item_accessories_bottom-left.png"
+    },
+    {
+     "slot": "charm",
+     "name": "Primal Charm",
+     "enhance": null,
+     "grade": "Primal",
+     "bound": null,
+     "tier": null,
+     "power": 1271,
+     "power_base": 700,
+     "power_bonus": 571,
+     "item_type": "Common Charm",
+     "base_stats": {
+      "Monster DMG Reduction": "37.5%",
+      "CRIT": "245",
+      "Monster EVA Boost": "74",
+      "Bash ATK DMG Boost": "45.6%"
+     },
+     "base_stats_num": {
+      "Monster DMG Reduction": 37.5,
+      "CRIT": 245,
+      "Monster EVA Boost": 74,
+      "Bash ATK DMG Boost": 45.6
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "1.6%",
+      "PvP ATK DMG Boost": "1.2%",
+      "PvP DMG Reduction": "1.2%",
+      "Monster DMG Reduction": "0.7%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 1.6,
+      "PvP ATK DMG Boost": 1.2,
+      "PvP DMG Reduction": 1.2,
+      "Monster DMG Reduction": 0.7
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "C",
+      "PvP ATK DMG Boost": "A",
+      "PvP DMG Reduction": "A",
+      "Monster DMG Reduction": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "idx": 6,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": true,
+      "waited_s": 0.15
+     },
+     "crop": "items/28383283_item_accessories_bottom-right.png"
     }
    ],
    "images": {
@@ -1416,8 +1768,8 @@
     "train": "28383283_train.png"
    },
    "power_check": {
-    "header": 421916,
-    "general": 421916,
+    "header": 406868,
+    "general": 406868,
     "rereads": 0
    },
    "name_source": "copy_name",
@@ -1471,8 +1823,10 @@
     "train.divine_chart.Gangrim": 1.0,
     "class": 1.0
    },
-   "read_at": "2026-12-12T13:35:10-08:00",
-   "scan_seconds": 21.2
+   "read_at": "2026-12-12T22:15:29-08:00",
+   "scan_seconds": 21.2,
+   "items_source": "2026-12-12 22:14",
+   "items_partial_scan": true
   },
   {
    "rank": 3,
@@ -1484,9 +1838,9 @@
    "slug": "niel-cash",
    "is_me": false,
    "level": 135,
-   "profile_power": 374610,
+   "profile_power": 364497,
    "list_power": 413971,
-   "power": 374610,
+   "power": 364497,
    "prev_power": null,
    "class": "Spirit Summoner",
    "main_class": null,
@@ -1508,17 +1862,17 @@
      "Muscle STR M.": "Tier 11",
      "Nine Yin M.": "Tier 11",
      "Nine Yang M.": "Tier 11",
-     "Violet Mist Art": "Tier 2",
-     "Northern Profound Art": "Tier 2",
+     "Violet Mist Art": "Tier 3",
+     "Northern Profound Art": "Tier 3",
      "Toad Stance": "Tier 7"
     },
-    "solitude": "Tier 280(God Realm Stage 5)",
+    "solitude": "Tier 296(God Realm Stage 7)",
     "conquests": {
      "Tower of Conquest": "Stage 18",
      "Forge": "Stage 18",
      "Mine": "Stage 18",
      "Millennial Tree": "Stage 17",
-     "Training Sanctum": "Stage 17",
+     "Training Sanctum": "Stage 18",
      "Tower of Quintessence": "Stage 18",
      "Tower of Victory": "Stage 17",
      "Holy Shrine": "Stage 11",
@@ -1534,23 +1888,23 @@
     },
     "potential": {
      "hunt": "180",
-     "secondary": "165",
+     "secondary": "168",
      "pvp": "189"
     },
     "cosmic_harmony": {
-     "Heaven and Earth": "Tier 1",
-     "Heavenly Worship": "Tier 1",
-     "One Earth": "Tier 2",
-     "United Protection": "Tier 1"
+     "Heaven and Earth": "Tier 3",
+     "Heavenly Worship": "Tier 2",
+     "One Earth": "Tier 3",
+     "United Protection": "Tier 3"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(36 stat(s))"
     },
     "divine_chart": {
      "Hwayang": "32",
      "Haryeon": "11",
      "Yuwoon": "3",
      "Gangrim": "3"
-    },
-    "divine_dragon_descent": {
-     "Pressure Points": "6 unlocked(36 stat(s))"
     }
    },
    "train_numeric": {
@@ -1559,21 +1913,21 @@
      "Muscle STR M.": 11,
      "Nine Yin M.": 11,
      "Nine Yang M.": 11,
-     "Violet Mist Art": 2,
-     "Northern Profound Art": 2,
+     "Violet Mist Art": 3,
+     "Northern Profound Art": 3,
      "Toad Stance": 7
     },
     "solitude": {
-     "tier": 280,
+     "tier": 296,
      "realm": "God Realm",
-     "realm_stage": 5
+     "realm_stage": 7
     },
     "conquests": {
      "Tower of Conquest": 18,
      "Forge": 18,
      "Mine": 18,
      "Millennial Tree": 17,
-     "Training Sanctum": 17,
+     "Training Sanctum": 18,
      "Tower of Quintessence": 18,
      "Tower of Victory": 17,
      "Holy Shrine": 11,
@@ -1589,14 +1943,14 @@
     },
     "potential": {
      "hunt": 180,
-     "secondary": 165,
+     "secondary": 168,
      "pvp": 189
     },
     "cosmic_harmony": {
-     "Heaven and Earth": 1,
-     "Heavenly Worship": 1,
-     "One Earth": 2,
-     "United Protection": 1
+     "Heaven and Earth": 3,
+     "Heavenly Worship": 2,
+     "One Earth": 3,
+     "United Protection": 3
     },
     "divine_dragon_descent": {
      "pressure_points": {
@@ -1616,14 +1970,13 @@
     "differs": false,
     "diff_regions": [],
     "power_by_set": null,
-    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
     "diff_scores": {
-     "Magic Stone": 0.0,
-     "Spirit": 0.0,
-     "Mystical Piece": 0.5,
-     "Magical Soul Orb": 0.01,
+     "Magic Stone": 0.08,
+     "Spirit": 0.39,
+     "Mystical Piece": 0.0,
+     "Magical Soul Orb": 0.15,
      "Ancient Treasure": 0.0,
-     "gear ring (info only)": 6.86
+     "gear ring (info only)": 7.7
     }
    },
    "temp_items": null,
@@ -1654,7 +2007,7 @@
      "read": 6,
      "empty": 0,
      "unread": [],
-     "circles_detected": 5
+     "circles_detected": 6
     },
     "pages_read": [
      1,
@@ -2279,8 +2632,8 @@
     "train": "niel-cash_train.png"
    },
    "power_check": {
-    "header": 374610,
-    "general": 374610,
+    "header": 364497,
+    "general": 364497,
     "rereads": 0
    },
    "name_source": "copy_name",
@@ -2334,8 +2687,10 @@
     "train.divine_chart.Gangrim": 1.0,
     "class": 1.0
    },
-   "read_at": "2026-12-12T13:35:41-08:00",
-   "scan_seconds": 31.2
+   "read_at": "2026-12-12T22:16:02-08:00",
+   "scan_seconds": 31.2,
+   "items_source": "2026-12-12 13:45",
+   "items_partial_scan": true
   },
   {
    "rank": 4,
@@ -2347,9 +2702,9 @@
    "slug": "anom",
    "is_me": false,
    "level": 132,
-   "profile_power": 383285,
+   "profile_power": 369723,
    "list_power": 339576,
-   "power": 383285,
+   "power": 369723,
    "prev_power": null,
    "class": "Sorcerer",
    "main_class": null,
@@ -2397,7 +2752,7 @@
     },
     "potential": {
      "hunt": "213",
-     "secondary": "172",
+     "secondary": "179",
      "pvp": "207"
     },
     "cosmic_harmony": {
@@ -2406,14 +2761,14 @@
      "One Earth": "Tier 3",
      "United Protection": "Tier 2"
     },
-    "divine_chart": {
-     "Hwayang": "13",
-     "Haryeon": "7",
-     "Yuwoon": "5",
-     "Gangrim": "10"
-    },
     "divine_dragon_descent": {
      "Pressure Points": "6 unlocked(30 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "16",
+     "Haryeon": "11",
+     "Yuwoon": "15",
+     "Gangrim": "15"
     }
    },
    "train_numeric": {
@@ -2452,7 +2807,7 @@
     },
     "potential": {
      "hunt": 213,
-     "secondary": 172,
+     "secondary": 179,
      "pvp": 207
     },
     "cosmic_harmony": {
@@ -2468,10 +2823,10 @@
      }
     },
     "divine_chart": {
-     "Hwayang": 13,
-     "Haryeon": 7,
-     "Yuwoon": 5,
-     "Gangrim": 10
+     "Hwayang": 16,
+     "Haryeon": 11,
+     "Yuwoon": 15,
+     "Gangrim": 15
     }
    },
    "equip_sets": {
@@ -2479,14 +2834,13 @@
     "differs": false,
     "diff_regions": [],
     "power_by_set": null,
-    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
     "diff_scores": {
-     "Magic Stone": 0.04,
-     "Spirit": 0.38,
-     "Mystical Piece": 0.29,
-     "Magical Soul Orb": 0.11,
+     "Magic Stone": 0.0,
+     "Spirit": 0.45,
+     "Mystical Piece": 0.27,
+     "Magical Soul Orb": 0.03,
      "Ancient Treasure": 0.0,
-     "gear ring (info only)": 3.44
+     "gear ring (info only)": 4.05
     }
    },
    "temp_items": null,
@@ -2497,7 +2851,7 @@
    },
    "page_power": {
     "armor": 25492,
-    "accessories": 22404
+    "accessories": 22860
    },
    "ring_pages": {
     "armor": {
@@ -2575,7 +2929,7 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 255,
+      "bright": 253,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -2695,7 +3049,7 @@
      "enhance": 7,
      "grade": "Epic",
      "bound": true,
-     "tier": "IV",
+     "tier": null,
      "power": 3300,
      "power_base": 1715,
      "power_bonus": 1585,
@@ -2797,7 +3151,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/anom_item_armor_bottom-left.png"
     },
@@ -2907,7 +3261,7 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 253,
+      "bright": 246,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -2966,32 +3320,32 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/anom_item_accessories_top-right.png"
     },
     {
      "slot": "bracelet",
      "name": "Spacetime Bracelet",
-     "enhance": 7,
+     "enhance": 8,
      "grade": "Epic",
      "bound": null,
      "tier": null,
-     "power": 5817,
+     "power": 6273,
      "power_base": 3026,
-     "power_bonus": 2791,
+     "power_bonus": 3247,
      "item_type": "Common Bracelet",
      "base_stats": {
-      "Spell ATK": "536",
-      "Spell DEF": "542",
-      "Bash ATK DMG Boost": "86.1%",
-      "MP": "1,840"
+      "Spell ATK": "579",
+      "Spell DEF": "585",
+      "Bash ATK DMG Boost": "92.9%",
+      "MP": "1,985"
      },
      "base_stats_num": {
-      "Spell ATK": 536,
-      "Spell DEF": 542,
-      "Bash ATK DMG Boost": 86.1,
-      "MP": 1840
+      "Spell ATK": 579,
+      "Spell DEF": 585,
+      "Bash ATK DMG Boost": 92.9,
+      "MP": 1985
      },
      "additional": {
       "CRIT ATK DMG Boost": "1.2%",
@@ -3023,7 +3377,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.15
      },
      "crop": "items/anom_item_accessories_mid-left.png"
     },
@@ -3082,7 +3436,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.17
+      "waited_s": 0.15
      },
      "crop": "items/anom_item_accessories_mid-right.png"
     },
@@ -3211,8 +3565,8 @@
     "train": "anom_train.png"
    },
    "power_check": {
-    "header": 383285,
-    "general": 383285,
+    "header": 369723,
+    "general": 369723,
     "rereads": 0
    },
    "name_source": "copy_name",
@@ -3266,22 +3620,24 @@
     "train.divine_chart.Gangrim": 1.0,
     "class": 1.0
    },
-   "read_at": "2026-12-12T13:37:46-08:00",
-   "scan_seconds": 32.0
+   "read_at": "2026-12-12T22:18:04-08:00",
+   "scan_seconds": 32.0,
+   "items_source": "2026-12-12 22:14",
+   "items_partial_scan": true
   },
   {
    "rank": 5,
    "name": "Lord Gera",
-   "best_power": 368190,
-   "best_power_at": "2026-12-12T13:36:11-08:00",
+   "best_power": 376002,
+   "best_power_at": "2026-12-12T22:16:31-08:00",
    "last_seen_rank": 4,
    "last_seen_rank_date": "2026-12-12",
    "slug": "lord-gera",
    "is_me": false,
    "level": 133,
-   "profile_power": 368190,
+   "profile_power": 376002,
    "list_power": 380112,
-   "power": 368190,
+   "power": 376002,
    "prev_power": null,
    "class": "Arbalist",
    "main_class": null,
@@ -3338,14 +3694,14 @@
      "One Earth": "Tier 2",
      "United Protection": "Tier 3"
     },
-    "divine_chart": {
-     "Hwayang": "11",
-     "Haryeon": "11",
-     "Yuwoon": "13",
-     "Gangrim": "10"
-    },
     "divine_dragon_descent": {
      "Pressure Points": "6 unlocked(26 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "12",
+     "Haryeon": "12",
+     "Yuwoon": "14",
+     "Gangrim": "10"
     }
    },
    "train_numeric": {
@@ -3400,9 +3756,9 @@
      }
     },
     "divine_chart": {
-     "Hwayang": 11,
-     "Haryeon": 11,
-     "Yuwoon": 13,
+     "Hwayang": 12,
+     "Haryeon": 12,
+     "Yuwoon": 14,
      "Gangrim": 10
     }
    },
@@ -3411,13 +3767,12 @@
     "differs": false,
     "diff_regions": [],
     "power_by_set": null,
-    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
     "diff_scores": {
-     "Magic Stone": 0.08,
-     "Spirit": 0.73,
-     "Magical Soul Orb": 0.19,
+     "Magic Stone": 0.0,
+     "Spirit": 0.79,
+     "Magical Soul Orb": 0.03,
      "Ancient Treasure": 0.0,
-     "gear ring (info only)": 3.38
+     "gear ring (info only)": 3.46
     }
    },
    "temp_items": null,
@@ -3503,7 +3858,7 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 250,
+      "bright": 246,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -3562,7 +3917,7 @@
       "bright": 245,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/lord-gera_item_armor_top-right.png"
     },
@@ -3665,7 +4020,7 @@
      "page_name": "armor",
      "pos": "mid-right",
      "read_quality": {
-      "bright": 250,
+      "bright": 253,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -3718,7 +4073,7 @@
      "page_name": "armor",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 253,
+      "bright": 247,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -3774,10 +4129,10 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 247,
+      "bright": 233,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/lord-gera_item_armor_bottom-right.png"
     },
@@ -3889,7 +4244,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/lord-gera_item_accessories_top-right.png"
     },
@@ -4053,10 +4408,10 @@
      "page_name": "accessories",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 243,
+      "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/lord-gera_item_accessories_bottom-left.png"
     },
@@ -4110,7 +4465,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/lord-gera_item_accessories_bottom-right.png"
     }
@@ -4122,8 +4477,8 @@
     "train": "lord-gera_train.png"
    },
    "power_check": {
-    "header": 368190,
-    "general": 368190,
+    "header": 376002,
+    "general": 376002,
     "rereads": 0
    },
    "name_source": "copy_name",
@@ -4177,8 +4532,10 @@
     "train.divine_chart.Gangrim": 1.0,
     "class": 1.0
    },
-   "read_at": "2026-12-12T13:36:11-08:00",
-   "scan_seconds": 29.5
+   "read_at": "2026-12-12T22:16:31-08:00",
+   "scan_seconds": 29.5,
+   "items_source": "2026-12-12 22:14",
+   "items_partial_scan": true
   },
   {
    "rank": 6,
@@ -4190,11 +4547,11 @@
    "slug": "kuys",
    "is_me": false,
    "level": 135,
-   "profile_power": 365219,
+   "profile_power": 339769,
    "list_power": 361545,
-   "power": 365219,
+   "power": 339769,
    "prev_power": null,
-   "class": "Lancer",
+   "class": "Arbalist",
    "main_class": null,
    "class_switch": null,
    "possible_leveling_alt": null,
@@ -4216,9 +4573,9 @@
      "Nine Yang M.": "Tier 11",
      "Violet Mist Art": "Tier 3",
      "Northern Profound Art": "Tier 3",
-     "Toad Stance": "Tier 7"
+     "Toad Stance": "Tier 8"
     },
-    "solitude": "Tier 269(God Realm Stage 3)",
+    "solitude": "Tier 276(God Realm Stage 4)",
     "conquests": {
      "Tower of Conquest": "Stage 17",
      "Forge": "Stage 16",
@@ -4249,14 +4606,14 @@
      "One Earth": "Tier 1",
      "United Protection": "Tier 2"
     },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(28 stat(s))"
+    },
     "divine_chart": {
      "Hwayang": "25",
      "Haryeon": "16",
      "Yuwoon": "11",
      "Gangrim": "10"
-    },
-    "divine_dragon_descent": {
-     "Pressure Points": "6 unlocked(28 stat(s))"
     }
    },
    "train_numeric": {
@@ -4267,12 +4624,12 @@
      "Nine Yang M.": 11,
      "Violet Mist Art": 3,
      "Northern Profound Art": 3,
-     "Toad Stance": 7
+     "Toad Stance": 8
     },
     "solitude": {
-     "tier": 269,
+     "tier": 276,
      "realm": "God Realm",
-     "realm_stage": 3
+     "realm_stage": 4
     },
     "conquests": {
      "Tower of Conquest": 17,
@@ -4322,14 +4679,12 @@
     "differs": false,
     "diff_regions": [],
     "power_by_set": null,
-    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
     "diff_scores": {
-     "Magic Stone": 0.05,
-     "Spirit": 0.22,
-     "Mystical Piece": 0.33,
-     "Magical Soul Orb": 0.16,
+     "Magic Stone": 0.07,
+     "Spirit": 0.59,
+     "Magical Soul Orb": 0.14,
      "Ancient Treasure": 0.0,
-     "gear ring (info only)": 4.03
+     "gear ring (info only)": 4.38
     }
    },
    "temp_items": null,
@@ -4339,7 +4694,7 @@
     "reasons": []
    },
    "page_power": {
-    "armor": 30659,
+    "armor": 23487,
     "accessories": 22457
    },
    "ring_pages": {
@@ -4368,51 +4723,44 @@
    "items": [
     {
      "slot": "weapon",
-     "name": "Dragon Frenzy Halberd",
-     "enhance": 6,
-     "grade": "Legendary",
+     "name": "Beyond Spacetime Bow",
+     "enhance": 7,
+     "grade": "Epic",
      "bound": true,
-     "tier": null,
-     "power": 9166,
-     "power_base": 5140,
-     "power_bonus": 4026,
-     "item_type": "Lancer Weapon",
+     "tier": "IV",
+     "power": 4257,
+     "power_base": 2213,
+     "power_bonus": 2044,
+     "item_type": "Arbalist Weapon",
      "base_stats": {
-      "PHYS ATK": "1,198",
-      "Spell ATK": "1,198",
-      "Accuracy": "278",
-      "Skill ATK DMG Boost": "61.9%",
-      "Skill DMG Reduction": "61.9%"
+      "PHYS ATK": "1,063",
+      "Accuracy": "239",
+      "Skill ATK DMG Boost": "52.8%"
      },
      "base_stats_num": {
-      "PHYS ATK": 1198,
-      "Spell ATK": 1198,
-      "Accuracy": 278,
-      "Skill ATK DMG Boost": 61.9,
-      "Skill DMG Reduction": 61.9
+      "PHYS ATK": 1063,
+      "Accuracy": 239,
+      "Skill ATK DMG Boost": 52.8
      },
      "additional": {
-      "Boss ATK DMG Boost": "0.6%",
-      "All ATK DMG Boost": "0.3%",
-      "Stun RES Boost": "1.5%",
-      "Debilitation Success Boost": "2.2%",
-      "Knockdown Success Boost": "13.5%"
+      "GJ CRIT DMG Reduction": "1.8%",
+      "Monster DMG Reduction": "1.5%",
+      "Skill ATK DMG Boost": "0.7%",
+      "Debilitation RES Boost": "2.2%"
      },
      "additional_num": {
-      "Boss ATK DMG Boost": 0.6,
-      "All ATK DMG Boost": 0.3,
-      "Stun RES Boost": 1.5,
-      "Debilitation Success Boost": 2.2,
-      "Knockdown Success Boost": 13.5
+      "GJ CRIT DMG Reduction": 1.8,
+      "Monster DMG Reduction": 1.5,
+      "Skill ATK DMG Boost": 0.7,
+      "Debilitation RES Boost": 2.2
      },
      "additional_rarity": {
-      "Boss ATK DMG Boost": "C",
-      "All ATK DMG Boost": "C",
-      "Stun RES Boost": "C",
-      "Debilitation Success Boost": "B",
-      "Knockdown Success Boost": "S"
+      "GJ CRIT DMG Reduction": "B",
+      "Monster DMG Reduction": "A",
+      "Skill ATK DMG Boost": "B",
+      "Debilitation RES Boost": "B"
      },
-     "primal_force_header": false,
+     "primal_force_header": true,
      "more_below": false,
      "power_conf": 0.8,
      "idx": 1,
@@ -4423,21 +4771,21 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/kuys_item_armor_top-left.png"
     },
     {
      "slot": "bottoms",
-     "name": "True Demon Combat Uniform",
+     "name": "Spirit Suppression Martial Uniform Bottom",
      "enhance": 7,
      "grade": "Epic",
      "bound": true,
      "tier": null,
-     "power": 5413,
+     "power": 5343,
      "power_base": 2774,
-     "power_bonus": 2639,
-     "item_type": "Lancer Bottoms",
+     "power_bonus": 2569,
+     "item_type": "Arbalist Bottoms",
      "base_stats": {
       "PHYS DEF": "270",
       "PvP ATK DMG Boost": "18.7%",
@@ -4451,25 +4799,25 @@
       "HP": 12648
      },
      "additional": {
-      "CRIT ATK DMG Boost": "1.2%",
-      "PvP DMG Reduction": "0.6%",
-      "Monster ATK DMG Boost": "0.7%",
-      "Debilitation Success Boost": "10.4%",
-      "Silence Success Boost": "1.5%"
+      "Bash ATK DMG Boost": "2.4%",
+      "Bash DMG Reduction": "1.6%",
+      "PvP ATK DMG Boost": "0.4%",
+      "Skill DMG Reduction": "1.5%",
+      "Debilitation RES Boost": "1.5%"
      },
      "additional_num": {
-      "CRIT ATK DMG Boost": 1.2,
-      "PvP DMG Reduction": 0.6,
-      "Monster ATK DMG Boost": 0.7,
-      "Debilitation Success Boost": 10.4,
-      "Silence Success Boost": 1.5
+      "Bash ATK DMG Boost": 2.4,
+      "Bash DMG Reduction": 1.6,
+      "PvP ATK DMG Boost": 0.4,
+      "Skill DMG Reduction": 1.5,
+      "Debilitation RES Boost": 1.5
      },
      "additional_rarity": {
-      "CRIT ATK DMG Boost": "C",
-      "PvP DMG Reduction": "B",
-      "Monster ATK DMG Boost": "B",
-      "Debilitation Success Boost": "S",
-      "Silence Success Boost": "C"
+      "Bash ATK DMG Boost": "B",
+      "Bash DMG Reduction": "C",
+      "PvP ATK DMG Boost": "C",
+      "Skill DMG Reduction": "A",
+      "Debilitation RES Boost": "C"
      },
      "primal_force_header": false,
      "more_below": false,
@@ -4479,7 +4827,7 @@
      "page_name": "armor",
      "pos": "top-right",
      "read_quality": {
-      "bright": 246,
+      "bright": 245,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -4488,48 +4836,46 @@
     },
     {
      "slot": "secondary_weapon",
-     "name": "Heavenly Thunder Hand Polearm",
+     "name": "Ascending Dragon Quiver",
      "enhance": 7,
      "grade": "Epic",
-     "bound": null,
+     "bound": true,
      "tier": null,
-     "power": 3242,
-     "power_base": 1658,
-     "power_bonus": 1584,
-     "item_type": "Lancer Secondary Weapon",
+     "power": 1954,
+     "power_base": 986,
+     "power_bonus": 968,
+     "item_type": "Arbalist Secondary Weapon",
      "base_stats": {
       "PHYS ATK": "427",
-      "Spell ATK": "427",
       "Basic ATK DMG Boost": "34.6%",
       "Accuracy": "127"
      },
      "base_stats_num": {
       "PHYS ATK": 427,
-      "Spell ATK": 427,
       "Basic ATK DMG Boost": 34.6,
       "Accuracy": 127
      },
      "additional": {
+      "CRIT EVA": "24",
       "CRIT ATK DMG Boost": "1.2%",
-      "Bash DMG Reduction": "4.8%",
-      "Monster ATK DMG Boost": "0.5%",
-      "Stun Success Boost": "1.5%"
+      "Stun Success Boost": "1.5%",
+      "Silence Success Boost": "2.2%"
      },
      "additional_num": {
+      "CRIT EVA": 24,
       "CRIT ATK DMG Boost": 1.2,
-      "Bash DMG Reduction": 4.8,
-      "Monster ATK DMG Boost": 0.5,
-      "Stun Success Boost": 1.5
+      "Stun Success Boost": 1.5,
+      "Silence Success Boost": 2.2
      },
      "additional_rarity": {
+      "CRIT EVA": "S",
       "CRIT ATK DMG Boost": "C",
-      "Bash DMG Reduction": "A",
-      "Monster ATK DMG Boost": "C",
-      "Stun Success Boost": "C"
+      "Stun Success Boost": "C",
+      "Silence Success Boost": "B"
      },
-     "primal_force_header": false,
+     "primal_force_header": true,
      "more_below": false,
-     "power_conf": 0.8,
+     "power_conf": 0.82,
      "idx": 3,
      "page": 1,
      "page_name": "armor",
@@ -4544,106 +4890,106 @@
     },
     {
      "slot": "gloves",
-     "name": "True Demon Combat Gloves",
-     "enhance": 8,
+     "name": "Spirit Suppression Martial Uniform Gloves",
+     "enhance": 7,
      "grade": "Epic",
      "bound": true,
-     "tier": "IV",
-     "power": 3638,
+     "tier": null,
+     "power": 3403,
      "power_base": 1715,
-     "power_bonus": 1923,
-     "item_type": "Lancer Gloves",
+     "power_bonus": 1688,
+     "item_type": "Arbalist Gloves",
      "base_stats": {
-      "Accuracy": "258",
-      "Monster ATK DMG Boost": "75.3%",
-      "PvP ATK DMG Boost": "20.2%",
-      "HP": "6,820"
+      "Accuracy": "239",
+      "Monster ATK DMG Boost": "69.8%",
+      "PvP ATK DMG Boost": "18.7%",
+      "HP": "6,321"
      },
      "base_stats_num": {
-      "Accuracy": 258,
-      "Monster ATK DMG Boost": 75.3,
-      "PvP ATK DMG Boost": 20.2,
-      "HP": 6820
+      "Accuracy": 239,
+      "Monster ATK DMG Boost": 69.8,
+      "PvP ATK DMG Boost": 18.7,
+      "HP": 6321
      },
      "additional": {
-      "CRIT DMG Reduction": "1.2%",
-      "All ATK DMG Boost": "2.1%",
-      "Debilitation RES Boost": "2.2%",
-      "Silence RES Boost": "4.5%",
-      "Hunting EXP Boost": "1.5%"
+      "PvP DMG Reduction": "0.4%",
+      "Boss ATK DMG Boost": "0.6%",
+      "Stun RES Boost": "1.5%",
+      "Debilitation Success Boost": "10.4%",
+      "Silence RES Boost": "1.5%"
      },
      "additional_num": {
-      "CRIT DMG Reduction": 1.2,
-      "All ATK DMG Boost": 2.1,
-      "Debilitation RES Boost": 2.2,
-      "Silence RES Boost": 4.5,
-      "Hunting EXP Boost": 1.5
+      "PvP DMG Reduction": 0.4,
+      "Boss ATK DMG Boost": 0.6,
+      "Stun RES Boost": 1.5,
+      "Debilitation Success Boost": 10.4,
+      "Silence RES Boost": 1.5
      },
      "additional_rarity": {
-      "CRIT DMG Reduction": "C",
-      "All ATK DMG Boost": "S",
-      "Debilitation RES Boost": "B",
-      "Silence RES Boost": "A",
-      "Hunting EXP Boost": "A"
+      "PvP DMG Reduction": "C",
+      "Boss ATK DMG Boost": "C",
+      "Stun RES Boost": "C",
+      "Debilitation Success Boost": "S",
+      "Silence RES Boost": "C"
      },
      "primal_force_header": false,
      "more_below": false,
-     "power_conf": 0.8,
+     "power_conf": 0.84,
      "idx": 4,
      "page": 1,
      "page_name": "armor",
      "pos": "mid-right",
      "read_quality": {
-      "bright": 255,
+      "bright": 250,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/kuys_item_armor_mid-right.png"
     },
     {
      "slot": "top",
-     "name": "True Demon Combat Uniform",
-     "enhance": 8,
+     "name": "Spirit Suppression Martial Uniform Top",
+     "enhance": 7,
      "grade": "Epic",
      "bound": true,
-     "tier": "IV",
-     "power": 5292,
+     "tier": null,
+     "power": 4970,
      "power_base": 2539,
-     "power_bonus": 2753,
-     "item_type": "Lancer Top",
+     "power_bonus": 2431,
+     "item_type": "Arbalist Top",
      "base_stats": {
-      "PHYS DEF": "585",
-      "Spell DEF": "585",
-      "Monster DMG Reduction": "75.3%",
-      "CRIT ATK DMG Boost": "92.9%"
+      "PHYS DEF": "542",
+      "Spell DEF": "542",
+      "Monster DMG Reduction": "69.8%",
+      "CRIT ATK DMG Boost": "86.1%"
      },
      "base_stats_num": {
-      "PHYS DEF": 585,
-      "Spell DEF": 585,
-      "Monster DMG Reduction": 75.3,
-      "CRIT ATK DMG Boost": 92.9
+      "PHYS DEF": 542,
+      "Spell DEF": 542,
+      "Monster DMG Reduction": 69.8,
+      "CRIT ATK DMG Boost": 86.1
      },
      "additional": {
-      "CRIT ATK DMG Boost": "1.8%",
-      "Boss DMG Reduction": "0.9%",
-      "All DMG Reduction": "2.7%",
-      "Stun Success Boost": "1.5%",
-      "Basic ATK DMG Boost": "0.4%"
+      "CRIT DMG Reduction": "1.2%",
+      "Bash DMG Reduction": "1.6%",
+      "Monster DMG Reduction": "0.5%",
+      "Stun RES Boost": "2.2%",
+      "Debilitation Success Boost": "10.4%"
      },
      "additional_num": {
-      "CRIT ATK DMG Boost": 1.8,
-      "Boss DMG Reduction": 0.9,
-      "All DMG Reduction": 2.7,
-      "Stun Success Boost": 1.5,
-      "Basic ATK DMG Boost": 0.4
+      "CRIT DMG Reduction": 1.2,
+      "Bash DMG Reduction": 1.6,
+      "Monster DMG Reduction": 0.5,
+      "Stun RES Boost": 2.2,
+      "Debilitation Success Boost": 10.4
      },
      "additional_rarity": {
-      "CRIT ATK DMG Boost": "B",
-      "Boss DMG Reduction": "B",
-      "All DMG Reduction": "S",
-      "Stun Success Boost": "C",
-      "Basic ATK DMG Boost": "B"
+      "CRIT DMG Reduction": "C",
+      "Bash DMG Reduction": "C",
+      "Monster DMG Reduction": "C",
+      "Stun RES Boost": "B",
+      "Debilitation Success Boost": "S"
      },
      "primal_force_header": false,
      "more_below": false,
@@ -4653,56 +4999,53 @@
      "page_name": "armor",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 255,
+      "bright": 253,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/kuys_item_armor_bottom-left.png"
     },
     {
      "slot": "boots",
-     "name": "True Demon Combat Boots",
-     "enhance": 8,
+     "name": "Spirit Suppression Martial Uniform Shoes",
+     "enhance": 7,
      "grade": "Epic",
      "bound": true,
      "tier": null,
-     "power": 3908,
+     "power": 3560,
      "power_base": 1855,
-     "power_bonus": 2053,
-     "item_type": "Lancer Boots",
+     "power_bonus": 1705,
+     "item_type": "Arbalist Boots",
      "base_stats": {
-      "PHYS DEF": "291",
-      "EVA": "258",
-      "All ATK DMG Boost": "18.5%",
-      "HP": "6,820"
+      "PHYS DEF": "270",
+      "EVA": "239",
+      "All ATK DMG Boost": "17.1%",
+      "HP": "6,321"
      },
      "base_stats_num": {
-      "PHYS DEF": 291,
-      "EVA": 258,
-      "All ATK DMG Boost": 18.5,
-      "HP": 6820
+      "PHYS DEF": 270,
+      "EVA": 239,
+      "All ATK DMG Boost": 17.1,
+      "HP": 6321
      },
      "additional": {
-      "CRIT ATK DMG Boost": "1.2%",
-      "Bash DMG Reduction": "4.8%",
-      "Monster ATK DMG Boost": "1.5%",
-      "Boss DMG Reduction": "0.6%",
-      "Knockdown Success Boost": "2.2%"
+      "Monster ATK DMG Boost": "0.7%",
+      "Skill ATK DMG Boost": "1.5%",
+      "All DMG Reduction": "0.4%",
+      "Hunting EXP Boost": "1.5%"
      },
      "additional_num": {
-      "CRIT ATK DMG Boost": 1.2,
-      "Bash DMG Reduction": 4.8,
-      "Monster ATK DMG Boost": 1.5,
-      "Boss DMG Reduction": 0.6,
-      "Knockdown Success Boost": 2.2
+      "Monster ATK DMG Boost": 0.7,
+      "Skill ATK DMG Boost": 1.5,
+      "All DMG Reduction": 0.4,
+      "Hunting EXP Boost": 1.5
      },
      "additional_rarity": {
-      "CRIT ATK DMG Boost": "C",
-      "Bash DMG Reduction": "A",
-      "Monster ATK DMG Boost": "A",
-      "Boss DMG Reduction": "C",
-      "Knockdown Success Boost": "B"
+      "Monster ATK DMG Boost": "B",
+      "Skill ATK DMG Boost": "A",
+      "All DMG Reduction": "B",
+      "Hunting EXP Boost": "A"
      },
      "primal_force_header": false,
      "more_below": false,
@@ -4712,7 +5055,7 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 254,
+      "bright": 245,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -4773,7 +5116,7 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 251,
+      "bright": 253,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -4834,7 +5177,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/kuys_item_accessories_top-right.png"
     },
@@ -4956,11 +5299,11 @@
     },
     {
      "slot": "ring",
-     "name": "Heavenly Connection Legendary",
-     "enhance": null,
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
      "grade": "Legendary",
      "bound": true,
-     "tier": "I",
+     "tier": null,
      "power": 5363,
      "power_base": 2958,
      "power_bonus": 2405,
@@ -5005,10 +5348,10 @@
      "page_name": "accessories",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 250,
+      "bright": 246,
       "settled": true,
-      "reread": true,
-      "waited_s": 0.16
+      "reread": false,
+      "waited_s": 0.15
      },
      "crop": "items/kuys_item_accessories_bottom-left.png"
     },
@@ -5067,7 +5410,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/kuys_item_accessories_bottom-right.png"
     }
@@ -5079,8 +5422,8 @@
     "train": "kuys_train.png"
    },
    "power_check": {
-    "header": 365219,
-    "general": 365219,
+    "header": 339769,
+    "general": 339769,
     "rereads": 0
    },
    "name_source": "copy_name",
@@ -5134,8 +5477,10 @@
     "train.divine_chart.Gangrim": 1.0,
     "class": 1.0
    },
-   "read_at": "2026-12-12T13:36:43-08:00",
-   "scan_seconds": 32.9
+   "read_at": "2026-12-12T22:17:02-08:00",
+   "scan_seconds": 32.9,
+   "items_source": "2026-12-12 22:14",
+   "items_partial_scan": true
   },
   {
    "rank": 7,
@@ -6048,13 +6393,15 @@
     "class": 1.0
    },
    "read_at": "2026-12-12T13:42:01-08:00",
-   "scan_seconds": 29.0
+   "scan_seconds": 29.0,
+   "items_source": "2026-12-12 13:45 (carried over)",
+   "items_partial_scan": true
   },
   {
    "rank": 8,
    "name": "Slush",
    "best_power": 346576,
-   "best_power_at": "2026-12-12T13:37:14-08:00",
+   "best_power_at": "2026-12-12T22:17:32-08:00",
    "last_seen_rank": 6,
    "last_seen_rank_date": "2026-12-12",
    "slug": "slush",
@@ -6119,14 +6466,14 @@
      "One Earth": "Tier 2",
      "United Protection": "Tier 2"
     },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(24 stat(s))"
+    },
     "divine_chart": {
      "Hwayang": "27",
      "Haryeon": "11",
      "Yuwoon": "10",
      "Gangrim": "10"
-    },
-    "divine_dragon_descent": {
-     "Pressure Points": "6 unlocked(24 stat(s))"
     }
    },
    "train_numeric": {
@@ -6192,13 +6539,12 @@
     "differs": false,
     "diff_regions": [],
     "power_by_set": null,
-    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
     "diff_scores": {
      "Magic Stone": 0.03,
-     "Spirit": 0.49,
-     "Magical Soul Orb": 0.08,
+     "Spirit": 0.4,
+     "Magical Soul Orb": 0.13,
      "Ancient Treasure": 0.0,
-     "gear ring (info only)": 5.77
+     "gear ring (info only)": 5.85
     }
    },
    "temp_items": null,
@@ -6284,10 +6630,10 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 246,
+      "bright": 254,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/slush_item_armor_top-left.png"
     },
@@ -6447,10 +6793,10 @@
      "page_name": "armor",
      "pos": "mid-right",
      "read_quality": {
-      "bright": 255,
+      "bright": 253,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/slush_item_armor_mid-right.png"
     },
@@ -6506,7 +6852,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/slush_item_armor_bottom-left.png"
     },
@@ -6559,7 +6905,7 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 247,
+      "bright": 246,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -6830,7 +7176,7 @@
      "page_name": "accessories",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 246,
+      "bright": 249,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -6888,7 +7234,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/slush_item_accessories_bottom-right.png"
     }
@@ -6955,30 +7301,32 @@
     "train.divine_chart.Gangrim": 1.0,
     "class": 1.0
    },
-   "read_at": "2026-12-12T13:37:14-08:00",
-   "scan_seconds": 30.7
+   "read_at": "2026-12-12T22:17:32-08:00",
+   "scan_seconds": 30.7,
+   "items_source": "2026-12-12 22:14",
+   "items_partial_scan": true
   },
   {
    "rank": 9,
    "name": "BDL MegaBada",
-   "best_power": 337856,
-   "best_power_at": "2026-12-12T13:38:21-08:00",
+   "best_power": 343066,
+   "best_power_at": "2026-12-12T22:18:32-08:00",
    "last_seen_rank": 8,
    "last_seen_rank_date": "2026-12-12",
    "slug": "bdl-megabada",
    "is_me": false,
-   "level": 129,
-   "profile_power": 337856,
+   "level": 130,
+   "profile_power": 343066,
    "list_power": 332789,
-   "power": 337856,
+   "power": 343066,
    "prev_power": null,
-   "class": null,
+   "class": "Arbalist",
    "main_class": null,
    "class_switch": null,
    "possible_leveling_alt": null,
    "clan": "BADALHOKAS",
    "clan_position": "Leader",
-   "alias": "caqaspy",
+   "alias": "cacaspy",
    "rankings": {
     "Level": "8",
     "Power Score": "8",
@@ -6996,15 +7344,15 @@
      "Northern Profound Art": "Tier 2",
      "Toad Stance": "Tier 7"
     },
-    "solitude": "Tier 195(Limbo Realm Stage 4)",
+    "solitude": "Tier 203(Limbo Realm Stage 5)",
     "conquests": {
-     "Tower of Conquest": "Stage 16",
-     "Forge": "Stage 14",
-     "Mine": "Stage 14",
-     "Millennial Tree": "Stage 15",
-     "Training Sanctum": "Stage 16",
-     "Tower of Quintessence": "Stage 15",
-     "Tower of Victory": "Stage 15",
+     "Tower of Conquest": "Stage 17",
+     "Forge": "Stage 15",
+     "Mine": "Stage 15",
+     "Millennial Tree": "Stage 16",
+     "Training Sanctum": "Stage 17",
+     "Tower of Quintessence": "Stage 16",
+     "Tower of Victory": "Stage 16",
      "Holy Shrine": "Stage 11",
      "Portal": "Stage 10",
      "Sanctuary of Hydra": "Stage 1"
@@ -7022,19 +7370,19 @@
      "pvp": "152"
     },
     "cosmic_harmony": {
-     "Heaven and Earth": "Tier 2",
+     "Heaven and Earth": "Tier 3",
      "Heavenly Worship": "Tier 2",
      "One Earth": "Tier 2",
      "United Protection": "Tier 1"
     },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(28 stat(s))"
+    },
     "divine_chart": {
-     "Hwayang": "20",
+     "Hwayang": "25",
      "Haryeon": null,
      "Yuwoon": "4",
      "Gangrim": "3"
-    },
-    "divine_dragon_descent": {
-     "Pressure Points": "6 unlocked(28 stat(s))"
     }
    },
    "train_numeric": {
@@ -7048,18 +7396,18 @@
      "Toad Stance": 7
     },
     "solitude": {
-     "tier": 195,
+     "tier": 203,
      "realm": "Limbo Realm",
-     "realm_stage": 4
+     "realm_stage": 5
     },
     "conquests": {
-     "Tower of Conquest": 16,
-     "Forge": 14,
-     "Mine": 14,
-     "Millennial Tree": 15,
-     "Training Sanctum": 16,
-     "Tower of Quintessence": 15,
-     "Tower of Victory": 15,
+     "Tower of Conquest": 17,
+     "Forge": 15,
+     "Mine": 15,
+     "Millennial Tree": 16,
+     "Training Sanctum": 17,
+     "Tower of Quintessence": 16,
+     "Tower of Victory": 16,
      "Holy Shrine": 11,
      "Portal": 10,
      "Sanctuary of Hydra": 1
@@ -7077,7 +7425,7 @@
      "pvp": 152
     },
     "cosmic_harmony": {
-     "Heaven and Earth": 2,
+     "Heaven and Earth": 3,
      "Heavenly Worship": 2,
      "One Earth": 2,
      "United Protection": 1
@@ -7089,7 +7437,7 @@
      }
     },
     "divine_chart": {
-     "Hwayang": 20,
+     "Hwayang": 25,
      "Haryeon": null,
      "Yuwoon": 4,
      "Gangrim": 3
@@ -7100,13 +7448,12 @@
     "differs": false,
     "diff_regions": [],
     "power_by_set": null,
-    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
     "diff_scores": {
-     "Magic Stone": 0.07,
-     "Spirit": 0.79,
-     "Magical Soul Orb": 0.19,
+     "Magic Stone": 0.0,
+     "Spirit": 0.94,
+     "Magical Soul Orb": 0.06,
      "Ancient Treasure": 0.0,
-     "gear ring (info only)": 3.7
+     "gear ring (info only)": 3.61
     }
    },
    "temp_items": null,
@@ -7116,19 +7463,17 @@
     "reasons": []
    },
    "page_power": {
-    "armor": 15701,
+    "armor": 23531,
     "accessories": 21182
    },
    "ring_pages": {
     "armor": {
      "toggle": 1,
      "slots": 6,
-     "read": 4,
-     "empty": 1,
-     "unread": [
-      "bottom-right"
-     ],
-     "circles_detected": 3
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 4
     },
     "circles_changed_after_toggle": 6,
     "accessory": {
@@ -7147,13 +7492,60 @@
    "items": [
     {
      "slot": "weapon",
+     "name": "Beyond Spacetime Bow",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 4257,
+     "power_base": 2213,
+     "power_bonus": 2044,
+     "item_type": "Arbalist Weapon",
+     "base_stats": {
+      "PHYS ATK": "1,063",
+      "Accuracy": "239",
+      "Skill ATK DMG Boost": "52.8%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 1063,
+      "Accuracy": 239,
+      "Skill ATK DMG Boost": 52.8
+     },
+     "additional": {
+      "Bash DMG Reduction": "1.6%",
+      "Stun RES Boost": "1.5%",
+      "Silence RES Boost": "2.2%",
+      "Hunting EXP Boost": "1.5%",
+      "Basic ATK DMG Boost": "0.9%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 1.6,
+      "Stun RES Boost": 1.5,
+      "Silence RES Boost": 2.2,
+      "Hunting EXP Boost": 1.5,
+      "Basic ATK DMG Boost": 0.9
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "C",
+      "Stun RES Boost": "C",
+      "Silence RES Boost": "B",
+      "Hunting EXP Boost": "A",
+      "Basic ATK DMG Boost": "A"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 1,
      "page": 1,
      "page_name": "armor",
      "pos": "top-left",
-     "idx": 1,
-     "empty": true,
-     "name": null,
-     "reason": "no gear circle at this slot and no tooltip after retries (circle evidence 4)"
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/bdl-megabada_item_armor_top-left.png"
     },
     {
      "slot": "bottoms",
@@ -7207,7 +7599,7 @@
      "page_name": "armor",
      "pos": "top-right",
      "read_quality": {
-      "bright": 245,
+      "bright": 246,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -7320,7 +7712,7 @@
      "page_name": "armor",
      "pos": "mid-right",
      "read_quality": {
-      "bright": 248,
+      "bright": 247,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -7382,9 +7774,65 @@
       "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/bdl-megabada_item_armor_bottom-left.png"
+    },
+    {
+     "slot": "boots",
+     "name": "Spirit Suppression Martial Uniform Shoes",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3573,
+     "power_base": 1855,
+     "power_bonus": 1718,
+     "item_type": "Arbalist Boots",
+     "base_stats": {
+      "PHYS DEF": "270",
+      "EVA": "239",
+      "All ATK DMG Boost": "17.1%",
+      "HP": "6,321"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 270,
+      "EVA": 239,
+      "All ATK DMG Boost": 17.1,
+      "HP": 6321
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "1.2%",
+      "BOSS ATK DMG Boost": "0.9%",
+      "Silence RES Boost": "2.2%",
+      "Hunting EXP Boost": "0.75%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 1.2,
+      "BOSS ATK DMG Boost": 0.9,
+      "Silence RES Boost": 2.2,
+      "Hunting EXP Boost": 0.75
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "C",
+      "BOSS ATK DMG Boost": "B",
+      "Silence RES Boost": "B",
+      "Hunting EXP Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.89,
+     "idx": 6,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 232,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/bdl-megabada_item_armor_bottom-right.png"
     },
     {
      "slot": "necklace",
@@ -7443,7 +7891,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/bdl-megabada_item_accessories_top-left.png"
     },
@@ -7499,7 +7947,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/bdl-megabada_item_accessories_top-right.png"
     },
@@ -7559,7 +8007,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/bdl-megabada_item_accessories_mid-left.png"
     },
@@ -7618,7 +8066,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/bdl-megabada_item_accessories_mid-right.png"
     },
@@ -7677,7 +8125,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/bdl-megabada_item_accessories_bottom-left.png"
     },
@@ -7724,12 +8172,6 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "additional",
-       "value": "44"
-      }
-     ],
      "power_conf": 0.83,
      "idx": 6,
      "page": 2,
@@ -7751,12 +8193,12 @@
     "train": "bdl-megabada_train.png"
    },
    "power_check": {
-    "header": 337856,
-    "general": 337856,
+    "header": 343066,
+    "general": 343066,
     "rereads": 0
    },
    "name_source": "copy_name",
-   "class_source": null,
+   "class_source": "weapon_type",
    "confidence": {
     "name": 1.0,
     "level": 1.0,
@@ -7806,22 +8248,24 @@
     "train.divine_chart.Gangrim": 1.0,
     "class": 0.0
    },
-   "read_at": "2026-12-12T13:38:21-08:00",
-   "scan_seconds": 35.1
+   "read_at": "2026-12-12T22:18:32-08:00",
+   "scan_seconds": 35.1,
+   "items_source": "2026-12-12 22:14",
+   "items_partial_scan": true
   },
   {
    "rank": 10,
    "name": "LEPRECHAUN",
-   "best_power": 331883,
-   "best_power_at": "2026-12-12T13:38:52-08:00",
+   "best_power": 333526,
+   "best_power_at": "2026-12-12T22:19:05-08:00",
    "last_seen_rank": 9,
    "last_seen_rank_date": "2026-12-12",
    "slug": "leprechaun",
    "is_me": false,
    "level": 121,
-   "profile_power": 331883,
+   "profile_power": 333526,
    "list_power": 330291,
-   "power": 331883,
+   "power": 333526,
    "prev_power": null,
    "class": "Lancer",
    "main_class": null,
@@ -7878,14 +8322,14 @@
      "One Earth": "Tier 1",
      "United Protection": "Tier 1"
     },
+    "divine_dragon_descent": {
+     "Pressure Points": "3 unlocked(10 stat(s))"
+    },
     "divine_chart": {
      "Hwayang": "12",
      "Haryeon": "5",
      "Yuwoon": "o",
      "Gangrim": null
-    },
-    "divine_dragon_descent": {
-     "Pressure Points": "3 unlocked(10 stat(s))"
     }
    },
    "train_numeric": {
@@ -7951,13 +8395,13 @@
     "differs": false,
     "diff_regions": [],
     "power_by_set": null,
-    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
     "diff_scores": {
-     "Magic Stone": 0.02,
-     "Spirit": 0.08,
-     "Magical Soul Orb": 0.12,
+     "Magic Stone": 0.03,
+     "Spirit": 0.22,
+     "Mystical Piece": 0.09,
+     "Magical Soul Orb": 0.18,
      "Ancient Treasure": 0.0,
-     "gear ring (info only)": 3.51
+     "gear ring (info only)": 3.22
     }
    },
    "temp_items": null,
@@ -8048,7 +8492,7 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 255,
+      "bright": 253,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -8104,7 +8548,7 @@
      "page_name": "armor",
      "pos": "top-right",
      "read_quality": {
-      "bright": 250,
+      "bright": 249,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -8163,7 +8607,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.17
      },
      "crop": "items/leprechaun_item_armor_mid-left.png"
     },
@@ -8328,10 +8772,10 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 252,
+      "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/leprechaun_item_armor_bottom-right.png"
     },
@@ -8386,10 +8830,10 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 246,
+      "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/leprechaun_item_accessories_top-left.png"
     },
@@ -8605,6 +9049,12 @@
      },
      "primal_force_header": false,
      "more_below": false,
+     "unread_rows": [
+      {
+       "part": "additional",
+       "value": "44"
+      }
+     ],
      "power_conf": 0.8,
      "idx": 5,
      "page": 2,
@@ -8614,7 +9064,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/leprechaun_item_accessories_bottom-left.png"
     },
@@ -8668,7 +9118,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/leprechaun_item_accessories_bottom-right.png"
     }
@@ -8680,8 +9130,8 @@
     "train": "leprechaun_train.png"
    },
    "power_check": {
-    "header": 331883,
-    "general": 331883,
+    "header": 333526,
+    "general": 333526,
     "rereads": 0
    },
    "name_source": "copy_name",
@@ -8735,8 +9185,10 @@
     "train.divine_chart.Gangrim": 0.0,
     "class": 1.0
    },
-   "read_at": "2026-12-12T13:38:52-08:00",
-   "scan_seconds": 30.8
+   "read_at": "2026-12-12T22:19:05-08:00",
+   "scan_seconds": 30.8,
+   "items_source": "2026-12-12 22:14",
+   "items_partial_scan": true
   },
   {
    "rank": 11,
@@ -9508,7 +9960,9 @@
     "class": 1.0
    },
    "read_at": "2026-12-12T13:41:00-08:00",
-   "scan_seconds": 36.4
+   "scan_seconds": 36.4,
+   "items_source": "2026-12-12 13:45 (carried over)",
+   "items_partial_scan": true
   },
   {
    "rank": 12,
@@ -10413,7 +10867,9 @@
     "class": 1.0
    },
    "read_at": "2026-12-12T13:41:32-08:00",
-   "scan_seconds": 31.1
+   "scan_seconds": 31.1,
+   "items_source": "2026-12-12 13:45 (carried over)",
+   "items_partial_scan": true
   },
   {
    "rank": 13,
@@ -11253,7 +11709,9 @@
     "class": 1.0
    },
    "read_at": "2026-12-12T13:39:21-08:00",
-   "scan_seconds": 28.3
+   "scan_seconds": 28.3,
+   "items_source": "2026-12-12 13:45 (carried over)",
+   "items_partial_scan": true
   },
   {
    "rank": 14,
@@ -12190,7 +12648,9 @@
     "class": 1.0
    },
    "read_at": "2026-12-12T13:42:30-08:00",
-   "scan_seconds": 29.1
+   "scan_seconds": 29.1,
+   "items_source": "2026-12-12 13:45 (carried over)",
+   "items_partial_scan": true
   },
   {
    "rank": 15,
@@ -13131,7 +13591,9 @@
     "class": 1.0
    },
    "read_at": "2026-12-12T13:43:00-08:00",
-   "scan_seconds": 29.7
+   "scan_seconds": 29.7,
+   "items_source": "2026-12-12 13:45 (carried over)",
+   "items_partial_scan": true
   },
   {
    "rank": 16,
@@ -14045,7 +14507,9 @@
     "class": 1.0
    },
    "read_at": "2026-12-12T13:39:50-08:00",
-   "scan_seconds": 29.6
+   "scan_seconds": 29.6,
+   "items_source": "2026-12-12 13:45 (carried over)",
+   "items_partial_scan": true
   },
   {
    "rank": 17,
@@ -14986,7 +15450,9 @@
     "class": 1.0
    },
    "read_at": "2026-12-12T13:43:31-08:00",
-   "scan_seconds": 31.0
+   "scan_seconds": 31.0,
+   "items_source": "2026-12-12 13:45 (carried over)",
+   "items_partial_scan": true
   },
   {
    "rank": 18,
@@ -15932,7 +16398,9 @@
     "class": 1.0
    },
    "read_at": "2026-12-12T13:44:03-08:00",
-   "scan_seconds": 32.2
+   "scan_seconds": 32.2,
+   "items_source": "2026-12-12 13:45 (carried over)",
+   "items_partial_scan": true
   },
   {
    "rank": 19,
@@ -16854,7 +17322,9 @@
     "class": 1.0
    },
    "read_at": "2026-12-12T13:45:58-08:00",
-   "scan_seconds": 30.5
+   "scan_seconds": 30.5,
+   "items_source": "2026-12-12 13:45 (carried over)",
+   "items_partial_scan": true
   },
   {
    "rank": 20,
@@ -17769,8 +18239,11 @@
     "class": 1.0
    },
    "read_at": "2026-12-12T13:40:24-08:00",
-   "scan_seconds": 33.9
+   "scan_seconds": 33.9,
+   "items_source": "2026-12-12 13:45 (carried over)",
+   "items_partial_scan": true
   }
  ],
- "scan_id": "2026-12-12_1345"
+ "items_note": "Gear of players whose 22:14 read was missing or partial is carried over from the last full read (1:47 PM).",
+ "scan_id": "2026-12-12_2220"
 }

@@ -1,6 +1,6 @@
 {
  "server": "AEGIS",
- "generated_at": "2026-12-12T13:45:14-08:00",
+ "generated_at": "2026-12-12T22:14:20-08:00",
  "scans": [
   {
    "id": "2026-12-11_2307",
@@ -43,11 +43,198 @@
    "at": "2026-12-12T13:45:14-08:00",
    "source": "scan",
    "players": 20
+  },
+  {
+   "id": "2026-12-12 22:14",
+   "at": "2026-12-12T22:14:20-08:00",
+   "source": "scan",
+   "players": 20
   }
  ],
- "players_tracked": 22,
- "snapshots": 58,
+ "players_tracked": 23,
+ "snapshots": 78,
  "events": [
+  {
+   "id": "cce70c1d1314",
+   "player": "LEPRECHAUN",
+   "slug": "leprechaun",
+   "ts": "2026-12-12T22:19:05-08:00",
+   "prev_ts": "2026-12-12T13:38:52-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 331883,
+   "new": 333526,
+   "delta": 1643,
+   "pct": 0.5,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "fb9f1bdf2285",
+   "player": "BDL MegaBada",
+   "slug": "bdl-megabada",
+   "ts": "2026-12-12T22:18:32-08:00",
+   "prev_ts": "2026-12-12T13:38:21-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 337856,
+   "new": 343066,
+   "delta": 5210,
+   "pct": 1.54,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "dd7f4a039a46",
+   "player": "BDL MegaBada",
+   "slug": "bdl-megabada",
+   "ts": "2026-12-12T22:18:32-08:00",
+   "prev_ts": "2026-12-12T13:38:21-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 129,
+   "new": 130,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "8eb0a1f8caee",
+   "player": "Anom",
+   "slug": "anom",
+   "ts": "2026-12-12T22:18:04-08:00",
+   "prev_ts": "2026-12-12T13:37:46-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 383285,
+   "new": 369723,
+   "delta": -13562,
+   "pct": -3.54,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "d26bbea2cce0",
+   "player": "kuys",
+   "slug": "kuys",
+   "ts": "2026-12-12T22:17:02-08:00",
+   "prev_ts": "2026-12-12T13:36:43-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 365219,
+   "new": 339769,
+   "delta": -25450,
+   "pct": -6.97,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "ef2930797190",
+   "player": "kuys",
+   "slug": "kuys",
+   "ts": "2026-12-12T22:17:02-08:00",
+   "prev_ts": "2026-12-12T13:36:43-08:00",
+   "type": "class",
+   "confidence": "high",
+   "old": "Lancer",
+   "new": "Arbalist",
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "b7d5035c766f",
+   "player": "Lord Gera",
+   "slug": "lord-gera",
+   "ts": "2026-12-12T22:16:31-08:00",
+   "prev_ts": "2026-12-12T13:36:11-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 368190,
+   "new": 376002,
+   "delta": 7812,
+   "pct": 2.12,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "71942efa9d9b",
+   "player": "Niel Cash",
+   "slug": "niel-cash",
+   "ts": "2026-12-12T22:16:02-08:00",
+   "prev_ts": "2026-12-12T13:35:41-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 374610,
+   "new": 364497,
+   "delta": -10113,
+   "pct": -2.7,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "fab8fd339a8e",
+   "player": "28383283",
+   "slug": "28383283",
+   "ts": "2026-12-12T22:15:29-08:00",
+   "prev_ts": "2026-12-12T13:35:10-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 421916,
+   "new": 406868,
+   "delta": -15048,
+   "pct": -3.57,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "f33c5a1f25fb",
+   "player": "28383283",
+   "slug": "28383283",
+   "ts": "2026-12-12T22:15:29-08:00",
+   "prev_ts": "2026-12-12T13:35:10-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 135,
+   "new": 136,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "c0216831a46b",
+   "player": "SHEIKZADATV",
+   "slug": "sheikzadatv",
+   "ts": "2026-12-12T22:14:59-08:00",
+   "prev_ts": "2026-12-12T13:34:49-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 410223,
+   "new": 415550,
+   "delta": 5327,
+   "pct": 1.3,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
   {
    "id": "1fc229391d8a",
    "player": "Valkyria",

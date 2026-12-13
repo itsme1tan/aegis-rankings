@@ -187,7 +187,7 @@ const A = (() => {
   function scanPicker(index, cur, onChange) {
     if (!index.scans.length) return '';
     const opts = index.scans.slice().reverse().map(s => '<option value="' + esc(s.id) + '"' + (s.id === cur ? ' selected' : '') + '>' +
-      esc(fmtPT(s.scanned_at)) + ' (' + s.players + ')</option>').join('');
+      esc(new Date(s.scanned_at).toLocaleString('en-US', {timeZone: PT, month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'})) + ' (' + s.players + ')</option>').join('');
     setTimeout(() => { const sel = document.getElementById('scanpick'); if (sel) sel.onchange = () => onChange(sel.value); });
     return '<select id="scanpick" aria-label="Scan">' + opts + '</select>';
   }
@@ -229,6 +229,23 @@ const A = (() => {
       '<span class="evt">' + esc(fmtPT(e.ts)) + '</span></div><div class="evb">' + line + '</div>' + pics + '</div>';
   }
   const loadFeed = () => j('data/feed.json').catch(() => ({events: []}));
-  return {TYPES, eventHTML, loadFeed, esc, isNum, fmt, show, nc, dash, fmtPT, fmtDay, j, qs, norm, loadIndex, loadScan, prevScanId, powerChange, delta,
+  // Carried-over gear: items_source names the scan the gear came from, e.g. "2026-12-12 13:45 (carried over)".
+  // It is carried when that source is not this scan (compare by time, within 2 h of the scan start).
+  function carriedNote(h, scanStart) {
+    const src = h && h.items_source;
+    if (!src || typeof src !== 'string') return '';
+    const marked = /carried over/i.test(src);
+    const m = /^(\d{4}-\d{2}-\d{2}) (\d{2}):(\d{2})/.exec(src);
+    if (!m) return '';
+    const t = new Date(m[1] + 'T' + m[2] + ':' + m[3] + ':00-08:00');
+    const start = new Date(scanStart || h.scanned_at);
+    if (!marked && isNaN(start)) return '';
+    if (!marked && Math.abs(t - start) < 2 * 3600e3) return '';
+    const when = t.toLocaleString('en-US', {timeZone: PT, month: 'short', day: 'numeric'}) + ' ' +
+      t.toLocaleString('en-US', {timeZone: PT, hour: 'numeric', minute: '2-digit'}) + ' PT';
+    return marked ? 'Profile not read in this scan. Profile and gear from the ' + when + ' scan.' : 'Gear from the ' + when + ' scan.';
+  }
+  function carriedShort(h, scanStart) { return carriedNote(h, scanStart) ? 'Gear carried over' : ''; }
+  return {carriedNote, carriedShort, TYPES, eventHTML, loadFeed, esc, isNum, fmt, show, nc, dash, fmtPT, fmtDay, j, qs, norm, loadIndex, loadScan, prevScanId, powerChange, delta,
     names, nm, nmText, slotKey, dedupeItems, itemsOf, badges, classCell, tempGear, statDefs, leaders, chart, header, footer, lightbox, scanPicker, GLABEL, GROUPS, dig, rankNum};
 })();

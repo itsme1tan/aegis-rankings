@@ -295,7 +295,7 @@ def entry_from_scan(p, scan):
         'rank', 'level', 'class', 'main_class', 'class_switch', 'possible_leveling_alt', 'clan',
         'clan_position', 'alias', 'rankings', 'train', 'train_numeric', 'equip_sets', 'temp_items',
         'suspect_temp_gear', 'gear_anomaly', 'is_me', 'best_power', 'best_power_at', 'last_seen_rank',
-        'last_seen_rank_date', 'page_power', 'ring_pages')}
+        'last_seen_rank_date', 'page_power', 'ring_pages', 'items_source', 'items_partial_scan')}
     items, dropped = dedupe_items(p.get('items'))
     gear = [{'set': it.get('page_name') or it.get('set'), 'slot': slot_key(it), 'name': it.get('name'), 'enhance': it.get('enhance'),
              'power': it.get('power')} for it in items]

@@ -5,8 +5,8 @@
   "enzoya"
  ],
  "is_me": true,
- "best_power": 298024,
- "best_power_at": "2026-12-13T10:19:52-08:00",
+ "best_power": 310161,
+ "best_power_at": "2026-12-13T16:50:49-08:00",
  "main_class": null,
  "class_switch": null,
  "possible_leveling_alt": null,
@@ -23,76 +23,76 @@
  "images": {
   "character": {
    "path": "img/enzoya/character.webp",
-   "scan_id": "2026-12-13_1025",
+   "scan_id": "2026-12-13_1650",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/enzoya/equip.webp",
-   "scan_id": "2026-12-13_1025",
+   "scan_id": "2026-12-13_1650",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/enzoya/equip_set2.webp",
-   "scan_id": "2026-12-13_1025",
+   "scan_id": "2026-12-13_1650",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/enzoya/train.webp",
-   "scan_id": "2026-12-13_1025",
+   "scan_id": "2026-12-13_1650",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/enzoya/items/armor_top-left.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "armor_top-right": {
     "path": "img/enzoya/items/armor_top-right.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "armor_mid-left": {
     "path": "img/enzoya/items/armor_mid-left.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "armor_mid-right": {
     "path": "img/enzoya/items/armor_mid-right.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "armor_bottom-left": {
     "path": "img/enzoya/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "armor_bottom-right": {
     "path": "img/enzoya/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "accessories_top-left": {
     "path": "img/enzoya/items/accessories_top-left.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "accessories_top-right": {
     "path": "img/enzoya/items/accessories_top-right.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "accessories_mid-left": {
     "path": "img/enzoya/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "accessories_mid-right": {
     "path": "img/enzoya/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "accessories_bottom-left": {
     "path": "img/enzoya/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "accessories_bottom-right": {
     "path": "img/enzoya/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    }
   }
  },
@@ -1106,6 +1106,280 @@
    "list_power": 327711,
    "profile_power": 298024,
    "power": 298024,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Dragon Frenzy Halberd",
+     "enhance": 5,
+     "power": 8307
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "True Demon Combat Uniform",
+     "enhance": 7,
+     "power": 5418
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Heavenly Thunder Hand Polearm",
+     "enhance": 7,
+     "power": 3226
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "True Demon Combat Gloves",
+     "enhance": 7,
+     "power": 3382
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "True Demon Combat Uniform",
+     "enhance": 7,
+     "power": 4861
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "True Demon Combat Boots",
+     "enhance": 7,
+     "power": 3589
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 5,
+     "power": 5175
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2116
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "power": 5798
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": 2,
+     "power": 950
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Spacetime Ring",
+     "enhance": 8,
+     "power": 4670
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": 3,
+     "power": 1018
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "level": 121,
+   "class": "Lancer",
+   "main_class": null,
+   "class_switch": null,
+   "possible_leveling_alt": null,
+   "clan": "Kaizen",
+   "clan_position": "Leader",
+   "alias": "Leader",
+   "rankings": {
+    "Level": "23",
+    "Power Score": "10",
+    "Codex": "17",
+    "Clan": "13",
+    "Collection Catalog": "16"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 16",
+     "Muscle STR M.": "Tier 12",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 9",
+     "Violet Mist Art": "Locked",
+     "Northern Profound Art": "Tier 4",
+     "Toad Stance": "Tier 9"
+    },
+    "solitude": "Tier 164(Profound Realm Stage 10)",
+    "conquests": {
+     "Tower of Conquest": "Stage 15",
+     "Forge": "Stage 14",
+     "Mine": "Stage 13",
+     "Millennial Tree": "Stage 15",
+     "Training Sanctum": "Stage 15",
+     "Tower of Quintessence": "Stage 14",
+     "Tower of Victory": "Stage 14",
+     "Holy Shrine": "Stage 8",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Locked"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "170",
+     "secondary": "154",
+     "pvp": "159"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Locked",
+     "Heavenly Worship": "Locked",
+     "One Earth": "Locked",
+     "United Protection": "Locked"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(29 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "14",
+     "Haryeon": "15",
+     "Yuwoon": "12",
+     "Gangrim": "10"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 16,
+     "Muscle STR M.": 12,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 9,
+     "Violet Mist Art": null,
+     "Northern Profound Art": 4,
+     "Toad Stance": 9
+    },
+    "solitude": {
+     "tier": 164,
+     "realm": "Profound Realm",
+     "realm_stage": 10
+    },
+    "conquests": {
+     "Tower of Conquest": 15,
+     "Forge": 14,
+     "Mine": 13,
+     "Millennial Tree": 15,
+     "Training Sanctum": 15,
+     "Tower of Quintessence": 14,
+     "Tower of Victory": 14,
+     "Holy Shrine": 8,
+     "Portal": 10,
+     "Sanctuary of Hydra": null
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 170,
+     "secondary": 154,
+     "pvp": 159
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": null,
+     "Heavenly Worship": null,
+     "One Earth": null,
+     "United Protection": null
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 29
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 14,
+     "Haryeon": 15,
+     "Yuwoon": 12,
+     "Gangrim": 10
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "diff_scores": {
+     "Magic Stone": 0.11,
+     "Spirit": 0.42,
+     "Mystical Piece": 0.1,
+     "Magical Soul Orb": 0.17,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 8.29
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": true,
+   "best_power": 310161,
+   "best_power_at": "2026-12-13T16:50:49-08:00",
+   "last_seen_rank": 10,
+   "last_seen_rank_date": "2026-12-13",
+   "page_power": {
+    "armor": 28783,
+    "accessories": 19727
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-13 16:48",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-13_1650",
+   "scanned_at": "2026-12-13T16:38:25-08:00",
+   "read_at": "2026-12-13T16:48:39-08:00",
+   "list_power": 327711,
+   "profile_power": 310161,
+   "power": 310161,
    "items": [
     {
      "slot": "weapon",
@@ -1150,10 +1424,10 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 251,
+      "bright": 253,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/enzoya_item_armor_top-left.png"
     },
@@ -1202,10 +1476,10 @@
      "page_name": "armor",
      "pos": "top-right",
      "read_quality": {
-      "bright": 248,
+      "bright": 249,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/enzoya_item_armor_top-right.png"
     },
@@ -1256,10 +1530,10 @@
      "page_name": "armor",
      "pos": "mid-left",
      "read_quality": {
-      "bright": 254,
+      "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/enzoya_item_armor_mid-left.png"
     },
@@ -1320,8 +1594,8 @@
      "name": "True Demon Combat Uniform",
      "enhance": 7,
      "grade": "Epic",
-     "bound": null,
-     "tier": null,
+     "bound": true,
+     "tier": "IV",
      "power": 4861,
      "power_base": 2539,
      "power_bonus": 2322,
@@ -1356,7 +1630,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.22
      },
      "crop": "items/enzoya_item_armor_bottom-left.png"
     },
@@ -1449,7 +1723,7 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 254,
+      "bright": 255,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -1596,46 +1870,43 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/enzoya_item_accessories_mid-right.png"
     },
     {
      "slot": "ring",
-     "name": "Spacetime Ring",
-     "enhance": 8,
-     "grade": "Epic",
-     "bound": null,
-     "tier": null,
-     "power": 4670,
-     "power_base": 2224,
-     "power_bonus": 2446,
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": "I",
+     "power": 5293,
+     "power_base": 2958,
+     "power_bonus": 2335,
      "item_type": "Common Ring",
      "base_stats": {
-      "PHYS ATK": "579",
-      "Spell ATK": "579"
+      "PHYS ATK": "599",
+      "Spell ATK": "599"
      },
      "base_stats_num": {
-      "PHYS ATK": 579,
-      "Spell ATK": 579
+      "PHYS ATK": 599,
+      "Spell ATK": 599
      },
      "additional": {
-      "PvP ATK DMG Boost": "0.4%",
-      "BOSS ATK DMG Boost": "0.9%",
-      "Knockdown Success Boost": "1.5%",
-      "Knockdown RES Boost": "4.5%"
+      "Boss ATK DMG Boost": "0.6%",
+      "Skill ATK DMG Boost": "0.7%",
+      "Silence RES Boost": "2.2%"
      },
      "additional_num": {
-      "PvP ATK DMG Boost": 0.4,
-      "BOSS ATK DMG Boost": 0.9,
-      "Knockdown Success Boost": 1.5,
-      "Knockdown RES Boost": 4.5
+      "Boss ATK DMG Boost": 0.6,
+      "Skill ATK DMG Boost": 0.7,
+      "Silence RES Boost": 2.2
      },
      "additional_rarity": {
-      "PvP ATK DMG Boost": "C",
-      "BOSS ATK DMG Boost": "B",
-      "Knockdown Success Boost": "C",
-      "Knockdown RES Boost": "A"
+      "Boss ATK DMG Boost": "C",
+      "Skill ATK DMG Boost": "B",
+      "Silence RES Boost": "B"
      },
      "primal_force_header": false,
      "more_below": false,
@@ -1645,10 +1916,10 @@
      "page_name": "accessories",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 255,
+      "bright": 246,
       "settled": true,
-      "reread": false,
-      "waited_s": 0.16
+      "reread": true,
+      "waited_s": 0.15
      },
      "crop": "items/enzoya_item_accessories_bottom-left.png"
     },
@@ -1771,9 +2042,9 @@
     {
      "set": "accessories",
      "slot": "Ring",
-     "name": "Spacetime Ring",
-     "enhance": 8,
-     "power": 4670
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "power": 5293
     },
     {
      "set": "accessories",
@@ -1974,6 +2245,55 @@
      "better": true
     }
    ]
+  },
+  {
+   "from_scan": "2026-12-13_1025",
+   "to_scan": "2026-12-13_1650",
+   "scanned_at": "2026-12-13T16:38:25-08:00",
+   "changes": [
+    {
+     "stat": "Best power",
+     "from": 298024,
+     "to": 310161,
+     "delta": 12137,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 120,
+     "to": 121,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 298024,
+     "to": 310161,
+     "delta": 12137,
+     "better": true
+    },
+    {
+     "stat": "Gear Ring",
+     "from": "Spacetime Ring",
+     "to": "Heavenly Connection Ring",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Divine Chart: Haryeon",
+     "from": 14,
+     "to": 15,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Training: Constitution",
+     "from": 15,
+     "to": 16,
+     "delta": 1,
+     "better": true
+    }
+   ]
   }
  ],
  "scanner_changes": [
@@ -1993,6 +2313,18 @@
     "solitude: tier 155 -> 164 (+9)",
     "training: Muscle STR M. 11 -> 12 (+1)",
     "training: Toad Stance 7 -> 9 (+2)"
+   ]
+  },
+  {
+   "scan": "2026-12-13",
+   "scanned_at": "2026-12-13T16:48:39-08:00",
+   "changes": [
+    "Level 120 -> 121 (+1)",
+    "Power 298,024 -> 310,161 (+12,137)",
+    "divine_chart: Haryeon 14 -> 15 (+1)",
+    "training: Constitution 15 -> 16 (+1)",
+    "Equip changed: Magic Stone",
+    "Equip changed: Spirit"
    ]
   }
  ]

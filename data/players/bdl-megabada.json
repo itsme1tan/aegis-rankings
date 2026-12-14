@@ -5,8 +5,8 @@
   "BDL MegaBada"
  ],
  "is_me": false,
- "best_power": 343066,
- "best_power_at": "2026-12-12T22:18:32-08:00",
+ "best_power": 353422,
+ "best_power_at": "2026-12-13T16:41:40-08:00",
  "main_class": null,
  "class_switch": null,
  "possible_leveling_alt": null,
@@ -18,81 +18,85 @@
   {
    "class": "Arbalist",
    "scan_id": "2026-12-12"
+  },
+  {
+   "class": "Warrior",
+   "scan_id": "2026-12-13_1650"
   }
  ],
  "images": {
   "character": {
    "path": "img/bdl-megabada/character.webp",
-   "scan_id": "2026-12-13_1025",
+   "scan_id": "2026-12-13_1650",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/bdl-megabada/equip.webp",
-   "scan_id": "2026-12-13_1025",
+   "scan_id": "2026-12-13_1650",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/bdl-megabada/equip_set2.webp",
-   "scan_id": "2026-12-13_1025",
+   "scan_id": "2026-12-13_1650",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/bdl-megabada/train.webp",
-   "scan_id": "2026-12-13_1025",
+   "scan_id": "2026-12-13_1650",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/bdl-megabada/items/armor_top-left.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "armor_top-right": {
     "path": "img/bdl-megabada/items/armor_top-right.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "armor_mid-left": {
     "path": "img/bdl-megabada/items/armor_mid-left.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "armor_mid-right": {
     "path": "img/bdl-megabada/items/armor_mid-right.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "armor_bottom-left": {
     "path": "img/bdl-megabada/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "armor_bottom-right": {
     "path": "img/bdl-megabada/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "accessories_top-left": {
     "path": "img/bdl-megabada/items/accessories_top-left.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "accessories_top-right": {
     "path": "img/bdl-megabada/items/accessories_top-right.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "accessories_mid-left": {
     "path": "img/bdl-megabada/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "accessories_mid-right": {
     "path": "img/bdl-megabada/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "accessories_bottom-left": {
     "path": "img/bdl-megabada/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "accessories_bottom-right": {
     "path": "img/bdl-megabada/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    }
   }
  },
@@ -1093,703 +1097,6 @@
    "list_power": 332789,
    "profile_power": 343066,
    "power": 343066,
-   "items": [
-    {
-     "slot": "weapon",
-     "name": "Beyond Spacetime Bow",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": "IV",
-     "power": 4257,
-     "power_base": 2213,
-     "power_bonus": 2044,
-     "item_type": "Arbalist Weapon",
-     "base_stats": {
-      "PHYS ATK": "1,063",
-      "Accuracy": "239",
-      "Skill ATK DMG Boost": "52.8%"
-     },
-     "base_stats_num": {
-      "PHYS ATK": 1063,
-      "Accuracy": 239,
-      "Skill ATK DMG Boost": 52.8
-     },
-     "additional": {
-      "Bash DMG Reduction": "1.6%",
-      "Stun RES Boost": "1.5%",
-      "Silence RES Boost": "2.2%",
-      "Hunting EXP Boost": "1.5%",
-      "Basic ATK DMG Boost": "0.9%"
-     },
-     "additional_num": {
-      "Bash DMG Reduction": 1.6,
-      "Stun RES Boost": 1.5,
-      "Silence RES Boost": 2.2,
-      "Hunting EXP Boost": 1.5,
-      "Basic ATK DMG Boost": 0.9
-     },
-     "additional_rarity": {
-      "Bash DMG Reduction": "C",
-      "Stun RES Boost": "C",
-      "Silence RES Boost": "B",
-      "Hunting EXP Boost": "A",
-      "Basic ATK DMG Boost": "A"
-     },
-     "primal_force_header": true,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 1,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "top-left",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.15
-     },
-     "crop": "items/bdl-megabada_item_armor_top-left.png"
-    },
-    {
-     "slot": "bottoms",
-     "name": "Spirit Suppression Martial Uniform Bottom",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 5355,
-     "power_base": 2774,
-     "power_bonus": 2581,
-     "item_type": "Arbalist Bottoms",
-     "base_stats": {
-      "PHYS DEF": "270",
-      "PvP ATK DMG Boost": "18.7%",
-      "EVA": "239",
-      "HP": "12,648"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 270,
-      "PvP ATK DMG Boost": 18.7,
-      "EVA": 239,
-      "HP": 12648
-     },
-     "additional": {
-      "Stun Success Boost": "4.5%",
-      "Debilitation RES Boost": "1.5%",
-      "Silence Success Boost": "2.2%",
-      "Hunting EXP Boost": "0.75%",
-      "Basic ATK DMG Boost": "0.4%"
-     },
-     "additional_num": {
-      "Stun Success Boost": 4.5,
-      "Debilitation RES Boost": 1.5,
-      "Silence Success Boost": 2.2,
-      "Hunting EXP Boost": 0.75,
-      "Basic ATK DMG Boost": 0.4
-     },
-     "additional_rarity": {
-      "Stun Success Boost": "A",
-      "Debilitation RES Boost": "C",
-      "Silence Success Boost": "B",
-      "Hunting EXP Boost": "B",
-      "Basic ATK DMG Boost": "B"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 2,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "top-right",
-     "read_quality": {
-      "bright": 246,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.15
-     },
-     "crop": "items/bdl-megabada_item_armor_top-right.png"
-    },
-    {
-     "slot": "secondary_weapon",
-     "name": "Two Moons Quiver",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": "IV",
-     "power": 2033,
-     "power_base": 1046,
-     "power_bonus": 987,
-     "item_type": "Arbalist Secondary Weapon",
-     "base_stats": {
-      "PHYS ATK": "427",
-      "Basic ATK DMG Boost": "34.6%",
-      "Monster ATK DMG Boost": "36.7%"
-     },
-     "base_stats_num": {
-      "PHYS ATK": 427,
-      "Basic ATK DMG Boost": 34.6,
-      "Monster ATK DMG Boost": 36.7
-     },
-     "additional": {
-      "Monster ATK DMG Boost": "0.5%",
-      "BOSS ATK DMG Boost": "0.9%",
-      "Monster DMG Reduction": "0.7%",
-      "All ATK DMG Boost": "0.9%",
-      "Hunting EXP Boost": "0.5%"
-     },
-     "additional_num": {
-      "Monster ATK DMG Boost": 0.5,
-      "BOSS ATK DMG Boost": 0.9,
-      "Monster DMG Reduction": 0.7,
-      "All ATK DMG Boost": 0.9,
-      "Hunting EXP Boost": 0.5
-     },
-     "additional_rarity": {
-      "Monster ATK DMG Boost": "C",
-      "BOSS ATK DMG Boost": "B",
-      "Monster DMG Reduction": "B",
-      "All ATK DMG Boost": "A",
-      "Hunting EXP Boost": "C"
-     },
-     "primal_force_header": true,
-     "more_below": false,
-     "power_conf": 0.82,
-     "idx": 3,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "mid-left",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.15
-     },
-     "crop": "items/bdl-megabada_item_armor_mid-left.png"
-    },
-    {
-     "slot": "gloves",
-     "name": "Spirit Suppression Martial Uniform Gloves",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 3449,
-     "power_base": 1715,
-     "power_bonus": 1734,
-     "item_type": "Arbalist Gloves",
-     "base_stats": {
-      "Accuracy": "239",
-      "Monster ATK DMG Boost": "69.8%",
-      "PvP ATK DMG Boost": "18.7%",
-      "HP": "6,321"
-     },
-     "base_stats_num": {
-      "Accuracy": 239,
-      "Monster ATK DMG Boost": 69.8,
-      "PvP ATK DMG Boost": 18.7,
-      "HP": 6321
-     },
-     "additional": {
-      "Bash DMG Reduction": "14.4%",
-      "PvP ATK DMG Boost": "0.4%",
-      "Debilitation RES Boost": "1.5%",
-      "Basic ATK DMG Boost": "2.1%"
-     },
-     "additional_num": {
-      "Bash DMG Reduction": 14.4,
-      "PvP ATK DMG Boost": 0.4,
-      "Debilitation RES Boost": 1.5,
-      "Basic ATK DMG Boost": 2.1
-     },
-     "additional_rarity": {
-      "Bash DMG Reduction": "S",
-      "PvP ATK DMG Boost": "C",
-      "Debilitation RES Boost": "C",
-      "Basic ATK DMG Boost": "S"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.72,
-     "idx": 4,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "mid-right",
-     "read_quality": {
-      "bright": 247,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.15
-     },
-     "crop": "items/bdl-megabada_item_armor_mid-right.png"
-    },
-    {
-     "slot": "top",
-     "name": "Spirit Suppression Martial Uniform Top",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 4864,
-     "power_base": 2539,
-     "power_bonus": 2325,
-     "item_type": "Arbalist Top",
-     "base_stats": {
-      "PHYS DEF": "542",
-      "Spell DEF": "542",
-      "Monster DMG Reduction": "69.8%",
-      "CRIT ATK DMG Boost": "86.1%"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 542,
-      "Spell DEF": 542,
-      "Monster DMG Reduction": 69.8,
-      "CRIT ATK DMG Boost": 86.1
-     },
-     "additional": {
-      "Bash ATK DMG Boost": "2.4%",
-      "Monster ATK DMG Boost": "0.7%",
-      "Debilitation Success Boost": "2.2%",
-      "Hunting EXP Boost": "0.75%",
-      "Lucky Drop Chance Boost": "0.75%"
-     },
-     "additional_num": {
-      "Bash ATK DMG Boost": 2.4,
-      "Monster ATK DMG Boost": 0.7,
-      "Debilitation Success Boost": 2.2,
-      "Hunting EXP Boost": 0.75,
-      "Lucky Drop Chance Boost": 0.75
-     },
-     "additional_rarity": {
-      "Bash ATK DMG Boost": "B",
-      "Monster ATK DMG Boost": "B",
-      "Debilitation Success Boost": "B",
-      "Hunting EXP Boost": "B",
-      "Lucky Drop Chance Boost": "B"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 5,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "bottom-left",
-     "read_quality": {
-      "bright": 246,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/bdl-megabada_item_armor_bottom-left.png"
-    },
-    {
-     "slot": "boots",
-     "name": "Spirit Suppression Martial Uniform Shoes",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 3573,
-     "power_base": 1855,
-     "power_bonus": 1718,
-     "item_type": "Arbalist Boots",
-     "base_stats": {
-      "PHYS DEF": "270",
-      "EVA": "239",
-      "All ATK DMG Boost": "17.1%",
-      "HP": "6,321"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 270,
-      "EVA": 239,
-      "All ATK DMG Boost": 17.1,
-      "HP": 6321
-     },
-     "additional": {
-      "CRIT ATK DMG Boost": "1.2%",
-      "BOSS ATK DMG Boost": "0.9%",
-      "Silence RES Boost": "2.2%",
-      "Hunting EXP Boost": "0.75%"
-     },
-     "additional_num": {
-      "CRIT ATK DMG Boost": 1.2,
-      "BOSS ATK DMG Boost": 0.9,
-      "Silence RES Boost": 2.2,
-      "Hunting EXP Boost": 0.75
-     },
-     "additional_rarity": {
-      "CRIT ATK DMG Boost": "C",
-      "BOSS ATK DMG Boost": "B",
-      "Silence RES Boost": "B",
-      "Hunting EXP Boost": "B"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.89,
-     "idx": 6,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "bottom-right",
-     "read_quality": {
-      "bright": 232,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/bdl-megabada_item_armor_bottom-right.png"
-    },
-    {
-     "slot": "necklace",
-     "name": "Heavenly Connection Necklace",
-     "enhance": 6,
-     "grade": "Legendary",
-     "bound": true,
-     "tier": null,
-     "power": 5643,
-     "power_base": 3196,
-     "power_bonus": 2447,
-     "item_type": "Common Necklace",
-     "base_stats": {
-      "PHYS ATK": "599",
-      "CRIT": "515",
-      "Boss DMG Reduction": "81.8%",
-      "CRIT EVA": "515",
-      "MP": "2,149"
-     },
-     "base_stats_num": {
-      "PHYS ATK": 599,
-      "CRIT": 515,
-      "Boss DMG Reduction": 81.8,
-      "CRIT EVA": 515,
-      "MP": 2149
-     },
-     "additional": {
-      "Bash ATK DMG Boost": "1.6%",
-      "Skill ATK DMG Boost": "0.7%",
-      "Stun Success Boost": "2.2%",
-      "Debilitation Success Boost": "1.5%",
-      "Basic ATK DMG Boost": "0.4%"
-     },
-     "additional_num": {
-      "Bash ATK DMG Boost": 1.6,
-      "Skill ATK DMG Boost": 0.7,
-      "Stun Success Boost": 2.2,
-      "Debilitation Success Boost": 1.5,
-      "Basic ATK DMG Boost": 0.4
-     },
-     "additional_rarity": {
-      "Bash ATK DMG Boost": "C",
-      "Skill ATK DMG Boost": "B",
-      "Stun Success Boost": "B",
-      "Debilitation Success Boost": "C",
-      "Basic ATK DMG Boost": "B"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 1,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "top-left",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/bdl-megabada_item_accessories_top-left.png"
-    },
-    {
-     "slot": "earrings",
-     "name": "Spacetime Earrings",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": "IV",
-     "power": 2199,
-     "power_base": 1058,
-     "power_bonus": 1141,
-     "item_type": "Common Earrings",
-     "base_stats": {
-      "PHYS DEF": "220",
-      "Spell DEF": "220",
-      "Basic DMG Reduction": "34.6%",
-      "Monster DMG Reduction": "36.7%"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 220,
-      "Spell DEF": 220,
-      "Basic DMG Reduction": 34.6,
-      "Monster DMG Reduction": 36.7
-     },
-     "additional": {
-      "CRIT DMG Reduction": "1.2%",
-      "Bash ATK DMG Boost": "2.4%",
-      "Monster DMG Reduction": "0.5%",
-      "Silence Success Boost": "1.5%"
-     },
-     "additional_num": {
-      "CRIT DMG Reduction": 1.2,
-      "Bash ATK DMG Boost": 2.4,
-      "Monster DMG Reduction": 0.5,
-      "Silence Success Boost": 1.5
-     },
-     "additional_rarity": {
-      "CRIT DMG Reduction": "C",
-      "Bash ATK DMG Boost": "B",
-      "Monster DMG Reduction": "C",
-      "Silence Success Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 2,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "top-right",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/bdl-megabada_item_accessories_top-right.png"
-    },
-    {
-     "slot": "bracelet",
-     "name": "Spacetime Bracelet",
-     "enhance": 8,
-     "grade": "Epic",
-     "bound": null,
-     "tier": null,
-     "power": 6268,
-     "power_base": 3026,
-     "power_bonus": 3242,
-     "item_type": "Common Bracelet",
-     "base_stats": {
-      "Spell ATK": "579",
-      "Spell DEF": "585",
-      "Bash ATK DMG Boost": "92.9%",
-      "MP": "1,985"
-     },
-     "base_stats_num": {
-      "Spell ATK": 579,
-      "Spell DEF": 585,
-      "Bash ATK DMG Boost": 92.9,
-      "MP": 1985
-     },
-     "additional": {
-      "Bash ATK DMG Boost": "1.6%",
-      "Monster DMG Reduction": "3.5%",
-      "All DMG Reduction": "0.3%",
-      "Lucky Drop Chance Boost": "0.75%",
-      "Basic ATK DMG Boost": "0.4%"
-     },
-     "additional_num": {
-      "Bash ATK DMG Boost": 1.6,
-      "Monster DMG Reduction": 3.5,
-      "All DMG Reduction": 0.3,
-      "Lucky Drop Chance Boost": 0.75,
-      "Basic ATK DMG Boost": 0.4
-     },
-     "additional_rarity": {
-      "Bash ATK DMG Boost": "C",
-      "Monster DMG Reduction": "S",
-      "All DMG Reduction": "C",
-      "Lucky Drop Chance Boost": "B",
-      "Basic ATK DMG Boost": "B"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "grade_source": "title_color",
-     "idx": 3,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "mid-left",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/bdl-megabada_item_accessories_mid-left.png"
-    },
-    {
-     "slot": "medallion",
-     "name": "Crimson Bloom Medallion",
-     "enhance": 6,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 1305,
-     "power_base": 700,
-     "power_bonus": 605,
-     "item_type": "Common Medallion",
-     "base_stats": {
-      "Monster ATK DMG Boost": "37.5%",
-      "CRIT EVA": "245",
-      "Monster Accuracy Boost": "74",
-      "CRIT DMG Reduction": "45.6%"
-     },
-     "base_stats_num": {
-      "Monster ATK DMG Boost": 37.5,
-      "CRIT EVA": 245,
-      "Monster Accuracy Boost": 74,
-      "CRIT DMG Reduction": 45.6
-     },
-     "additional": {
-      "Bash ATK DMG Boost": "2.4%",
-      "BOSS ATK DMG Boost": "0.9%",
-      "All ATK DMG Boost": "0.9%",
-      "Stun Success Boost": "1.5%",
-      "Silence RES Boost": "1.5%"
-     },
-     "additional_num": {
-      "Bash ATK DMG Boost": 2.4,
-      "BOSS ATK DMG Boost": 0.9,
-      "All ATK DMG Boost": 0.9,
-      "Stun Success Boost": 1.5,
-      "Silence RES Boost": 1.5
-     },
-     "additional_rarity": {
-      "Bash ATK DMG Boost": "B",
-      "BOSS ATK DMG Boost": "B",
-      "All ATK DMG Boost": "A",
-      "Stun Success Boost": "C",
-      "Silence RES Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 4,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "mid-right",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/bdl-megabada_item_accessories_mid-right.png"
-    },
-    {
-     "slot": "ring",
-     "name": "Spacetime Ring",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": null,
-     "tier": null,
-     "power": 4328,
-     "power_base": 2224,
-     "power_bonus": 2104,
-     "item_type": "Common Ring",
-     "base_stats": {
-      "PHYS ATK": "536",
-      "Spell ATK": "536",
-      "Boss ATK DMG Boost": "69.8%",
-      "All ATK DMG Boost": "17.1%"
-     },
-     "base_stats_num": {
-      "PHYS ATK": 536,
-      "Spell ATK": 536,
-      "Boss ATK DMG Boost": 69.8,
-      "All ATK DMG Boost": 17.1
-     },
-     "additional": {
-      "CRIT ATK DMG Boost": "1.8%",
-      "All DMG Reduction": "0.3%",
-      "Knockdown RES Boost": "4.5%",
-      "Lucky Drop Chance Boost": "0.75%",
-      "Basic ATK DMG Boost": "0.3%"
-     },
-     "additional_num": {
-      "CRIT ATK DMG Boost": 1.8,
-      "All DMG Reduction": 0.3,
-      "Knockdown RES Boost": 4.5,
-      "Lucky Drop Chance Boost": 0.75,
-      "Basic ATK DMG Boost": 0.3
-     },
-     "additional_rarity": {
-      "CRIT ATK DMG Boost": "B",
-      "All DMG Reduction": "C",
-      "Knockdown RES Boost": "A",
-      "Lucky Drop Chance Boost": "B",
-      "Basic ATK DMG Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 5,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "bottom-left",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/bdl-megabada_item_accessories_bottom-left.png"
-    },
-    {
-     "slot": "charm",
-     "name": "Glide Charm",
-     "enhance": 6,
-     "grade": "Epic",
-     "bound": null,
-     "tier": null,
-     "power": 1439,
-     "power_base": 766,
-     "power_bonus": 673,
-     "item_type": "Common Charm",
-     "base_stats": {
-      "Monster DMG Reduction": "40.9%",
-      "CRIT": "265",
-      "Monster EVA Boost": "83",
-      "Bash ATK DMG Boost": "50.6%"
-     },
-     "base_stats_num": {
-      "Monster DMG Reduction": 40.9,
-      "CRIT": 265,
-      "Monster EVA Boost": 83,
-      "Bash ATK DMG Boost": 50.6
-     },
-     "additional": {
-      "Bash DMG Reduction": "2.4%",
-      "Boss DMG Reduction": "0.6%",
-      "All ATK DMG Boost": "0.9%",
-      "Debilitation RES Boost": "4.5%"
-     },
-     "additional_num": {
-      "Bash DMG Reduction": 2.4,
-      "Boss DMG Reduction": 0.6,
-      "All ATK DMG Boost": 0.9,
-      "Debilitation RES Boost": 4.5
-     },
-     "additional_rarity": {
-      "Bash DMG Reduction": "B",
-      "Boss DMG Reduction": "C",
-      "All ATK DMG Boost": "A",
-      "Debilitation RES Boost": "A"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.83,
-     "idx": 6,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "bottom-right",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.15
-     },
-     "crop": "items/bdl-megabada_item_accessories_bottom-right.png"
-    }
-   ],
    "items_deduped": 0,
    "gear": [
     {
@@ -1868,6 +1175,983 @@
      "name": "Spacetime Ring",
      "enhance": 7,
      "power": 4328
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Glide Charm",
+     "enhance": 6,
+     "power": 1439
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "level": 131,
+   "class": "Warrior",
+   "main_class": null,
+   "class_switch": null,
+   "possible_leveling_alt": null,
+   "clan": "BADALHOKAS",
+   "clan_position": "Leader",
+   "alias": "caqaspy",
+   "rankings": {
+    "Level": "8",
+    "Power Score": "7",
+    "Codex": "27",
+    "Clan": "2",
+    "Collection Catalog": "17"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 18",
+     "Muscle STR M.": "Tier 13",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 3",
+     "Northern Profound Art": "Tier 2",
+     "Toad Stance": "Tier 7"
+    },
+    "solitude": "Tier 203(Limbo Realm Stage 5)",
+    "conquests": {
+     "Tower of Conquest": "Stage 17",
+     "Forge": "Stage 15",
+     "Mine": "Stage 15",
+     "Millennial Tree": "Stage 16",
+     "Training Sanctum": "Stage 17",
+     "Tower of Quintessence": "Stage 16",
+     "Tower of Victory": "Stage 16",
+     "Holy Shrine": "Stage 11",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Stage 1"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "176",
+     "secondary": "75",
+     "pvp": "153"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 3",
+     "Heavenly Worship": "Tier 2",
+     "One Earth": "Tier 2",
+     "United Protection": "Tier 1"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(28 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "25",
+     "Haryeon": null,
+     "Yuwoon": "4",
+     "Gangrim": "3"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 18,
+     "Muscle STR M.": 13,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 3,
+     "Northern Profound Art": 2,
+     "Toad Stance": 7
+    },
+    "solitude": {
+     "tier": 203,
+     "realm": "Limbo Realm",
+     "realm_stage": 5
+    },
+    "conquests": {
+     "Tower of Conquest": 17,
+     "Forge": 15,
+     "Mine": 15,
+     "Millennial Tree": 16,
+     "Training Sanctum": 17,
+     "Tower of Quintessence": 16,
+     "Tower of Victory": 16,
+     "Holy Shrine": 11,
+     "Portal": 10,
+     "Sanctuary of Hydra": 1
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 176,
+     "secondary": 75,
+     "pvp": 153
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 3,
+     "Heavenly Worship": 2,
+     "One Earth": 2,
+     "United Protection": 1
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 28
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 25,
+     "Haryeon": null,
+     "Yuwoon": 4,
+     "Gangrim": 3
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "diff_scores": {
+     "Magic Stone": 0.03,
+     "Spirit": 0.13,
+     "Mystical Piece": 0.13,
+     "Magical Soul Orb": 0.09,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 2.91
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 353422,
+   "best_power_at": "2026-12-13T16:41:40-08:00",
+   "last_seen_rank": 7,
+   "last_seen_rank_date": "2026-12-13",
+   "page_power": {
+    "armor": 23531,
+    "accessories": 21182
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 4
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-13 16:38",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-13_1650",
+   "scanned_at": "2026-12-13T16:38:25-08:00",
+   "read_at": "2026-12-13T16:38:25-08:00",
+   "list_power": 351507,
+   "profile_power": 353422,
+   "power": 353422,
+   "items": [
+    {
+     "slot": "weapon",
+     "name": "Dark Moon Axe",
+     "enhance": 7,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": "I",
+     "power": 5950,
+     "power_base": 3085,
+     "power_bonus": 2865,
+     "item_type": "Warrior Weapon",
+     "base_stats": {
+      "PHYS ATK": "1,301",
+      "Accuracy": "302",
+      "Skill ATK DMG Boost": "67.2%",
+      "Skill DMG Reduction": "67.2%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 1301,
+      "Accuracy": 302,
+      "Skill ATK DMG Boost": 67.2,
+      "Skill DMG Reduction": 67.2
+     },
+     "additional": {
+      "All DMG Reduction": "0.3%",
+      "Silence Success Boost": "2.2%",
+      "Knockdown Success Boost": "2.2%",
+      "Knockdown RES Boost": "4.5%",
+      "Basic ATK DMG Boost": "0.4%"
+     },
+     "additional_num": {
+      "All DMG Reduction": 0.3,
+      "Silence Success Boost": 2.2,
+      "Knockdown Success Boost": 2.2,
+      "Knockdown RES Boost": 4.5,
+      "Basic ATK DMG Boost": 0.4
+     },
+     "additional_rarity": {
+      "All DMG Reduction": "C",
+      "Silence Success Boost": "B",
+      "Knockdown Success Boost": "B",
+      "Knockdown RES Boost": "A",
+      "Basic ATK DMG Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 1,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 248,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.18
+     },
+     "crop": "items/bdl-megabada_item_armor_top-left.png"
+    },
+    {
+     "slot": "bottoms",
+     "name": "True Warrior's Heavy Armor",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 5443,
+     "power_base": 2774,
+     "power_bonus": 2669,
+     "item_type": "Warrior Bottoms",
+     "base_stats": {
+      "PHYS DEF": "270",
+      "PvP ATK DMG Boost": "18.7%",
+      "EVA": "239",
+      "HP": "12,648"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 270,
+      "PvP ATK DMG Boost": 18.7,
+      "EVA": 239,
+      "HP": 12648
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "2.4%",
+      "Bash DMG Reduction": "1.6%",
+      "Skill ATK DMG Boost": "1.5%",
+      "Silence RES Boost": "1.5%",
+      "Knockdown Success Boost": "10.4%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 2.4,
+      "Bash DMG Reduction": 1.6,
+      "Skill ATK DMG Boost": 1.5,
+      "Silence RES Boost": 1.5,
+      "Knockdown Success Boost": 10.4
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "B",
+      "Bash DMG Reduction": "C",
+      "Skill ATK DMG Boost": "A",
+      "Silence RES Boost": "C",
+      "Knockdown Success Boost": "S"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 2,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.19
+     },
+     "crop": "items/bdl-megabada_item_armor_top-right.png"
+    },
+    {
+     "slot": "secondary_weapon",
+     "name": "Yellow Dragon Dagger",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 2110,
+     "power_base": 1046,
+     "power_bonus": 1064,
+     "item_type": "Warrior Secondary Weapon",
+     "base_stats": {
+      "PHYS ATK": "427",
+      "Basic ATK DMG Boost": "34.6%",
+      "Monster ATK DMG Boost": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 427,
+      "Basic ATK DMG Boost": 34.6,
+      "Monster ATK DMG Boost": 36.7
+     },
+     "additional": {
+      "Bash DMG Reduction": "9.6%",
+      "PvP ATK DMG Boost": "0.4%",
+      "Boss DMG Reduction": "0.9%",
+      "Skill ATK DMG Boost": "0.7%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 9.6,
+      "PvP ATK DMG Boost": 0.4,
+      "Boss DMG Reduction": 0.9,
+      "Skill ATK DMG Boost": 0.7
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "S",
+      "PvP ATK DMG Boost": "C",
+      "Boss DMG Reduction": "B",
+      "Skill ATK DMG Boost": "B"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 3,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.19
+     },
+     "crop": "items/bdl-megabada_item_armor_mid-left.png"
+    },
+    {
+     "slot": "gloves",
+     "name": "True Warrior's Heavy Gloves",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3504,
+     "power_base": 1715,
+     "power_bonus": 1789,
+     "item_type": "Warrior Gloves",
+     "base_stats": {
+      "Accuracy": "239",
+      "Monster ATK DMG Boost": "69.8%",
+      "PvP ATK DMG Boost": "18.7%",
+      "HP": "6,321"
+     },
+     "base_stats_num": {
+      "Accuracy": 239,
+      "Monster ATK DMG Boost": 69.8,
+      "PvP ATK DMG Boost": 18.7,
+      "HP": 6321
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "14.4%",
+      "All ATK DMG Boost": "2.1%",
+      "All DMG Reduction": "0.4%",
+      "Silence Success Boost": "4.5%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 14.4,
+      "All ATK DMG Boost": 2.1,
+      "All DMG Reduction": 0.4,
+      "Silence Success Boost": 4.5
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "S",
+      "All ATK DMG Boost": "S",
+      "All DMG Reduction": "B",
+      "Silence Success Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.82,
+     "idx": 4,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.19
+     },
+     "crop": "items/bdl-megabada_item_armor_mid-right.png"
+    },
+    {
+     "slot": "top",
+     "name": "True Warrior's Heavy Armor",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 5311,
+     "power_base": 2539,
+     "power_bonus": 2772,
+     "item_type": "Warrior Top",
+     "base_stats": {
+      "PHYS DEF": "585",
+      "Spell DEF": "585",
+      "Monster DMG Reduction": "75.3%",
+      "CRIT ATK DMG Boost": "92.9%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 585,
+      "Spell DEF": 585,
+      "Monster DMG Reduction": 75.3,
+      "CRIT ATK DMG Boost": 92.9
+     },
+     "additional": {
+      "PvP DMG Reduction": "0.4%",
+      "Boss DMG Reduction": "0.6%",
+      "Skill DMG Reduction": "0.5%",
+      "Debilitation RES Boost": "10.4%",
+      "Hunting EXP Boost": "0.75%"
+     },
+     "additional_num": {
+      "PvP DMG Reduction": 0.4,
+      "Boss DMG Reduction": 0.6,
+      "Skill DMG Reduction": 0.5,
+      "Debilitation RES Boost": 10.4,
+      "Hunting EXP Boost": 0.75
+     },
+     "additional_rarity": {
+      "PvP DMG Reduction": "C",
+      "Boss DMG Reduction": "C",
+      "Skill DMG Reduction": "C",
+      "Debilitation RES Boost": "S",
+      "Hunting EXP Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.18
+     },
+     "crop": "items/bdl-megabada_item_armor_bottom-left.png"
+    },
+    {
+     "slot": "boots",
+     "name": "Heavenly Connection Boots",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 4547,
+     "power_base": 2535,
+     "power_bonus": 2012,
+     "item_type": "Warrior Boots",
+     "base_stats": {
+      "PHYS DEF": "319",
+      "EVA": "278",
+      "All ATK DMG Boost": "18.9%",
+      "All DMG Reduction": "18.9%",
+      "HP": "7,246"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 319,
+      "EVA": 278,
+      "All ATK DMG Boost": 18.9,
+      "All DMG Reduction": 18.9,
+      "HP": 7246
+     },
+     "additional": {
+      "CRIT EVA": "12",
+      "Bash DMG Reduction": "2.4%",
+      "Boss DMG Reduction": "0.9%",
+      "Stun RES Boost": "1.5%",
+      "Knockdown Success Boost": "4.5%"
+     },
+     "additional_num": {
+      "CRIT EVA": 12,
+      "Bash DMG Reduction": 2.4,
+      "Boss DMG Reduction": 0.9,
+      "Stun RES Boost": 1.5,
+      "Knockdown Success Boost": 4.5
+     },
+     "additional_rarity": {
+      "CRIT EVA": "A",
+      "Bash DMG Reduction": "B",
+      "Boss DMG Reduction": "B",
+      "Stun RES Boost": "C",
+      "Knockdown Success Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 6,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 230,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.18
+     },
+     "crop": "items/bdl-megabada_item_armor_bottom-right.png"
+    },
+    {
+     "slot": "necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5643,
+     "power_base": 3196,
+     "power_bonus": 2447,
+     "item_type": "Common Necklace",
+     "base_stats": {
+      "PHYS ATK": "599",
+      "CRIT": "515",
+      "Boss DMG Reduction": "81.8%",
+      "CRIT EVA": "515",
+      "MP": "2,149"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 599,
+      "CRIT": 515,
+      "Boss DMG Reduction": 81.8,
+      "CRIT EVA": 515,
+      "MP": 2149
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "1.6%",
+      "Skill ATK DMG Boost": "0.7%",
+      "Stun Success Boost": "2.2%",
+      "Debilitation Success Boost": "1.5%",
+      "Basic ATK DMG Boost": "0.4%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 1.6,
+      "Skill ATK DMG Boost": 0.7,
+      "Stun Success Boost": 2.2,
+      "Debilitation Success Boost": 1.5,
+      "Basic ATK DMG Boost": 0.4
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "C",
+      "Skill ATK DMG Boost": "B",
+      "Stun Success Boost": "B",
+      "Debilitation Success Boost": "C",
+      "Basic ATK DMG Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 1,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 244,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.19
+     },
+     "crop": "items/bdl-megabada_item_accessories_top-left.png"
+    },
+    {
+     "slot": "earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 2199,
+     "power_base": 1058,
+     "power_bonus": 1141,
+     "item_type": "Common Earrings",
+     "base_stats": {
+      "PHYS DEF": "220",
+      "Spell DEF": "220",
+      "Basic DMG Reduction": "34.6%",
+      "Monster DMG Reduction": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 220,
+      "Spell DEF": 220,
+      "Basic DMG Reduction": 34.6,
+      "Monster DMG Reduction": 36.7
+     },
+     "additional": {
+      "CRIT DMG Reduction": "1.2%",
+      "Bash ATK DMG Boost": "2.4%",
+      "Monster DMG Reduction": "0.5%",
+      "Silence Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "CRIT DMG Reduction": 1.2,
+      "Bash ATK DMG Boost": 2.4,
+      "Monster DMG Reduction": 0.5,
+      "Silence Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "CRIT DMG Reduction": "C",
+      "Bash ATK DMG Boost": "B",
+      "Monster DMG Reduction": "C",
+      "Silence Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 2,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.19
+     },
+     "crop": "items/bdl-megabada_item_accessories_top-right.png"
+    },
+    {
+     "slot": "bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 6268,
+     "power_base": 3026,
+     "power_bonus": 3242,
+     "item_type": "Common Bracelet",
+     "base_stats": {
+      "Spell ATK": "579",
+      "Spell DEF": "585",
+      "Bash ATK DMG Boost": "92.9%",
+      "MP": "1,985"
+     },
+     "base_stats_num": {
+      "Spell ATK": 579,
+      "Spell DEF": 585,
+      "Bash ATK DMG Boost": 92.9,
+      "MP": 1985
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "1.6%",
+      "Monster DMG Reduction": "3.5%",
+      "All DMG Reduction": "0.3%",
+      "Lucky Drop Chance Boost": "0.75%",
+      "Basic ATK DMG Boost": "0.4%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 1.6,
+      "Monster DMG Reduction": 3.5,
+      "All DMG Reduction": 0.3,
+      "Lucky Drop Chance Boost": 0.75,
+      "Basic ATK DMG Boost": 0.4
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "C",
+      "Monster DMG Reduction": "S",
+      "All DMG Reduction": "C",
+      "Lucky Drop Chance Boost": "B",
+      "Basic ATK DMG Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "grade_source": "title_color",
+     "idx": 3,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.2
+     },
+     "crop": "items/bdl-megabada_item_accessories_mid-left.png"
+    },
+    {
+     "slot": "medallion",
+     "name": "Crimson Bloom Medallion",
+     "enhance": 6,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 1305,
+     "power_base": 700,
+     "power_bonus": 605,
+     "item_type": "Common Medallion",
+     "base_stats": {
+      "Monster ATK DMG Boost": "37.5%",
+      "CRIT EVA": "245",
+      "Monster Accuracy Boost": "74",
+      "CRIT DMG Reduction": "45.6%"
+     },
+     "base_stats_num": {
+      "Monster ATK DMG Boost": 37.5,
+      "CRIT EVA": 245,
+      "Monster Accuracy Boost": 74,
+      "CRIT DMG Reduction": 45.6
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "2.4%",
+      "BOSS ATK DMG Boost": "0.9%",
+      "All ATK DMG Boost": "0.9%",
+      "Stun Success Boost": "1.5%",
+      "Silence RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 2.4,
+      "BOSS ATK DMG Boost": 0.9,
+      "All ATK DMG Boost": 0.9,
+      "Stun Success Boost": 1.5,
+      "Silence RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "B",
+      "BOSS ATK DMG Boost": "B",
+      "All ATK DMG Boost": "A",
+      "Stun Success Boost": "C",
+      "Silence RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 4,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.19
+     },
+     "crop": "items/bdl-megabada_item_accessories_mid-right.png"
+    },
+    {
+     "slot": "ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": "I",
+     "power": 5233,
+     "power_base": 2958,
+     "power_bonus": 2275,
+     "item_type": "Common Ring",
+     "base_stats": {
+      "PHYS ATK": "599",
+      "Spell ATK": "599",
+      "Boss ATK DMG Boost": "81.8%",
+      "All ATK DMG Boost": "18.9%",
+      "All DMG Reduction": "18.9%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 599,
+      "Spell ATK": 599,
+      "Boss ATK DMG Boost": 81.8,
+      "All ATK DMG Boost": 18.9,
+      "All DMG Reduction": 18.9
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "1.2%",
+      "Bash ATK DMG Boost": "1.6%",
+      "Monster ATK DMG Boost": "0.7%",
+      "Silence RES Boost": "1.5%",
+      "Knockdown Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 1.2,
+      "Bash ATK DMG Boost": 1.6,
+      "Monster ATK DMG Boost": 0.7,
+      "Silence RES Boost": 1.5,
+      "Knockdown Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "C",
+      "Bash ATK DMG Boost": "C",
+      "Monster ATK DMG Boost": "B",
+      "Silence RES Boost": "C",
+      "Knockdown Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 251,
+      "settled": true,
+      "reread": true,
+      "waited_s": 0.18
+     },
+     "crop": "items/bdl-megabada_item_accessories_bottom-left.png"
+    },
+    {
+     "slot": "charm",
+     "name": "Glide Charm",
+     "enhance": 6,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 1439,
+     "power_base": 766,
+     "power_bonus": 673,
+     "item_type": "Common Charm",
+     "base_stats": {
+      "Monster DMG Reduction": "40.9%",
+      "CRIT": "265",
+      "Monster EVA Boost": "83",
+      "Bash ATK DMG Boost": "50.6%"
+     },
+     "base_stats_num": {
+      "Monster DMG Reduction": 40.9,
+      "CRIT": 265,
+      "Monster EVA Boost": 83,
+      "Bash ATK DMG Boost": 50.6
+     },
+     "additional": {
+      "Bash DMG Reduction": "2.4%",
+      "Boss DMG Reduction": "0.6%",
+      "All ATK DMG Boost": "0.9%",
+      "Debilitation RES Boost": "4.5%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 2.4,
+      "Boss DMG Reduction": 0.6,
+      "All ATK DMG Boost": 0.9,
+      "Debilitation RES Boost": 4.5
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "B",
+      "Boss DMG Reduction": "C",
+      "All ATK DMG Boost": "A",
+      "Debilitation RES Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.83,
+     "idx": 6,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.18
+     },
+     "crop": "items/bdl-megabada_item_accessories_bottom-right.png"
+    }
+   ],
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Dark Moon Axe",
+     "enhance": 7,
+     "power": 5950
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "True Warrior's Heavy Armor",
+     "enhance": 7,
+     "power": 5443
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Yellow Dragon Dagger",
+     "enhance": 7,
+     "power": 2110
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "True Warrior's Heavy Gloves",
+     "enhance": 7,
+     "power": 3504
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "True Warrior's Heavy Armor",
+     "enhance": 8,
+     "power": 5311
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Heavenly Connection Boots",
+     "enhance": 6,
+     "power": 4547
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "power": 5643
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2199
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 8,
+     "power": 6268
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Crimson Bloom Medallion",
+     "enhance": 6,
+     "power": 1305
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "power": 5233
     },
     {
      "set": "accessories",
@@ -2040,7 +2324,129 @@
      "better": true
     }
    ]
+  },
+  {
+   "from_scan": "2026-12-13_1025",
+   "to_scan": "2026-12-13_1650",
+   "scanned_at": "2026-12-13T16:38:25-08:00",
+   "changes": [
+    {
+     "stat": "Best power",
+     "from": 343066,
+     "to": 353422,
+     "delta": 10356,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 130,
+     "to": 131,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 332789,
+     "to": 351507,
+     "delta": 18718,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 343066,
+     "to": 353422,
+     "delta": 10356,
+     "better": true
+    },
+    {
+     "stat": "Class",
+     "from": "Arbalist",
+     "to": "Warrior",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Weapon",
+     "from": "Beyond Spacetime Bow",
+     "to": "Dark Moon Axe",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Bottoms",
+     "from": "Spirit Suppression Martial Uniform Bottom",
+     "to": "True Warrior's Heavy Armor",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Secondary Weapon",
+     "from": "Two Moons Quiver",
+     "to": "Yellow Dragon Dagger",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Gloves",
+     "from": "Spirit Suppression Martial Uniform Gloves",
+     "to": "True Warrior's Heavy Gloves",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Top",
+     "from": "Spirit Suppression Martial Uniform Top",
+     "to": "True Warrior's Heavy Armor",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Boots",
+     "from": "Spirit Suppression Martial Uniform Shoes",
+     "to": "Heavenly Connection Boots",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Ring",
+     "from": "Spacetime Ring",
+     "to": "Heavenly Connection Ring",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Potential: pvp",
+     "from": 152,
+     "to": 153,
+     "delta": 1,
+     "better": true
+    }
+   ]
   }
  ],
- "scanner_changes": []
+ "scanner_changes": [
+  {
+   "scan": "2026-12-13",
+   "scanned_at": "2026-12-13T16:38:25-08:00",
+   "changes": [
+    "Rank 8 -> 7",
+    "Level 129 -> 131 (+2)",
+    "Power 337,856 -> 353,422 (+15,566)",
+    "conquests: Forge 14 -> 15 (+1)",
+    "conquests: Millennial Tree 15 -> 16 (+1)",
+    "conquests: Mine 14 -> 15 (+1)",
+    "conquests: Tower of Conquest 16 -> 17 (+1)",
+    "conquests: Tower of Quintessence 15 -> 16 (+1)",
+    "conquests: Tower of Victory 15 -> 16 (+1)",
+    "conquests: Training Sanctum 16 -> 17 (+1)",
+    "cosmic_harmony: Heaven and Earth 2 -> 3 (+1)",
+    "divine_chart: Hwayang 20 -> 25 (+5)",
+    "potential: pvp 152 -> 153 (+1)",
+    "solitude: realm_stage 4 -> 5 (+1)",
+    "solitude: tier 195 -> 203 (+8)",
+    "Equip changed: Ancient Treasure",
+    "Equip changed: Spirit"
+   ]
+  }
+ ]
 }

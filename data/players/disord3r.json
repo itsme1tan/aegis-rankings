@@ -23,76 +23,76 @@
  "images": {
   "character": {
    "path": "img/disord3r/character.webp",
-   "scan_id": "2026-12-13_1025",
+   "scan_id": "2026-12-13_1650",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/disord3r/equip.webp",
-   "scan_id": "2026-12-13_1025",
+   "scan_id": "2026-12-13_1650",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/disord3r/equip_set2.webp",
-   "scan_id": "2026-12-13_1025",
+   "scan_id": "2026-12-13_1650",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/disord3r/train.webp",
-   "scan_id": "2026-12-13_1025",
+   "scan_id": "2026-12-13_1650",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/disord3r/items/armor_top-left.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "armor_top-right": {
     "path": "img/disord3r/items/armor_top-right.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "armor_mid-left": {
     "path": "img/disord3r/items/armor_mid-left.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "armor_mid-right": {
     "path": "img/disord3r/items/armor_mid-right.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "armor_bottom-left": {
     "path": "img/disord3r/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "armor_bottom-right": {
     "path": "img/disord3r/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "accessories_top-left": {
     "path": "img/disord3r/items/accessories_top-left.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "accessories_top-right": {
     "path": "img/disord3r/items/accessories_top-right.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "accessories_mid-left": {
     "path": "img/disord3r/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "accessories_mid-right": {
     "path": "img/disord3r/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "accessories_bottom-left": {
     "path": "img/disord3r/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    },
    "accessories_bottom-right": {
     "path": "img/disord3r/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-13_1025"
+    "scan_id": "2026-12-13_1650"
    }
   }
  },
@@ -1106,6 +1106,280 @@
    "list_power": 294253,
    "profile_power": 342974,
    "power": 342974,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Demonic Dragon Horn BOW",
+     "enhance": 6,
+     "power": 5750
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Spirit Suppression Martial Uniform Bottom",
+     "enhance": 7,
+     "power": 5312
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Two Moons Quiver",
+     "enhance": 8,
+     "power": 2220
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Spirit Suppression Martial Uniform Gloves",
+     "enhance": 7,
+     "power": 3326
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Spirit Suppression Martial Uniform Top",
+     "enhance": 7,
+     "power": 4888
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Spirit Suppression Martial Uniform Shoes",
+     "enhance": 8,
+     "power": 3838
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 7,
+     "power": 6196
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2092
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "power": 5811
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": 5,
+     "power": 1170
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Spacetime Ring",
+     "enhance": 8,
+     "power": 4650
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": null,
+     "power": 1247
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "level": 129,
+   "class": "Arbalist",
+   "main_class": null,
+   "class_switch": null,
+   "possible_leveling_alt": null,
+   "clan": "INVICTUS ツ",
+   "clan_position": "Elder",
+   "alias": "Elder",
+   "rankings": {
+    "Level": "12",
+    "Power Score": "6",
+    "Codex": "6",
+    "Clan": "4",
+    "Collection Catalog": "2"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 14",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 3",
+     "Northern Profound Art": "Tier 3",
+     "Toad Stance": "Tier 7"
+    },
+    "solitude": "Tier 232(Limbo Realm Stage 9)",
+    "conquests": {
+     "Tower of Conquest": "Stage 15",
+     "Forge": "Stage 15",
+     "Mine": "Stage 15",
+     "Millennial Tree": "Stage 15",
+     "Training Sanctum": "Stage 15",
+     "Tower of Quintessence": "Stage 15",
+     "Tower of Victory": "Stage 14",
+     "Holy Shrine": "Stage 13",
+     "Portal": "Stage 15",
+     "Sanctuary of Hydra": "Stage 1"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "186",
+     "secondary": "144",
+     "pvp": "187"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 1",
+     "Heavenly Worship": "Tier 1",
+     "One Earth": "Tier 2",
+     "United Protection": "Tier 1"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(35 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "10",
+     "Haryeon": "12",
+     "Yuwoon": "9",
+     "Gangrim": "5"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 14,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 3,
+     "Northern Profound Art": 3,
+     "Toad Stance": 7
+    },
+    "solitude": {
+     "tier": 232,
+     "realm": "Limbo Realm",
+     "realm_stage": 9
+    },
+    "conquests": {
+     "Tower of Conquest": 15,
+     "Forge": 15,
+     "Mine": 15,
+     "Millennial Tree": 15,
+     "Training Sanctum": 15,
+     "Tower of Quintessence": 15,
+     "Tower of Victory": 14,
+     "Holy Shrine": 13,
+     "Portal": 15,
+     "Sanctuary of Hydra": 1
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 186,
+     "secondary": 144,
+     "pvp": 187
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 1,
+     "Heavenly Worship": 1,
+     "One Earth": 2,
+     "United Protection": 1
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 35
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 10,
+     "Haryeon": 12,
+     "Yuwoon": 9,
+     "Gangrim": 5
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "diff_scores": {
+     "Magic Stone": 0.01,
+     "Spirit": 0.12,
+     "Mystical Piece": 0.11,
+     "Magical Soul Orb": 0.09,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 3.96
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 347748,
+   "best_power_at": "2026-12-12T04:10:58-08:00",
+   "last_seen_rank": 6,
+   "last_seen_rank_date": "2026-12-13",
+   "page_power": {
+    "armor": 25334,
+    "accessories": 21166
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 4
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-13 16:38",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-13_1650",
+   "scanned_at": "2026-12-13T16:38:25-08:00",
+   "read_at": "2026-12-13T16:38:25-08:00",
+   "list_power": 353249,
+   "profile_power": 289152,
+   "power": 289152,
    "items": [
     {
      "slot": "weapon",
@@ -1156,10 +1430,10 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 249,
+      "bright": 252,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
      "crop": "items/disord3r_item_armor_top-left.png"
     },
@@ -1215,7 +1489,7 @@
       "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.2
      },
      "crop": "items/disord3r_item_armor_top-right.png"
     },
@@ -1269,7 +1543,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.18
      },
      "crop": "items/disord3r_item_armor_mid-left.png"
     },
@@ -1319,10 +1593,10 @@
      "page_name": "armor",
      "pos": "mid-right",
      "read_quality": {
-      "bright": 250,
+      "bright": 248,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
      "crop": "items/disord3r_item_armor_mid-right.png"
     },
@@ -1375,63 +1649,68 @@
      "page_name": "armor",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 253,
+      "bright": 250,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.18
      },
      "crop": "items/disord3r_item_armor_bottom-left.png"
     },
     {
      "slot": "boots",
-     "name": "Spirit Suppression Martial Uniform Shoes",
-     "enhance": 8,
-     "grade": "Epic",
+     "name": "Heavenly Connection Martial Uniform Shoes",
+     "enhance": 5,
+     "grade": "Legendary",
      "bound": true,
-     "tier": null,
-     "power": 3838,
-     "power_base": 1855,
-     "power_bonus": 1983,
+     "tier": "I",
+     "power": 4262,
+     "power_base": 2535,
+     "power_bonus": 1727,
      "item_type": "Arbalist Boots",
      "base_stats": {
       "PHYS DEF": "291",
-      "EVA": "258",
-      "All ATK DMG Boost": "18.5%",
-      "HP": "6,820"
+      "EVA": "254",
+      "All ATK DMG Boost": "17.3%",
+      "All DMG Reduction": "17.3%",
+      "HP": "6,625"
      },
      "base_stats_num": {
       "PHYS DEF": 291,
-      "EVA": 258,
-      "All ATK DMG Boost": 18.5,
-      "HP": 6820
+      "EVA": 254,
+      "All ATK DMG Boost": 17.3,
+      "All DMG Reduction": 17.3,
+      "HP": 6625
      },
      "additional": {
-      "Bash DMG Reduction": "1.6%",
-      "Skill DMG Reduction": "0.7%",
-      "All DMG Reduction": "0.3%"
+      "CRIT": "12",
+      "CRIT ATK DMG Boost": "1.2%",
+      "Monster ATK DMG Boost": "0.7%",
+      "Boss DMG Reduction": "0.6%"
      },
      "additional_num": {
-      "Bash DMG Reduction": 1.6,
-      "Skill DMG Reduction": 0.7,
-      "All DMG Reduction": 0.3
+      "CRIT": 12,
+      "CRIT ATK DMG Boost": 1.2,
+      "Monster ATK DMG Boost": 0.7,
+      "Boss DMG Reduction": 0.6
      },
      "additional_rarity": {
-      "Bash DMG Reduction": "C",
-      "Skill DMG Reduction": "B",
-      "All DMG Reduction": "C"
+      "CRIT": "A",
+      "CRIT ATK DMG Boost": "C",
+      "Monster ATK DMG Boost": "B",
+      "Boss DMG Reduction": "C"
      },
      "primal_force_header": false,
      "more_below": false,
-     "power_conf": 0.82,
+     "power_conf": 0.8,
      "idx": 6,
      "page": 1,
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 246,
+      "bright": 235,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
      "crop": "items/disord3r_item_armor_bottom-right.png"
     },
@@ -1483,10 +1762,10 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 253,
+      "bright": 248,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.18
      },
      "crop": "items/disord3r_item_accessories_top-left.png"
     },
@@ -1539,7 +1818,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
      "crop": "items/disord3r_item_accessories_top-right.png"
     },
@@ -1596,7 +1875,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.18
      },
      "crop": "items/disord3r_item_accessories_mid-left.png"
     },
@@ -1652,7 +1931,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.19
      },
      "crop": "items/disord3r_item_accessories_mid-right.png"
     },
@@ -1708,7 +1987,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.18
      },
      "crop": "items/disord3r_item_accessories_bottom-left.png"
     },
@@ -1761,7 +2040,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
      "crop": "items/disord3r_item_accessories_bottom-right.png"
     }
@@ -1806,9 +2085,9 @@
     {
      "set": "armor",
      "slot": "Boots",
-     "name": "Spirit Suppression Martial Uniform Shoes",
-     "enhance": 8,
-     "power": 3838
+     "name": "Heavenly Connection Martial Uniform Shoes",
+     "enhance": 5,
+     "power": 4262
     },
     {
      "set": "accessories",
@@ -1918,7 +2197,110 @@
      "better": true
     }
    ]
+  },
+  {
+   "from_scan": "2026-12-13_1025",
+   "to_scan": "2026-12-13_1650",
+   "scanned_at": "2026-12-13T16:38:25-08:00",
+   "changes": [
+    {
+     "stat": "Level",
+     "from": 125,
+     "to": 129,
+     "delta": 4,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 294253,
+     "to": 353249,
+     "delta": 58996,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 342974,
+     "to": 289152,
+     "delta": -53822,
+     "better": false
+    },
+    {
+     "stat": "Clan Position",
+     "from": "Clan Member",
+     "to": "Elder",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Boots",
+     "from": "Spirit Suppression Martial Uniform Shoes",
+     "to": "Heavenly Connection Martial Uniform Shoes",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Conquests: Holy Shrine",
+     "from": 11,
+     "to": 13,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Portal",
+     "from": 13,
+     "to": 15,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Cosmic Harmony: One Earth",
+     "from": 1,
+     "to": 2,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Solitude: realm_stage",
+     "from": 8,
+     "to": 9,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Solitude: tier",
+     "from": 226,
+     "to": 232,
+     "delta": 6,
+     "better": true
+    },
+    {
+     "stat": "Training: Toad Stance",
+     "from": 6,
+     "to": 7,
+     "delta": 1,
+     "better": true
+    }
+   ]
   }
  ],
- "scanner_changes": []
+ "scanner_changes": [
+  {
+   "scan": "2026-12-13",
+   "scanned_at": "2026-12-13T16:38:25-08:00",
+   "changes": [
+    "Rank 15 -> 6",
+    "Level 125 -> 129 (+4)",
+    "Power 342,974 -> 289,152 (-53,822)",
+    "conquests: Holy Shrine 11 -> 13 (+2)",
+    "conquests: Portal 13 -> 15 (+2)",
+    "cosmic_harmony: One Earth 1 -> 2 (+1)",
+    "solitude: realm_stage 8 -> 9 (+1)",
+    "solitude: tier 226 -> 232 (+6)",
+    "training: Toad Stance 6 -> 7 (+1)",
+    "Equip changed: Ancient Treasure",
+    "Equip changed: Magic Stone",
+    "Equip changed: Spirit"
+   ]
+  }
+ ]
 }

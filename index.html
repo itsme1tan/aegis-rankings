@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AEGIS Top 100 Rankings</title><meta name="theme-color" content="#0a0d14"><link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=8"><script src="common.js?v=9"></script></head>
+<link rel="stylesheet" href="style.css?v=8"><script src="common.js?v=10"></script></head>
 <body>
 <script>document.write(A.header('rank'))</script>
 <main class="wrap">
@@ -64,7 +64,7 @@
     document.querySelectorAll('#t th').forEach(th => { th.classList.toggle('s', th.dataset.k === key); th.classList.toggle('asc', th.dataset.k === key && asc); });
     document.querySelector('#t tbody').innerHTML = list.length ? list.map(p => '<tr>' +
       '<td class="num rk sticky r' + p.rank + '">' + A.fmt(p.rank) + '</td>' +
-      '<td class="nm"><a href="player.html?p=' + encodeURIComponent(p.slug) + '">' + A.nm(p) + '</a>' + (p.isNew ? ' <span class="badge b-mut">New</span>' : '') + (A.carriedShort(p, scan.scanned_at) ? '<span class="lastseen carried">Gear from earlier scan</span>' : '') + (p.lsr !== null ? '<span class="lastseen mob">Last seen rank #' + p.lsr + ' (' + A.esc(p.last_seen_rank_date || '') + ')</span>' : '') + '</td>' +
+      '<td class="nm"><a href="player.html?p=' + encodeURIComponent(p.slug) + '">' + A.nm(p) + '</a>' + (p.isNew ? ' <span class="badge b-mut">New</span>' : '') + (A.carriedShort(p, scan.scanned_at) ? '<span class="lastseen carried">Gear from earlier scan</span>' : '') + (A.partialNote(p) ? '<span class="lastseen carried">Some gear not read</span>' : '') + (p.lsr !== null ? '<span class="lastseen mob">Last seen rank #' + p.lsr + ' (' + A.esc(p.last_seen_rank_date || '') + ')</span>' : '') + '</td>' +
       '<td class="num"><b>' + A.fmt(p.bestPower) + '</b></td><td class="num">' + A.fmt(p.profilePower) + '</td><td class="num">' + A.fmt(p.listPower) + '</td>' +
       '<td>' + A.classCell(p) + '</td><td class="num">' + A.fmt(p.level) + '</td><td>' + A.show(p.clan) + '</td>' +
       '<td class="num lsr">' + (p.lsr !== null ? '#' + p.lsr + '<span class="lastseen">' + A.esc(p.last_seen_rank_date || '') + '</span>' : A.dash) + '</td>' +

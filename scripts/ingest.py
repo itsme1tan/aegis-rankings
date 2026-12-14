@@ -204,6 +204,17 @@ def convert_images(folder, scan_id, players, img_index):
     return n
 
 
+def keep_crop(e, side, published):
+    """Crop already on the site for this event and side, if any."""
+    saved = os.path.join(IMG, '_feed', f"{e.get('id')}_{side}.webp")
+    if os.path.exists(saved):
+        return f"img/_feed/{e.get('id')}_{side}.webp"
+    prev = ((published.get(e.get('id')) or {}).get('crops') or {}).get(side)
+    if prev and os.path.exists(os.path.join(ROOT, prev)):
+        return prev
+    return None
+
+
 def ingest_feed(folder):
     src = os.path.join(folder, 'aegis_feed.json')
     feed = load(src)
@@ -214,18 +225,24 @@ def ingest_feed(folder):
         from PIL import Image
     except ImportError:
         Image = None
-    shutil.rmtree(os.path.join(IMG, '_feed'), ignore_errors=True)
+    # never delete crops that are already saved: img/_feed is kept as is, and an event whose crop the
+    # export leaves out keeps the crop already published (last build wiped 30 older crops this way)
+    os.makedirs(os.path.join(IMG, '_feed'), exist_ok=True)
+    published = {e.get('id'): e for e in (load(os.path.join(DATA, 'feed.json'), {}) or {}).get('events', [])}
     n = 0
+    kept = 0
     for e in feed.get('events', []):
         crops = e.get('crops') or {}
         for side in ('old', 'new'):
             rel = crops.get(side)
             if not rel:
-                crops[side] = None
+                crops[side] = keep_crop(e, side, published)
+                kept += bool(crops[side])
                 continue
             s = fpath(folder, rel)
             if not s or Image is None:
-                crops[side] = None
+                crops[side] = keep_crop(e, side, published)
+                kept += bool(crops[side])
                 continue
             out = os.path.join(IMG, '_feed', f"{e['id']}_{side}.webp")
             os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -238,7 +255,7 @@ def ingest_feed(folder):
         if 'crops' in e or crops:
             e['crops'] = crops
     save(os.path.join(DATA, 'feed.json'), feed)
-    print(f'feed: {len(feed.get("events", []))} events, {n} crops')
+    print(f'feed: {len(feed.get("events", []))} events, {n} crops, {kept} kept from before')
     return n
 
 
@@ -384,7 +401,8 @@ def rebuild():
                     continue     # the export itself is newer than the scanner's single-entry history files
                 # the scanner names a scan by day (2026-12-13) while our id can carry a time (2026-12-13_1025):
                 # same scanned_at means the same scan, so don't add it twice
-                if he.get('scanned_at') and any(x.get('scanned_at') == he.get('scanned_at') for x in rec['hist'].values()):
+                # (players read in the later 4:48 PM run carry that run's start, 16:48:39, which is our read_at)
+                if he.get('scanned_at') and any(he.get('scanned_at') in (x.get('scanned_at'), x.get('read_at')) for x in rec['hist'].values()):
                     continue
                 base = {}
                 merged = dict(base)

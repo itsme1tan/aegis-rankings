@@ -246,6 +246,15 @@ const A = (() => {
     return marked ? 'Profile not read in this scan. Profile and gear from the ' + when + ' scan.' : 'Gear from the ' + when + ' scan.';
   }
   function carriedShort(h, scanStart) { return carriedNote(h, scanStart) ? 'Gear carried over' : ''; }
-  return {carriedNote, carriedShort, TYPES, eventHTML, loadFeed, esc, isNum, fmt, show, nc, dash, fmtPT, fmtDay, j, qs, norm, loadIndex, loadScan, prevScanId, powerChange, delta,
+  // Partial gear read: items_source says so, e.g. "2026-12-13 16:38 (partial: armor top not read, 11 of 12)"
+  // or "2026-12-13 16:38 armor only (...); accessories kept from published data".
+  function partialNote(h) {
+    const src = h && h.items_source;
+    if (!src || typeof src !== 'string' || carriedNote(h)) return '';
+    if (/\bpartial\b/i.test(src)) return 'Some gear was not read this scan.';
+    if (/armor only/i.test(src)) return 'Some gear was not read this scan (armor page only; accessories kept from the earlier scan).';
+    return '';
+  }
+  return {carriedNote, carriedShort, partialNote, TYPES, eventHTML, loadFeed, esc, isNum, fmt, show, nc, dash, fmtPT, fmtDay, j, qs, norm, loadIndex, loadScan, prevScanId, powerChange, delta,
     names, nm, nmText, slotKey, dedupeItems, itemsOf, badges, classCell, tempGear, statDefs, leaders, chart, header, footer, lightbox, scanPicker, GLABEL, GROUPS, dig, rankNum};
 })();

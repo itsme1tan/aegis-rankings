@@ -1,6 +1,9 @@
 {
  "server": "AEGIS",
- "generated_at": "2026-12-13T10:19:11-08:00",
+ "generated_at": "2026-12-13T16:38:25-08:00",
+ "players_tracked": 25,
+ "snapshots": 109,
+ "scan_id": "2026-12-13_1650",
  "scans": [
   {
    "id": "2026-12-11_2307",
@@ -55,11 +58,824 @@
    "at": "2026-12-13T10:19:11-08:00",
    "source": "scan",
    "players": 11
+  },
+  {
+   "id": "2026-12-13_1650",
+   "at": "2026-12-13T16:38:25-08:00",
+   "source": "scan",
+   "players": 19
   }
  ],
- "players_tracked": 25,
- "snapshots": 89,
  "events": [
+  {
+   "id": "618c6b1ec6a7",
+   "player": "enzoya",
+   "slug": "enzoya",
+   "ts": "2026-12-13T16:50:49-08:00",
+   "prev_ts": "2026-12-13T10:19:52-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 298024,
+   "new": 310161,
+   "delta": 12137,
+   "pct": 4.07,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "bd58b382cbf5",
+   "player": "Merlinn",
+   "slug": "merlinn",
+   "ts": "2026-12-13T16:50:18-08:00",
+   "prev_ts": "2026-12-13T10:25:30-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 291997,
+   "new": 291352,
+   "delta": -645,
+   "pct": -0.22,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "0421f546fda8",
+   "player": "Merlinn",
+   "slug": "merlinn",
+   "ts": "2026-12-13T16:50:18-08:00",
+   "prev_ts": "2026-12-13T10:25:30-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 123,
+   "new": 124,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "b09061133933",
+   "player": "VK・ 鬼影",
+   "slug": "vk----",
+   "ts": "2026-12-13T16:49:47-08:00",
+   "prev_ts": "2026-12-13T10:24:59-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 292967,
+   "new": 295464,
+   "delta": 2497,
+   "pct": 0.85,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "d733af83a11a",
+   "player": "NightKingBDL",
+   "slug": "nightkingbdl",
+   "ts": "2026-12-13T16:49:16-08:00",
+   "prev_ts": "2026-12-13T10:24:27-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 295178,
+   "new": 295884,
+   "delta": 706,
+   "pct": 0.24,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "04d06a83062d",
+   "player": "NoxSky",
+   "slug": "noxsky",
+   "ts": "2026-12-13T16:47:20-08:00",
+   "prev_ts": "2026-12-13T10:23:56-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 265588,
+   "new": 267933,
+   "delta": 2345,
+   "pct": 0.88,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "01425a0a5047",
+   "player": "NoxSky",
+   "slug": "noxsky",
+   "ts": "2026-12-13T16:47:20-08:00",
+   "prev_ts": "2026-12-13T10:23:56-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 121,
+   "new": 122,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "ed99e61fac51",
+   "player": "Lakoko",
+   "slug": "lakoko",
+   "ts": "2026-12-13T16:46:42-08:00",
+   "prev_ts": "2026-12-13T10:23:20-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 280753,
+   "new": 299286,
+   "delta": 18533,
+   "pct": 6.6,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "046e73fbfed0",
+   "player": "Lakoko",
+   "slug": "lakoko",
+   "ts": "2026-12-13T16:46:42-08:00",
+   "prev_ts": "2026-12-13T10:23:20-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 123,
+   "new": 124,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "bd73b0fe4b7b",
+   "player": "Mizeravao",
+   "slug": "mizeravao",
+   "ts": "2026-12-13T16:46:08-08:00",
+   "prev_ts": "2026-12-13T10:22:47-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 307775,
+   "new": 294902,
+   "delta": -12873,
+   "pct": -4.18,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "7ef61bce6ca6",
+   "player": "Mizeravao",
+   "slug": "mizeravao",
+   "ts": "2026-12-13T16:46:08-08:00",
+   "prev_ts": "2026-12-13T10:22:47-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "weapon",
+   "old": "Harmony Dragon Sword",
+   "new": "Beyond Spacetime Bow",
+   "old_power": 10792,
+   "new_power": 3904,
+   "crops": {
+    "old": "img/_feed/7ef61bce6ca6_old.webp",
+    "new": "img/_feed/7ef61bce6ca6_new.webp"
+   }
+  },
+  {
+   "id": "90e81f0147f9",
+   "player": "Mizeravao",
+   "slug": "mizeravao",
+   "ts": "2026-12-13T16:46:08-08:00",
+   "prev_ts": "2026-12-13T10:22:47-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "bottoms",
+   "old": "Heavenly Horse Robe",
+   "new": "Spirit Suppression Martial Uniform Bottom",
+   "old_power": 5399,
+   "new_power": 5269,
+   "crops": {
+    "old": "img/_feed/90e81f0147f9_old.webp",
+    "new": "img/_feed/90e81f0147f9_new.webp"
+   }
+  },
+  {
+   "id": "1bb47200f22d",
+   "player": "Mizeravao",
+   "slug": "mizeravao",
+   "ts": "2026-12-13T16:46:08-08:00",
+   "prev_ts": "2026-12-13T10:22:47-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "secondary_weapon",
+   "old": "Tathagata's Fly -Whisk",
+   "new": "Two Moons Quiver",
+   "old_power": 3398,
+   "new_power": 2069,
+   "crops": {
+    "old": "img/_feed/1bb47200f22d_old.webp",
+    "new": "img/_feed/1bb47200f22d_new.webp"
+   }
+  },
+  {
+   "id": "08bb96d3166d",
+   "player": "Mizeravao",
+   "slug": "mizeravao",
+   "ts": "2026-12-13T16:46:08-08:00",
+   "prev_ts": "2026-12-13T10:22:47-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "gloves",
+   "old": "Heavenly Horse Gloves",
+   "new": "Spirit Suppression Martial Uniform Gloves",
+   "old_power": 3353,
+   "new_power": 3259,
+   "crops": {
+    "old": "img/_feed/08bb96d3166d_old.webp",
+    "new": "img/_feed/08bb96d3166d_new.webp"
+   }
+  },
+  {
+   "id": "9adf3b65f4bc",
+   "player": "Mizeravao",
+   "slug": "mizeravao",
+   "ts": "2026-12-13T16:46:08-08:00",
+   "prev_ts": "2026-12-13T10:22:47-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "top",
+   "old": "Heavenly Horse Robe",
+   "new": "Spirit Suppression Martial Uniform Top",
+   "old_power": 5273,
+   "new_power": 4811,
+   "crops": {
+    "old": "img/_feed/9adf3b65f4bc_old.webp",
+    "new": "img/_feed/9adf3b65f4bc_new.webp"
+   }
+  },
+  {
+   "id": "2b6aa5f60213",
+   "player": "Mizeravao",
+   "slug": "mizeravao",
+   "ts": "2026-12-13T16:46:08-08:00",
+   "prev_ts": "2026-12-13T10:22:47-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "boots",
+   "old": "Transcender's Boots",
+   "new": "Spirit Suppression Martial Uniform Shoes",
+   "old_power": 4619,
+   "new_power": 3526,
+   "crops": {
+    "old": "img/_feed/2b6aa5f60213_old.webp",
+    "new": "img/_feed/2b6aa5f60213_new.webp"
+   }
+  },
+  {
+   "id": "06201986554b",
+   "player": "Mizeravao",
+   "slug": "mizeravao",
+   "ts": "2026-12-13T16:46:08-08:00",
+   "prev_ts": "2026-12-13T10:22:47-08:00",
+   "type": "class",
+   "confidence": "high",
+   "old": "Taoist",
+   "new": "Arbalist",
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "05acd0af80fe",
+   "player": "GlaiveRiftz",
+   "slug": "glaiveriftz",
+   "ts": "2026-12-13T16:45:37-08:00",
+   "prev_ts": "2026-12-13T10:22:14-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 314479,
+   "new": 250569,
+   "delta": -63910,
+   "pct": -20.32,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "172f79d66bc4",
+   "player": "GlaiveRiftz",
+   "slug": "glaiveriftz",
+   "ts": "2026-12-13T16:45:37-08:00",
+   "prev_ts": "2026-12-13T10:22:14-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 116,
+   "new": 117,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "8dd40652b730",
+   "player": "BuBuZiNhO",
+   "slug": "bubuzinho",
+   "ts": "2026-12-13T16:44:22-08:00",
+   "prev_ts": "2026-12-13T10:20:56-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 317466,
+   "new": 319675,
+   "delta": 2209,
+   "pct": 0.7,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "94a3b9ee4702",
+   "player": "ToqueFatalヅ",
+   "slug": "toquefatal-",
+   "ts": "2026-12-13T16:43:50-08:00",
+   "prev_ts": "2026-12-13T10:20:24-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 271316,
+   "new": 299563,
+   "delta": 28247,
+   "pct": 10.41,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "4e01f7a3f8f6",
+   "player": "enzoya",
+   "slug": "enzoya",
+   "ts": "2026-12-13T16:43:17-08:00",
+   "prev_ts": "2026-12-13T10:19:52-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 120,
+   "new": 121,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "0785b668e652",
+   "player": "enzoya",
+   "slug": "enzoya",
+   "ts": "2026-12-13T16:43:17-08:00",
+   "prev_ts": "2026-12-13T10:19:52-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "ring",
+   "old": "Spacetime Ring",
+   "new": "Heavenly Connection Ring",
+   "old_power": 4670,
+   "new_power": 5293,
+   "crops": {
+    "old": "img/_feed/0785b668e652_old.webp",
+    "new": "img/_feed/0785b668e652_new.webp"
+   }
+  },
+  {
+   "id": "f7104f70ce65",
+   "player": "Lord Gera",
+   "slug": "lord-gera",
+   "ts": "2026-12-13T16:42:44-08:00",
+   "prev_ts": "2026-12-12T22:16:31-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 376002,
+   "new": 391633,
+   "delta": 15631,
+   "pct": 4.16,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "d95c618c079f",
+   "player": "Lord Gera",
+   "slug": "lord-gera",
+   "ts": "2026-12-13T16:42:44-08:00",
+   "prev_ts": "2026-12-12T22:16:31-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 133,
+   "new": 134,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "755bc2ccd90d",
+   "player": "Lord Gera",
+   "slug": "lord-gera",
+   "ts": "2026-12-13T16:42:44-08:00",
+   "prev_ts": "2026-12-12T13:36:11-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "necklace",
+   "old": "Spacetime Necklace",
+   "new": "Heavenly Connection Necklace",
+   "old_power": 4812,
+   "new_power": 5751,
+   "crops": {
+    "old": "img/_feed/755bc2ccd90d_old.webp",
+    "new": "img/_feed/755bc2ccd90d_new.webp"
+   }
+  },
+  {
+   "id": "e2f58ee0c3d7",
+   "player": "kuys",
+   "slug": "kuys",
+   "ts": "2026-12-13T16:42:13-08:00",
+   "prev_ts": "2026-12-12T22:17:02-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 339769,
+   "new": 342974,
+   "delta": 3205,
+   "pct": 0.94,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "89c418577f5e",
+   "player": "kuys",
+   "slug": "kuys",
+   "ts": "2026-12-13T16:42:13-08:00",
+   "prev_ts": "2026-12-12T22:17:02-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 135,
+   "new": 136,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "e2cd89c248c4",
+   "player": "BDL MegaBada",
+   "slug": "bdl-megabada",
+   "ts": "2026-12-13T16:41:40-08:00",
+   "prev_ts": "2026-12-12T22:18:32-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 343066,
+   "new": 353422,
+   "delta": 10356,
+   "pct": 3.02,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "5d47b7ff087a",
+   "player": "BDL MegaBada",
+   "slug": "bdl-megabada",
+   "ts": "2026-12-13T16:41:40-08:00",
+   "prev_ts": "2026-12-12T22:18:32-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 130,
+   "new": 131,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "f37229933db1",
+   "player": "BDL MegaBada",
+   "slug": "bdl-megabada",
+   "ts": "2026-12-13T16:41:40-08:00",
+   "prev_ts": "2026-12-12T13:38:21-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "bottoms",
+   "old": "Spirit Suppression Martial Uniform Bottom",
+   "new": "True Warrior's Heavy Armor",
+   "old_power": 5355,
+   "new_power": 5443,
+   "crops": {
+    "old": "img/_feed/f37229933db1_old.webp",
+    "new": "img/_feed/f37229933db1_new.webp"
+   }
+  },
+  {
+   "id": "4bfeb20c33fd",
+   "player": "BDL MegaBada",
+   "slug": "bdl-megabada",
+   "ts": "2026-12-13T16:41:40-08:00",
+   "prev_ts": "2026-12-12T13:38:21-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "secondary_weapon",
+   "old": "Two Moons Quiver",
+   "new": "Yellow Dragon Dagger",
+   "old_power": 2033,
+   "new_power": 2110,
+   "crops": {
+    "old": "img/_feed/4bfeb20c33fd_old.webp",
+    "new": "img/_feed/4bfeb20c33fd_new.webp"
+   }
+  },
+  {
+   "id": "65013bf1f42b",
+   "player": "BDL MegaBada",
+   "slug": "bdl-megabada",
+   "ts": "2026-12-13T16:41:40-08:00",
+   "prev_ts": "2026-12-12T13:38:21-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "gloves",
+   "old": "Spirit Suppression Martial Uniform Gloves",
+   "new": "True Warrior's Heavy Gloves",
+   "old_power": 3449,
+   "new_power": 3504,
+   "crops": {
+    "old": "img/_feed/65013bf1f42b_old.webp",
+    "new": "img/_feed/65013bf1f42b_new.webp"
+   }
+  },
+  {
+   "id": "f61cb2fcedd1",
+   "player": "BDL MegaBada",
+   "slug": "bdl-megabada",
+   "ts": "2026-12-13T16:41:40-08:00",
+   "prev_ts": "2026-12-12T13:38:21-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "top",
+   "old": "Spirit Suppression Martial Uniform Top",
+   "new": "True Warrior's Heavy Armor",
+   "old_power": 4864,
+   "new_power": 5311,
+   "crops": {
+    "old": "img/_feed/f61cb2fcedd1_old.webp",
+    "new": "img/_feed/f61cb2fcedd1_new.webp"
+   }
+  },
+  {
+   "id": "6597ab885c37",
+   "player": "BDL MegaBada",
+   "slug": "bdl-megabada",
+   "ts": "2026-12-13T16:41:40-08:00",
+   "prev_ts": "2026-12-12T13:38:21-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "ring",
+   "old": "Spacetime Ring",
+   "new": "Heavenly Connection Ring",
+   "old_power": 4328,
+   "new_power": 5233,
+   "crops": {
+    "old": "img/_feed/6597ab885c37_old.webp",
+    "new": "img/_feed/6597ab885c37_new.webp"
+   }
+  },
+  {
+   "id": "ad9e14e374ff",
+   "player": "BDL MegaBada",
+   "slug": "bdl-megabada",
+   "ts": "2026-12-13T16:41:40-08:00",
+   "prev_ts": "2026-12-12T13:38:21-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "weapon",
+   "old": "Beyond Spacetime Bow",
+   "new": "Dark Moon Axe",
+   "crops": {
+    "old": "img/_feed/ad9e14e374ff_old.webp",
+    "new": "img/_feed/ad9e14e374ff_new.webp"
+   },
+   "old_power": 4257
+  },
+  {
+   "id": "da0ba0cb64f1",
+   "player": "BDL MegaBada",
+   "slug": "bdl-megabada",
+   "ts": "2026-12-13T16:41:40-08:00",
+   "prev_ts": "2026-12-12T22:18:32-08:00",
+   "type": "class",
+   "confidence": "high",
+   "old": "Arbalist",
+   "new": "Warrior",
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "4af4e8b11fa1",
+   "player": "BDL MegaBada",
+   "slug": "bdl-megabada",
+   "ts": "2026-12-13T16:41:40-08:00",
+   "prev_ts": "2026-12-12T13:38:21-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "boots",
+   "old": "Spirit Suppression Martial Uniform Shoes",
+   "new": "Heavenly Connection Boots",
+   "old_power": 3573,
+   "new_power": 4547,
+   "crops": {
+    "old": "img/_feed/4af4e8b11fa1_old.webp",
+    "new": "img/_feed/4af4e8b11fa1_new.webp"
+   }
+  },
+  {
+   "id": "84c15b0fc9a9",
+   "player": "Disord3r",
+   "slug": "disord3r",
+   "ts": "2026-12-13T16:41:09-08:00",
+   "prev_ts": "2026-12-12T13:42:01-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 342974,
+   "new": 289152,
+   "delta": -53822,
+   "pct": -15.69,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "fa37fbeb8971",
+   "player": "Disord3r",
+   "slug": "disord3r",
+   "ts": "2026-12-13T16:41:09-08:00",
+   "prev_ts": "2026-12-12T13:42:01-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 125,
+   "new": 129,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "205186d5aab7",
+   "player": "Disord3r",
+   "slug": "disord3r",
+   "ts": "2026-12-13T16:41:09-08:00",
+   "prev_ts": "2026-12-12T13:42:01-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "boots",
+   "old": "Spirit Suppression Martial Uniform Shoes",
+   "new": "Heavenly Connection Martial Uniform Shoes",
+   "old_power": 3838,
+   "new_power": 4262,
+   "crops": {
+    "old": "img/_feed/205186d5aab7_old.webp",
+    "new": "img/_feed/205186d5aab7_new.webp"
+   }
+  },
+  {
+   "id": "7d62294ac8a2",
+   "player": "Slush",
+   "slug": "slush",
+   "ts": "2026-12-13T16:40:37-08:00",
+   "prev_ts": "2026-12-12T22:17:32-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 346576,
+   "new": 346651,
+   "delta": 75,
+   "pct": 0.02,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "4704e51e044e",
+   "player": "28383283",
+   "slug": "28383283",
+   "ts": "2026-12-13T16:40:03-08:00",
+   "prev_ts": "2026-12-12T22:15:29-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 406868,
+   "new": 405861,
+   "delta": -1007,
+   "pct": -0.25,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "e7189d0bb6cf",
+   "player": "Anom",
+   "slug": "anom",
+   "ts": "2026-12-13T16:39:40-08:00",
+   "prev_ts": "2026-12-12T22:18:04-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 369723,
+   "new": 368332,
+   "delta": -1391,
+   "pct": -0.38,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "27c495953ba5",
+   "player": "Anom",
+   "slug": "anom",
+   "ts": "2026-12-13T16:39:40-08:00",
+   "prev_ts": "2026-12-12T22:18:04-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 132,
+   "new": 133,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "630406f5753e",
+   "player": "Anom",
+   "slug": "anom",
+   "ts": "2026-12-13T16:39:40-08:00",
+   "prev_ts": "2026-12-12T13:37:46-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "charm",
+   "old": "Primal Charm",
+   "new": "Heavenly Thunder Charm",
+   "old_power": 1264,
+   "new_power": 3062,
+   "crops": {
+    "old": "img/_feed/630406f5753e_old.webp",
+    "new": "img/_feed/630406f5753e_new.webp"
+   }
+  },
+  {
+   "id": "6133ca90f7fe",
+   "player": "Niel Cash",
+   "slug": "niel-cash",
+   "ts": "2026-12-13T16:39:08-08:00",
+   "prev_ts": "2026-12-12T22:16:02-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 364497,
+   "new": 422561,
+   "delta": 58064,
+   "pct": 15.93,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "0043ca388d23",
+   "player": "Niel Cash",
+   "slug": "niel-cash",
+   "ts": "2026-12-13T16:39:08-08:00",
+   "prev_ts": "2026-12-12T13:35:41-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "bottoms",
+   "old": "Divine Soul Bottoms",
+   "new": "Awakened Azure Spirit Bottoms",
+   "old_power": 5709,
+   "new_power": 6346,
+   "crops": {
+    "old": "img/_feed/0043ca388d23_old.webp",
+    "new": "img/_feed/0043ca388d23_new.webp"
+   }
+  },
   {
    "id": "907a2b5b7bb7",
    "player": "Merlinn",
@@ -284,8 +1100,7 @@
    "new_power": 4619,
    "crops": {
     "old": "img/_feed/19fc50819136_old.webp",
-    "new": "img/_feed/19fc50819136_new.webp",
-    "old_from": "previous scan crop (feed left it empty)"
+    "new": "img/_feed/19fc50819136_new.webp"
    }
   },
   {

@@ -20,72 +20,72 @@
  "images": {
   "character": {
    "path": "img/noxsky/character.webp",
-   "scan_id": "2026-12-13_1650",
+   "scan_id": "2026-12-15_0820",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/noxsky/equip.webp",
-   "scan_id": "2026-12-13_1650",
+   "scan_id": "2026-12-15_0820",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/noxsky/equip_set2.webp",
-   "scan_id": "2026-12-13_1650",
+   "scan_id": "2026-12-15_0820",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/noxsky/train.webp",
-   "scan_id": "2026-12-13_1650",
+   "scan_id": "2026-12-15_0820",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/noxsky/items/armor_top-left.webp",
-    "scan_id": "2026-12-13_1650"
+    "scan_id": "2026-12-15_0820"
    },
    "armor_top-right": {
     "path": "img/noxsky/items/armor_top-right.webp",
-    "scan_id": "2026-12-13_1650"
+    "scan_id": "2026-12-15_0820"
    },
    "armor_mid-left": {
     "path": "img/noxsky/items/armor_mid-left.webp",
-    "scan_id": "2026-12-13_1650"
+    "scan_id": "2026-12-15_0820"
    },
    "armor_mid-right": {
     "path": "img/noxsky/items/armor_mid-right.webp",
-    "scan_id": "2026-12-13_1650"
+    "scan_id": "2026-12-15_0820"
    },
    "armor_bottom-right": {
     "path": "img/noxsky/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-13_1650"
+    "scan_id": "2026-12-15_0820"
    },
    "accessories_top-left": {
     "path": "img/noxsky/items/accessories_top-left.webp",
-    "scan_id": "2026-12-13_1650"
+    "scan_id": "2026-12-15_0820"
    },
    "accessories_top-right": {
     "path": "img/noxsky/items/accessories_top-right.webp",
-    "scan_id": "2026-12-13_1650"
+    "scan_id": "2026-12-15_0820"
    },
    "accessories_mid-left": {
     "path": "img/noxsky/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-13_1650"
+    "scan_id": "2026-12-15_0820"
    },
    "accessories_mid-right": {
     "path": "img/noxsky/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-13_1650"
+    "scan_id": "2026-12-15_0820"
    },
    "accessories_bottom-left": {
     "path": "img/noxsky/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-13_1650"
+    "scan_id": "2026-12-15_0820"
    },
    "accessories_bottom-right": {
     "path": "img/noxsky/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-13_1650"
+    "scan_id": "2026-12-15_0820"
    }
   }
  },
@@ -537,6 +537,272 @@
    "items_partial_scan": true,
    "scan_id": "2026-12-13_1650",
    "scanned_at": "2026-12-13T16:38:25-08:00",
+   "read_at": "2026-12-13T16:38:25-08:00",
+   "list_power": 295578,
+   "profile_power": 267933,
+   "power": 267933,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Mirage Butterfly Staff",
+     "enhance": 6,
+     "power": 5460
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Divine Soul Bottoms",
+     "enhance": 7,
+     "power": 5408
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Heaven's Starlight Doll",
+     "enhance": 8,
+     "power": 2200
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Divine Soul Gloves",
+     "enhance": 7,
+     "power": 3329
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Divine Boots",
+     "enhance": 7,
+     "power": 3580
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Spacetime Necklace",
+     "enhance": 7,
+     "power": 4449
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2082
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 4,
+     "power": 4543
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": null,
+     "power": 1282
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "power": 5210
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": 5,
+     "power": 1197
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "level": 122,
+   "class": "Spirit Summoner",
+   "main_class": null,
+   "class_switch": null,
+   "possible_leveling_alt": null,
+   "clan": "Kaizen",
+   "clan_position": "Elder",
+   "alias": "Elder",
+   "rankings": {
+    "Level": "21",
+    "Power Score": "17",
+    "Codex": "28",
+    "Clan": "13",
+    "Collection Catalog": "24"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 14",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Locked",
+     "Northern Profound Art": "Locked",
+     "Toad Stance": "Tier 3"
+    },
+    "solitude": "Tier 218(Limbo Realm Stage 7)",
+    "conquests": {
+     "Tower of Conquest": "Stage 15",
+     "Forge": "Stage 13",
+     "Mine": "Stage 13",
+     "Millennial Tree": "Stage 14",
+     "Training Sanctum": "Stage 14",
+     "Tower of Quintessence": "Stage 14",
+     "Tower of Victory": "Stage 14",
+     "Holy Shrine": "Stage 8",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Locked"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "150",
+     "secondary": "59",
+     "pvp": "114"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 1",
+     "Heavenly Worship": "Tier 1",
+     "One Earth": "Tier 1",
+     "United Protection": "Tier 1"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(35 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "4",
+     "Haryeon": "4",
+     "Yuwoon": "5",
+     "Gangrim": "5"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 14,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": null,
+     "Northern Profound Art": null,
+     "Toad Stance": 3
+    },
+    "solitude": {
+     "tier": 218,
+     "realm": "Limbo Realm",
+     "realm_stage": 7
+    },
+    "conquests": {
+     "Tower of Conquest": 15,
+     "Forge": 13,
+     "Mine": 13,
+     "Millennial Tree": 14,
+     "Training Sanctum": 14,
+     "Tower of Quintessence": 14,
+     "Tower of Victory": 14,
+     "Holy Shrine": 8,
+     "Portal": 10,
+     "Sanctuary of Hydra": null
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 150,
+     "secondary": 59,
+     "pvp": 114
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 1,
+     "Heavenly Worship": 1,
+     "One Earth": 1,
+     "United Protection": 1
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 35
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 4,
+     "Haryeon": 4,
+     "Yuwoon": 5,
+     "Gangrim": 5
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "diff_scores": {
+     "Magic Stone": 0.05,
+     "Spirit": 0.03,
+     "Mystical Piece": 0.03,
+     "Magical Soul Orb": 0.08,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 6.22
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": null,
+   "is_me": false,
+   "best_power": 267933,
+   "best_power_at": "2026-12-13T16:47:20-08:00",
+   "last_seen_rank": 17,
+   "last_seen_rank_date": "2026-12-13",
+   "page_power": {
+    "armor": 19977,
+    "accessories": 19885
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 5,
+     "empty": 0,
+     "unread": [
+      "bottom-left"
+     ],
+     "circles_detected": 4
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 4
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-13 16:38 (partial: armor top not read, 11 of 12)",
+   "items_partial_scan": true,
+   "scan_id": "2026-12-15_0820",
+   "scanned_at": "2026-12-15T08:59:20-08:00",
    "read_at": "2026-12-13T16:38:25-08:00",
    "list_power": 295578,
    "profile_power": 267933,

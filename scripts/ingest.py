@@ -404,6 +404,10 @@ def rebuild():
                 # (players read in the later 4:48 PM run carry that run's start, 16:48:39, which is our read_at)
                 if he.get('scanned_at') and any(he.get('scanned_at') in (x.get('scanned_at'), x.get('read_at')) for x in rec['hist'].values()):
                     continue
+                # a resumed scan (Dec 15: started 8:20, resumed 8:59) has scanned_at = resume time on the site,
+                # while the scanner history keeps the original start; the profile read_at is the same read
+                if he.get('read_at') and any(he.get('read_at') == x.get('read_at') for x in rec['hist'].values()):
+                    continue
                 base = {}
                 merged = dict(base)
                 for k, v in he.items():   # prefer the scanner's history values when given

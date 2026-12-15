@@ -1,0 +1,1018 @@
+{
+ "name": "Huera",
+ "key": "huera",
+ "slug": "huera",
+ "history": [
+  {
+   "rank": 20,
+   "confidence": {
+    "name": 1.0,
+    "level": 1.0,
+    "power": 1.0,
+    "clan": 1.0,
+    "clan_position": 1.0,
+    "alias": 1.0,
+    "rankings.Level": 0.87,
+    "rankings.Power Score": 0.82,
+    "rankings.Codex": 0.94,
+    "rankings.Clan": 0.97,
+    "rankings.Collection Catalog": 0.87,
+    "train.training.Constitution": 1.0,
+    "train.training.Muscle STR M.": 1.0,
+    "train.training.Nine Yin M.": 1.0,
+    "train.training.Nine Yang M.": 1.0,
+    "train.training.Violet Mist Art": 1.0,
+    "train.training.Northern Profound Art": 1.0,
+    "train.training.Toad Stance": 1.0,
+    "train.solitude.Solitude Training": 1.0,
+    "train.conquests.Tower of Conquest": 1.0,
+    "train.conquests.Forge": 1.0,
+    "train.conquests.Mine": 1.0,
+    "train.conquests.Millennial Tree": 1.0,
+    "train.conquests.Training Sanctum": 1.0,
+    "train.conquests.Tower of Quintessence": 1.0,
+    "train.conquests.Tower of Victory": 1.0,
+    "train.conquests.Holy Shrine": 1.0,
+    "train.conquests.Portal": 1.0,
+    "train.conquests.Sanctuary of Hydra": 1.0,
+    "train.mystique.Unicorn Lion Mystique": 1.0,
+    "train.mystique.Vermilion Bird Mystique": 1.0,
+    "train.mystique.Black Tortoise Mystique": 1.0,
+    "train.mystique.White Tiger Mystique": 1.0,
+    "train.mystique.Blue Dragon Mystique": 1.0,
+    "train.potential.Hunt": 1.0,
+    "train.potential.Secondary": 1.0,
+    "train.potential.PvP": 1.0,
+    "train.cosmic_harmony.Heaven and Earth": 1.0,
+    "train.cosmic_harmony.Heavenly Worship": 1.0,
+    "train.cosmic_harmony.One Earth": 1.0,
+    "train.cosmic_harmony.United Protection": 1.0,
+    "train.divine_dragon_descent.Pressure Points": 1.0,
+    "train.divine_chart.Hwayang": 0.0,
+    "train.divine_chart.Haryeon": 0.0,
+    "train.divine_chart.Yuwoon": 0.0,
+    "train.divine_chart.Gangrim": 1.0,
+    "class": 1.0
+   },
+   "images": {
+    "character": "huera_character.png",
+    "equip": "huera_equip.png",
+    "equip_set2": "huera_equip_set2.png",
+    "train": "huera_train.png"
+   },
+   "errors": [],
+   "power_check": {
+    "header": 300572,
+    "general": 300572,
+    "rereads": 0
+   },
+   "name": "Huera",
+   "name_source": "copy_name",
+   "level": 113,
+   "power": 300572,
+   "clan": "Vikings",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "general": {
+    "Epithet": null,
+    "Power Score": "300,572",
+    "Alignment": "Normal (0)",
+    "Admiration Point": "0",
+    "Daily Admiration Point": "0/100"
+   },
+   "rankings": {
+    "Level": "57",
+    "Power Score": "20",
+    "Codex": "17",
+    "Clan": "1",
+    "Collection Catalog": "37"
+   },
+   "equip_fp": {
+    "Magic Stone": "000000003d5a3ffe3ffe3ffe3d7a40005e847ebc7fbc7ebc5aa4000000000000",
+    "Spirit": "00006dbe4ffe5ffe5ffe5ffe7ffe0000600060005db45db65ffe7db600000000",
+    "Mystical Piece": "48007db47fb6ffeefff60024007e2dfe7ffe7ffe00007c007c007c007c000000",
+    "Magical Soul Orb": "000035a0000040004a5600000000000069a07ffe7ffe7ffe7ffe7fde7ffe0000",
+    "Ancient Treasure": "ff809000ec20edb4edb6edb6e9248000f800fc00fc00f000f000f000f000f000"
+   },
+   "items": [
+    {
+     "slot": "weapon",
+     "name": "Harmony Dragon Sword",
+     "enhance": 7,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 9910,
+     "power_base": 5140,
+     "power_bonus": 4770,
+     "item_type": "Taoist Weapon",
+     "base_stats": {
+      "PHYS ATK": "1,301",
+      "Spell ATK": "1,301",
+      "Accuracy": "302",
+      "Skill ATK DMG Boost": "67.2%",
+      "Skill DMG Reduction": "67.2%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 1301,
+      "Spell ATK": 1301,
+      "Accuracy": 302,
+      "Skill ATK DMG Boost": 67.2,
+      "Skill DMG Reduction": 67.2
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "1.8%",
+      "Stun RES Boost": "10.4%",
+      "Silence RES Boost": "1.5%",
+      "Knockdown Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 1.8,
+      "Stun RES Boost": 10.4,
+      "Silence RES Boost": 1.5,
+      "Knockdown Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "B",
+      "Stun RES Boost": "S",
+      "Silence RES Boost": "C",
+      "Knockdown Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 1,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "huera_item_armor_top-left.png"
+    },
+    {
+     "slot": "bottoms",
+     "name": "Transcender's Outfit",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 6391,
+     "power_base": 3589,
+     "power_bonus": 2802,
+     "item_type": "Taoist Bottoms",
+     "base_stats": {
+      "PHYS DEF": "319",
+      "PvP ATK DMG Boost": "21.6%",
+      "EVA": "278",
+      "PvP DMG Reduction": "21.6%",
+      "HP": "14,493"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 319,
+      "PvP ATK DMG Boost": 21.6,
+      "EVA": 278,
+      "PvP DMG Reduction": 21.6,
+      "HP": 14493
+     },
+     "additional": {
+      "Stun RES Boost": "4.5%",
+      "Silence Success Boost": "2.2%",
+      "Drop Chance Boost": "0.75%",
+      "Basic ATK DMG Boost": "0.4%",
+      "CRIT": "28"
+     },
+     "additional_num": {
+      "Stun RES Boost": 4.5,
+      "Silence Success Boost": 2.2,
+      "Drop Chance Boost": 0.75,
+      "Basic ATK DMG Boost": 0.4,
+      "CRIT": 28
+     },
+     "additional_rarity": {
+      "Stun RES Boost": "A",
+      "Silence Success Boost": "B",
+      "Drop Chance Boost": "B",
+      "Basic ATK DMG Boost": "B",
+      "CRIT": "S"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "idx": 2,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 242,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "huera_item_armor_top-right.png"
+    },
+    {
+     "slot": "secondary_weapon",
+     "name": "Tathagata's Fly -Whisk",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 3342,
+     "power_base": 1718,
+     "power_bonus": 1624,
+     "item_type": "Taoist Secondary Weapon",
+     "base_stats": {
+      "PHYS ATK": "427",
+      "Spell ATK": "427",
+      "Basic ATK DMG Boost": "34.6%",
+      "Monster ATK DMG Boost": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 427,
+      "Spell ATK": 427,
+      "Basic ATK DMG Boost": 34.6,
+      "Monster ATK DMG Boost": 36.7
+     },
+     "additional": {
+      "CRIT DMG Reduction": "1.2%",
+      "Skill ATK DMG Boost": "0.5%",
+      "Stun RES Boost": "2.2%",
+      "Debilitation Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "CRIT DMG Reduction": 1.2,
+      "Skill ATK DMG Boost": 0.5,
+      "Stun RES Boost": 2.2,
+      "Debilitation Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "CRIT DMG Reduction": "C",
+      "Skill ATK DMG Boost": "C",
+      "Stun RES Boost": "B",
+      "Debilitation Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "grade_source": "title_color",
+     "idx": 3,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "huera_item_armor_mid-left.png"
+    },
+    {
+     "slot": "gloves",
+     "name": "Heavenly Horse Gloves",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3435,
+     "power_base": 1715,
+     "power_bonus": 1720,
+     "item_type": "Taoist Gloves",
+     "base_stats": {
+      "Accuracy": "239",
+      "Monster ATK DMG Boost": "69.8%",
+      "PvP DMG Reduction": "18.7%",
+      "HP": "6,321"
+     },
+     "base_stats_num": {
+      "Accuracy": 239,
+      "Monster ATK DMG Boost": 69.8,
+      "PvP DMG Reduction": 18.7,
+      "HP": 6321
+     },
+     "additional": {
+      "All DMG Reduction": "0.4%",
+      "Stun Success Boost": "10.4%",
+      "Stun RES Boost": "4.5%",
+      "Basic ATK DMG Boost": "0.3%",
+      "Bash ATK DMG Boost": "1.6%"
+     },
+     "additional_num": {
+      "All DMG Reduction": 0.4,
+      "Stun Success Boost": 10.4,
+      "Stun RES Boost": 4.5,
+      "Basic ATK DMG Boost": 0.3,
+      "Bash ATK DMG Boost": 1.6
+     },
+     "additional_rarity": {
+      "All DMG Reduction": "B",
+      "Stun Success Boost": "S",
+      "Stun RES Boost": "A",
+      "Basic ATK DMG Boost": "C",
+      "Bash ATK DMG Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 4,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "huera_item_armor_mid-right.png"
+    },
+    {
+     "slot": "top",
+     "name": "Heavenly Horse Robe",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 4877,
+     "power_base": 2539,
+     "power_bonus": 2338,
+     "item_type": "Taoist Top",
+     "base_stats": {
+      "PHYS DEF": "542",
+      "Spell DEF": "542",
+      "Monster DMG Reduction": "69.8%",
+      "CRIT DMG Reduction": "86.1%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 542,
+      "Spell DEF": 542,
+      "Monster DMG Reduction": 69.8,
+      "CRIT DMG Reduction": 86.1
+     },
+     "additional": {
+      "All ATK DMG Boost": "0.3%",
+      "Debilitation Success Boost": "2.2%",
+      "Basic ATK DMG Boost": "2.7%",
+      "Monster DMG Reduction": "0.5%"
+     },
+     "additional_num": {
+      "All ATK DMG Boost": 0.3,
+      "Debilitation Success Boost": 2.2,
+      "Basic ATK DMG Boost": 2.7,
+      "Monster DMG Reduction": 0.5
+     },
+     "additional_rarity": {
+      "All ATK DMG Boost": "C",
+      "Debilitation Success Boost": "B",
+      "Basic ATK DMG Boost": "S",
+      "Monster DMG Reduction": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "huera_item_armor_bottom-left.png"
+    },
+    {
+     "slot": "boots",
+     "name": "Transcender's Boots",
+     "enhance": 5,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 4094,
+     "power_base": 2535,
+     "power_bonus": 1559,
+     "item_type": "Taoist Boots",
+     "base_stats": {
+      "PHYS DEF": "291",
+      "EVA": "254",
+      "All ATK DMG Boost": "17.3%",
+      "All DMG Reduction": "17.3%",
+      "HP": "6,625"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 291,
+      "EVA": 254,
+      "All ATK DMG Boost": 17.3,
+      "All DMG Reduction": 17.3,
+      "HP": 6625
+     },
+     "additional": {
+      "Bash DMG Reduction": "2.4%",
+      "Boss ATK DMG Boost": "0.6%",
+      "Drop Chance Boost": "0.5%",
+      "Basic ATK DMG Boost": "0.4%",
+      "Hunting EXP Boost": "0.5%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 2.4,
+      "Boss ATK DMG Boost": 0.6,
+      "Drop Chance Boost": 0.5,
+      "Basic ATK DMG Boost": 0.4,
+      "Hunting EXP Boost": 0.5
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "B",
+      "Boss ATK DMG Boost": "C",
+      "Drop Chance Boost": "C",
+      "Basic ATK DMG Boost": "B",
+      "Hunting EXP Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.82,
+     "idx": 6,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 245,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.17
+     },
+     "crop": "huera_item_armor_bottom-right.png"
+    },
+    {
+     "slot": "necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5730,
+     "power_base": 3196,
+     "power_bonus": 2534,
+     "item_type": "Common Necklace",
+     "base_stats": {
+      "PHYS ATK": "599",
+      "CRIT": "515",
+      "Boss DMG Reduction": "81.8%",
+      "CRIT EVA": "515",
+      "MP": "2,149"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 599,
+      "CRIT": 515,
+      "Boss DMG Reduction": 81.8,
+      "CRIT EVA": 515,
+      "MP": 2149
+     },
+     "additional": {
+      "Boss DMG Reduction": "0.9%",
+      "All ATK DMG Boost": "0.9%",
+      "All DMG Reduction": "0.4%",
+      "Knockdown RES Boost": "10.4%",
+      "CRIT DMG Reduction": "1.2%"
+     },
+     "additional_num": {
+      "Boss DMG Reduction": 0.9,
+      "All ATK DMG Boost": 0.9,
+      "All DMG Reduction": 0.4,
+      "Knockdown RES Boost": 10.4,
+      "CRIT DMG Reduction": 1.2
+     },
+     "additional_rarity": {
+      "Boss DMG Reduction": "B",
+      "All ATK DMG Boost": "A",
+      "All DMG Reduction": "B",
+      "Knockdown RES Boost": "S",
+      "CRIT DMG Reduction": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "unread_rows": [
+      {
+       "part": "additional",
+       "value": "5"
+      }
+     ],
+     "power_conf": 0.8,
+     "idx": 1,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 252,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "huera_item_accessories_top-left.png"
+    },
+    {
+     "slot": "earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 2187,
+     "power_base": 1058,
+     "power_bonus": 1129,
+     "item_type": "Common Earrings",
+     "base_stats": {
+      "PHYS DEF": "220",
+      "Spell DEF": "220",
+      "Basic DMG Reduction": "34.6%",
+      "Monster DMG Reduction": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 220,
+      "Spell DEF": 220,
+      "Basic DMG Reduction": 34.6,
+      "Monster DMG Reduction": 36.7
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "1.8%",
+      "Boss DMG Reduction": "0.6%",
+      "Debilitation RES Boost": "2.2%",
+      "Silence RES Boost": "10.4%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 1.8,
+      "Boss DMG Reduction": 0.6,
+      "Debilitation RES Boost": 2.2,
+      "Silence RES Boost": 10.4
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "B",
+      "Boss DMG Reduction": "C",
+      "Debilitation RES Boost": "B",
+      "Silence RES Boost": "S"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "unread_rows": [
+      {
+       "part": "additional",
+       "value": "5"
+      }
+     ],
+     "power_conf": 0.8,
+     "idx": 2,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.18
+     },
+     "crop": "huera_item_accessories_top-right.png"
+    },
+    {
+     "slot": "bracelet",
+     "name": "Chakravarti Bracelet",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 6354,
+     "power_base": 3026,
+     "power_bonus": 3328,
+     "item_type": "Common Bracelet",
+     "base_stats": {
+      "Spell ATK": "579",
+      "Spell DEF": "585",
+      "Bash DMG Reduction": "92.9%",
+      "MP": "1,985"
+     },
+     "base_stats_num": {
+      "Spell ATK": 579,
+      "Spell DEF": 585,
+      "Bash DMG Reduction": 92.9,
+      "MP": 1985
+     },
+     "additional": {
+      "Stun Success Boost": "1.5%",
+      "Stun RES Boost": "2.2%",
+      "Hunting EXP Boost": "0.5%",
+      "Lucky Drop Chance Boost": "0.75%"
+     },
+     "additional_num": {
+      "Stun Success Boost": 1.5,
+      "Stun RES Boost": 2.2,
+      "Hunting EXP Boost": 0.5,
+      "Lucky Drop Chance Boost": 0.75
+     },
+     "additional_rarity": {
+      "Stun Success Boost": "C",
+      "Stun RES Boost": "B",
+      "Hunting EXP Boost": "C",
+      "Lucky Drop Chance Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "unread_rows": [
+      {
+       "part": "additional",
+       "value": "5"
+      }
+     ],
+     "power_conf": 0.8,
+     "grade_source": "title_color",
+     "idx": 3,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "huera_item_accessories_mid-left.png"
+    },
+    {
+     "slot": "medallion",
+     "name": "Yin-Yang Medallion",
+     "enhance": 5,
+     "grade": "Rare",
+     "bound": true,
+     "tier": "IV",
+     "power": 706,
+     "power_base": 415,
+     "power_bonus": 291,
+     "item_type": "Common Medallion",
+     "base_stats": {
+      "Monster ATK DMG Boost": "20.1%",
+      "CRIT EVA": "133",
+      "CRIT DMG Reduction": "24.2%"
+     },
+     "base_stats_num": {
+      "Monster ATK DMG Boost": 20.1,
+      "CRIT EVA": 133,
+      "CRIT DMG Reduction": 24.2
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%",
+      "All ATK DMG Boost": "0.3%",
+      "Stun RES Boost": "2.2%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8,
+      "All ATK DMG Boost": 0.3,
+      "Stun RES Boost": 2.2
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B",
+      "All ATK DMG Boost": "C",
+      "Stun RES Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "unread_rows": [
+      {
+       "part": "additional",
+       "value": "5"
+      }
+     ],
+     "idx": 4,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 249,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "huera_item_accessories_mid-right.png"
+    },
+    {
+     "slot": "ring",
+     "name": "Chakravarti Ring",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 4692,
+     "power_base": 2224,
+     "power_bonus": 2468,
+     "item_type": "Common Ring",
+     "base_stats": {
+      "PHYS ATK": "579",
+      "Spell ATK": "579",
+      "Boss ATK DMG Boost": "75.3%",
+      "All DMG Reduction": "18.5%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 579,
+      "Spell ATK": 579,
+      "Boss ATK DMG Boost": 75.3,
+      "All DMG Reduction": 18.5
+     },
+     "additional": {
+      "CRIT EVA": "12",
+      "Monster DMG Reduction": "0.5%",
+      "All ATK DMG Boost": "0.9%",
+      "Silence Success Boost": "1.5%",
+      "Stun Success Boost": "4.5%"
+     },
+     "additional_num": {
+      "CRIT EVA": 12,
+      "Monster DMG Reduction": 0.5,
+      "All ATK DMG Boost": 0.9,
+      "Silence Success Boost": 1.5,
+      "Stun Success Boost": 4.5
+     },
+     "additional_rarity": {
+      "CRIT EVA": "A",
+      "Monster DMG Reduction": "C",
+      "All ATK DMG Boost": "A",
+      "Silence Success Boost": "C",
+      "Stun Success Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "unread_rows": [
+      {
+       "part": "additional",
+       "value": "5"
+      }
+     ],
+     "power_conf": 0.8,
+     "idx": 5,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "huera_item_accessories_bottom-left.png"
+    },
+    {
+     "slot": "charm",
+     "name": "Roar Charm",
+     "enhance": null,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 1197,
+     "power_base": 700,
+     "power_bonus": 497,
+     "item_type": "Common Charm",
+     "base_stats": {
+      "Monster DMG Reduction": "34.3%",
+      "CRIT": "224",
+      "Monster EVA Boost": "68",
+      "Bash DMG Reduction": "41.7%"
+     },
+     "base_stats_num": {
+      "Monster DMG Reduction": 34.3,
+      "CRIT": 224,
+      "Monster EVA Boost": 68,
+      "Bash DMG Reduction": 41.7
+     },
+     "additional": {
+      "CRIT DMG Reduction": "1.2%",
+      "Boss ATK DMG Boost": "0.6%",
+      "Stun RES Boost": "2.2%",
+      "Debilitation Success Boost": "1.5%",
+      "Silence RES Boost": "2.2%"
+     },
+     "additional_num": {
+      "CRIT DMG Reduction": 1.2,
+      "Boss ATK DMG Boost": 0.6,
+      "Stun RES Boost": 2.2,
+      "Debilitation Success Boost": 1.5,
+      "Silence RES Boost": 2.2
+     },
+     "additional_rarity": {
+      "CRIT DMG Reduction": "C",
+      "Boss ATK DMG Boost": "C",
+      "Stun RES Boost": "B",
+      "Debilitation Success Boost": "C",
+      "Silence RES Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "unread_rows": [
+      {
+       "part": "additional",
+       "value": "5"
+      }
+     ],
+     "power_conf": 0.8,
+     "grade_source": "title_color",
+     "idx": 6,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": true,
+      "waited_s": 0.15
+     },
+     "crop": "huera_item_accessories_bottom-right.png"
+    }
+   ],
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_seconds": 40.4,
+   "page_power": {
+    "armor": 32049,
+    "accessories": 20866
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "diff_scores": {
+     "Magic Stone": 0.0,
+     "Spirit": 0.01,
+     "Mystical Piece": 0.04,
+     "Magical Soul Orb": 0.06,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 4.22
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "train": {
+    "training": {
+     "Constitution": "Tier 15",
+     "Muscle STR M.": "Tier 12",
+     "Nine Yin M.": "Tier 12",
+     "Nine Yang M.": "Tier 12",
+     "Violet Mist Art": "Tier 4",
+     "Northern Profound Art": "Tier 4",
+     "Toad Stance": "Tier 5"
+    },
+    "solitude": "Tier 156(Profound Realm Stage 9)",
+    "conquests": {
+     "Tower of Conquest": "Stage 14",
+     "Forge": "Stage 13",
+     "Mine": "Stage 14",
+     "Millennial Tree": "Stage 13",
+     "Training Sanctum": "Stage 13",
+     "Tower of Quintessence": "Stage 13",
+     "Tower of Victory": "Stage 14",
+     "Holy Shrine": "Stage 11",
+     "Portal": "Stage 13",
+     "Sanctuary of Hydra": "Stage 2"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "165",
+     "secondary": "118",
+     "pvp": "122"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Locked",
+     "Heavenly Worship": "Locked",
+     "One Earth": "Locked",
+     "United Protection": "Locked"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(12 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": null,
+     "Haryeon": null,
+     "Yuwoon": null,
+     "Gangrim": "4"
+    }
+   },
+   "divine_dragon_descent": {
+    "Pressure Points": "6 unlocked(12 stat(s))"
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 15,
+     "Muscle STR M.": 12,
+     "Nine Yin M.": 12,
+     "Nine Yang M.": 12,
+     "Violet Mist Art": 4,
+     "Northern Profound Art": 4,
+     "Toad Stance": 5
+    },
+    "solitude": {
+     "tier": 156,
+     "realm": "Profound Realm",
+     "realm_stage": 9
+    },
+    "conquests": {
+     "Tower of Conquest": 14,
+     "Forge": 13,
+     "Mine": 14,
+     "Millennial Tree": 13,
+     "Training Sanctum": 13,
+     "Tower of Quintessence": 13,
+     "Tower of Victory": 14,
+     "Holy Shrine": 11,
+     "Portal": 13,
+     "Sanctuary of Hydra": 2
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 165,
+     "secondary": 118,
+     "pvp": 122
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": null,
+     "Heavenly Worship": null,
+     "One Earth": null,
+     "United Protection": null
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 12
+     }
+    },
+    "divine_chart": {
+     "Hwayang": null,
+     "Haryeon": null,
+     "Yuwoon": null,
+     "Gangrim": 4
+    }
+   },
+   "list_row": {
+    "rank": 20,
+    "name": "Huera",
+    "clan": "Vikings",
+    "power": 300325
+   },
+   "class": "Taoist",
+   "class_source": "weapon_type",
+   "scanned_at": "2026-12-15T08:20:03-08:00",
+   "started_at": "2026-12-15T08:20:03-08:00",
+   "resumed_at": "2026-12-15T08:28:33-08:00",
+   "read_at": "2026-12-15T08:30:02-08:00",
+   "profile_power": 300572,
+   "scan_seconds": 44.7,
+   "scan_id": "2026-12-15"
+  }
+ ],
+ "main_class": null,
+ "class_switch": null,
+ "possible_leveling_alt": null,
+ "gear_anomaly": {
+  "flag": false,
+  "reasons": []
+ },
+ "changes": [],
+ "latest": {
+  "rank": 20,
+  "level": 113,
+  "power": 300572,
+  "class": "Taoist",
+  "clan": "Vikings",
+  "scanned_at": "2026-12-15T08:20:03-08:00"
+ }
+}

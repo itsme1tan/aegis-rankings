@@ -5,8 +5,8 @@
   "enzoya"
  ],
  "is_me": true,
- "best_power": 322682,
- "best_power_at": "2026-12-15T08:22:28-08:00",
+ "best_power": 330516,
+ "best_power_at": "2026-12-16T07:04:11-08:00",
  "main_class": "Lancer",
  "class_switch": null,
  "possible_leveling_alt": false,
@@ -23,76 +23,76 @@
  "images": {
   "character": {
    "path": "img/enzoya/character.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/enzoya/equip.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/enzoya/equip_set2.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/enzoya/train.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/enzoya/items/armor_top-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_top-right": {
     "path": "img/enzoya/items/armor_top-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_mid-left": {
     "path": "img/enzoya/items/armor_mid-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_mid-right": {
     "path": "img/enzoya/items/armor_mid-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_bottom-left": {
     "path": "img/enzoya/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_bottom-right": {
     "path": "img/enzoya/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_top-left": {
     "path": "img/enzoya/items/accessories_top-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_top-right": {
     "path": "img/enzoya/items/accessories_top-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_mid-left": {
     "path": "img/enzoya/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_mid-right": {
     "path": "img/enzoya/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_bottom-left": {
     "path": "img/enzoya/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_bottom-right": {
     "path": "img/enzoya/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    }
   }
  },
@@ -1655,6 +1655,281 @@
    "list_power": 348953,
    "profile_power": 322682,
    "power": 322682,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Dragon Frenzy Halberd",
+     "enhance": 5,
+     "power": 8307
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "True Demon Combat Uniform",
+     "enhance": 7,
+     "power": 5418
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Heavenly Thunder Hand Polearm",
+     "enhance": 7,
+     "power": 3226
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "True Demon Combat Gloves",
+     "enhance": 7,
+     "power": 3382
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "True Demon Combat Uniform",
+     "enhance": 7,
+     "power": 4861
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "True Demon Combat Boots",
+     "enhance": 7,
+     "power": 3589
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 5,
+     "power": 5175
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2116
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "power": 5798
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": 2,
+     "power": 950
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "power": 5293
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": 3,
+     "power": 1018
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "level": 128,
+   "class": "Lancer",
+   "main_class": "Lancer",
+   "class_switch": null,
+   "possible_leveling_alt": false,
+   "clan": "Kaizen",
+   "clan_position": "Leader",
+   "alias": "Leader",
+   "rankings": {
+    "Level": "17",
+    "Power Score": "8",
+    "Codex": "16",
+    "Clan": "12",
+    "Collection Catalog": "16"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 17",
+     "Muscle STR M.": "Tier 12",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 10",
+     "Violet Mist Art": "Tier 5",
+     "Northern Profound Art": "Tier 5",
+     "Toad Stance": "Tier 9"
+    },
+    "solitude": "Tier 192(Limbo Realm Stage 4)",
+    "conquests": {
+     "Tower of Conquest": "Stage 17",
+     "Forge": "Stage 15",
+     "Mine": "Stage 15",
+     "Millennial Tree": "Stage 16",
+     "Training Sanctum": "Stage 16",
+     "Tower of Quintessence": "Stage 16",
+     "Tower of Victory": "Stage 16",
+     "Holy Shrine": "Stage 8",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Locked"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "183",
+     "secondary": "168",
+     "pvp": "165"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 2",
+     "Heavenly Worship": "Tier 1",
+     "One Earth": "Tier 2",
+     "United Protection": "Tier 1"
+    },
+    "divine_chart": {
+     "Hwayang": "19",
+     "Haryeon": "17",
+     "Yuwoon": "16",
+     "Gangrim": "11"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(29 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 17,
+     "Muscle STR M.": 12,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 10,
+     "Violet Mist Art": 5,
+     "Northern Profound Art": 5,
+     "Toad Stance": 9
+    },
+    "solitude": {
+     "tier": 192,
+     "realm": "Limbo Realm",
+     "realm_stage": 4
+    },
+    "conquests": {
+     "Tower of Conquest": 17,
+     "Forge": 15,
+     "Mine": 15,
+     "Millennial Tree": 16,
+     "Training Sanctum": 16,
+     "Tower of Quintessence": 16,
+     "Tower of Victory": 16,
+     "Holy Shrine": 8,
+     "Portal": 10,
+     "Sanctuary of Hydra": null
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 183,
+     "secondary": 168,
+     "pvp": 165
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 2,
+     "Heavenly Worship": 1,
+     "One Earth": 2,
+     "United Protection": 1
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 29
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 19,
+     "Haryeon": 17,
+     "Yuwoon": 16,
+     "Gangrim": 11
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.06,
+     "Spirit": 0.33,
+     "Mystical Piece": 0.06,
+     "Magical Soul Orb": 0.11,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 7.36
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": true,
+   "best_power": 330516,
+   "best_power_at": "2026-12-16T07:04:11-08:00",
+   "last_seen_rank": 8,
+   "last_seen_rank_date": "2026-12-16",
+   "page_power": {
+    "armor": 29701,
+    "accessories": 20350
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-16 07:04",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-16_0659",
+   "scanned_at": "2026-12-16T07:17:18-08:00",
+   "read_at": "2026-12-16T07:04:11-08:00",
+   "list_power": 348953,
+   "profile_power": 330516,
+   "power": 330516,
    "items": [
     {
      "slot": "weapon",
@@ -1699,10 +1974,10 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 254,
+      "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.15
      },
      "crop": "items/enzoya_item_armor_top-left.png"
     },
@@ -1751,7 +2026,7 @@
      "page_name": "armor",
      "pos": "top-right",
      "read_quality": {
-      "bright": 249,
+      "bright": 248,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
@@ -1805,31 +2080,29 @@
      "page_name": "armor",
      "pos": "mid-left",
      "read_quality": {
-      "bright": 254,
+      "bright": 253,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/enzoya_item_armor_mid-left.png"
     },
     {
      "slot": "gloves",
      "name": "True Demon Combat Gloves",
-     "enhance": 7,
+     "enhance": 8,
      "grade": "Epic",
      "bound": true,
      "tier": null,
-     "power": 3382,
+     "power": 3640,
      "power_base": 1715,
-     "power_bonus": 1667,
+     "power_bonus": 1925,
      "item_type": "Lancer Gloves",
      "base_stats": {
-      "Accuracy": "239",
-      "HP": "6,321"
+      "Accuracy": "258"
      },
      "base_stats_num": {
-      "Accuracy": 239,
-      "HP": 6321
+      "Accuracy": 258
      },
      "additional": {
       "Bash DMG Reduction": "9.6%",
@@ -1851,7 +2124,7 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "power_conf": 0.75,
+     "power_conf": 0.72,
      "idx": 4,
      "page": 1,
      "page_name": "armor",
@@ -1860,28 +2133,28 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.15
      },
      "crop": "items/enzoya_item_armor_mid-right.png"
     },
     {
      "slot": "top",
      "name": "True Demon Combat Uniform",
-     "enhance": 7,
+     "enhance": 8,
      "grade": "Epic",
-     "bound": true,
-     "tier": "IV",
-     "power": 4861,
+     "bound": null,
+     "tier": null,
+     "power": 5242,
      "power_base": 2539,
-     "power_bonus": 2322,
+     "power_bonus": 2703,
      "item_type": "Lancer Top",
      "base_stats": {
-      "PHYS DEF": "542",
-      "Spell DEF": "542"
+      "PHYS DEF": "585",
+      "Spell DEF": "585"
      },
      "base_stats_num": {
-      "PHYS DEF": 542,
-      "Spell DEF": 542
+      "PHYS DEF": 585,
+      "Spell DEF": 585
      },
      "additional": {
       "GJ CRIT DMG Reduction": "1.8%",
@@ -1897,6 +2170,7 @@
      },
      "primal_force_header": false,
      "more_below": false,
+     "power_conf": 0.72,
      "idx": 5,
      "page": 1,
      "page_name": "armor",
@@ -1912,23 +2186,21 @@
     {
      "slot": "boots",
      "name": "True Demon Combat Boots",
-     "enhance": 7,
+     "enhance": 8,
      "grade": "Epic",
      "bound": true,
      "tier": null,
-     "power": 3589,
+     "power": 3868,
      "power_base": 1855,
-     "power_bonus": 1734,
+     "power_bonus": 2013,
      "item_type": "Lancer Boots",
      "base_stats": {
-      "PHYS DEF": "270",
-      "EVA": "239",
-      "HP": "6,321"
+      "PHYS DEF": "291",
+      "EVA": "258"
      },
      "base_stats_num": {
-      "PHYS DEF": 270,
-      "EVA": 239,
-      "HP": 6321
+      "PHYS DEF": 291,
+      "EVA": 258
      },
      "additional": {
       "Skill ATK DMG Boost": "0.7%",
@@ -1998,10 +2270,10 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 253,
+      "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
      "crop": "items/enzoya_item_accessories_top-left.png"
     },
@@ -2010,8 +2282,8 @@
      "name": "Spacetime Earrings",
      "enhance": 7,
      "grade": "Epic",
-     "bound": true,
-     "tier": "IV",
+     "bound": null,
+     "tier": null,
      "power": 2116,
      "power_base": 1058,
      "power_bonus": 1058,
@@ -2094,7 +2366,6 @@
      "primal_force_header": false,
      "more_below": false,
      "power_conf": 0.72,
-     "grade_source": "title_color",
      "idx": 3,
      "page": 2,
      "page_name": "accessories",
@@ -2103,7 +2374,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
      "crop": "items/enzoya_item_accessories_mid-left.png"
     },
@@ -2144,7 +2415,7 @@
      "read_quality": {
       "bright": 255,
       "settled": true,
-      "reread": false,
+      "reread": true,
       "waited_s": 0.16
      },
      "crop": "items/enzoya_item_accessories_mid-right.png"
@@ -2155,7 +2426,7 @@
      "enhance": 6,
      "grade": "Legendary",
      "bound": true,
-     "tier": "I",
+     "tier": null,
      "power": 5293,
      "power_base": 2958,
      "power_bonus": 2335,
@@ -2191,9 +2462,9 @@
      "page_name": "accessories",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 250,
+      "bright": 245,
       "settled": true,
-      "reread": true,
+      "reread": false,
       "waited_s": 0.16
      },
      "crop": "items/enzoya_item_accessories_bottom-left.png"
@@ -2237,7 +2508,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/enzoya_item_accessories_bottom-right.png"
     }
@@ -2269,22 +2540,22 @@
      "set": "armor",
      "slot": "Gloves",
      "name": "True Demon Combat Gloves",
-     "enhance": 7,
-     "power": 3382
+     "enhance": 8,
+     "power": 3640
     },
     {
      "set": "armor",
      "slot": "Top",
      "name": "True Demon Combat Uniform",
-     "enhance": 7,
-     "power": 4861
+     "enhance": 8,
+     "power": 5242
     },
     {
      "set": "armor",
      "slot": "Boots",
      "name": "True Demon Combat Boots",
-     "enhance": 7,
-     "power": 3589
+     "enhance": 8,
+     "power": 3868
     },
     {
      "set": "accessories",
@@ -2681,6 +2952,181 @@
      "better": true
     }
    ]
+  },
+  {
+   "from_scan": "2026-12-15_0820",
+   "to_scan": "2026-12-16_0659",
+   "scanned_at": "2026-12-16T07:17:18-08:00",
+   "changes": [
+    {
+     "stat": "Best power",
+     "from": 322682,
+     "to": 330516,
+     "delta": 7834,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 127,
+     "to": 128,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 322682,
+     "to": 330516,
+     "delta": 7834,
+     "better": true
+    },
+    {
+     "stat": "Gear Gloves enhance (True Demon Combat Gloves)",
+     "from": 7,
+     "to": 8,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Gear Gloves power (True Demon Combat Gloves)",
+     "from": 3382,
+     "to": 3640,
+     "delta": 258,
+     "better": true
+    },
+    {
+     "stat": "Gear Top enhance (True Demon Combat Uniform)",
+     "from": 7,
+     "to": 8,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Gear Top power (True Demon Combat Uniform)",
+     "from": 4861,
+     "to": 5242,
+     "delta": 381,
+     "better": true
+    },
+    {
+     "stat": "Gear Boots enhance (True Demon Combat Boots)",
+     "from": 7,
+     "to": 8,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Gear Boots power (True Demon Combat Boots)",
+     "from": 3589,
+     "to": 3868,
+     "delta": 279,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Forge",
+     "from": 14,
+     "to": 15,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Millennial Tree",
+     "from": 15,
+     "to": 16,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Mine",
+     "from": 13,
+     "to": 15,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Tower of Conquest",
+     "from": 15,
+     "to": 17,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Tower of Quintessence",
+     "from": 14,
+     "to": 16,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Tower of Victory",
+     "from": 15,
+     "to": 16,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Training Sanctum",
+     "from": 15,
+     "to": 16,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Haryeon",
+     "from": 16,
+     "to": 17,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Hwayang",
+     "from": 18,
+     "to": 19,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Potential: hunt",
+     "from": 177,
+     "to": 183,
+     "delta": 6,
+     "better": true
+    },
+    {
+     "stat": "Potential: pvp",
+     "from": 164,
+     "to": 165,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Potential: secondary",
+     "from": 162,
+     "to": 168,
+     "delta": 6,
+     "better": true
+    },
+    {
+     "stat": "Training: Constitution",
+     "from": 16,
+     "to": 17,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Training: Nine Yang M.",
+     "from": 9,
+     "to": 10,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Training: Northern Profound Art",
+     "from": 4,
+     "to": 5,
+     "delta": 1,
+     "better": true
+    }
+   ]
   }
  ],
  "scanner_changes": [
@@ -2732,6 +3178,29 @@
     "solitude: realm Profound Realm -> Limbo Realm",
     "solitude: realm_stage 10 -> 4 (-6)",
     "solitude: tier 164 -> 192 (+28)"
+   ]
+  },
+  {
+   "scan": "2026-12-16",
+   "scanned_at": "2026-12-16T06:59:57-08:00",
+   "changes": [
+    "Level 127 -> 128 (+1)",
+    "Power 322,682 -> 330,516 (+7,834)",
+    "conquests: Forge 14 -> 15 (+1)",
+    "conquests: Millennial Tree 15 -> 16 (+1)",
+    "conquests: Mine 13 -> 15 (+2)",
+    "conquests: Tower of Conquest 15 -> 17 (+2)",
+    "conquests: Tower of Quintessence 14 -> 16 (+2)",
+    "conquests: Tower of Victory 15 -> 16 (+1)",
+    "conquests: Training Sanctum 15 -> 16 (+1)",
+    "divine_chart: Haryeon 16 -> 17 (+1)",
+    "divine_chart: Hwayang 18 -> 19 (+1)",
+    "potential: hunt 177 -> 183 (+6)",
+    "potential: pvp 164 -> 165 (+1)",
+    "potential: secondary 162 -> 168 (+6)",
+    "training: Constitution 16 -> 17 (+1)",
+    "training: Nine Yang M. 9 -> 10 (+1)",
+    "training: Northern Profound Art 4 -> 5 (+1)"
    ]
   }
  ]

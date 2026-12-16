@@ -1,9 +1,9 @@
 {
  "server": "AEGIS",
- "generated_at": "2026-12-15T08:59:20-08:00",
+ "generated_at": "2026-12-16T07:17:18-08:00",
  "players_tracked": 26,
- "snapshots": 129,
- "scan_id": "2026-12-15_0820",
+ "snapshots": 149,
+ "scan_id": "2026-12-16_0659",
  "scans": [
   {
    "id": "2026-12-11_2307",
@@ -70,9 +70,961 @@
    "at": "2026-12-15T08:59:20-08:00",
    "source": "scan",
    "players": 20
+  },
+  {
+   "id": "2026-12-16_0659",
+   "at": "2026-12-16T07:17:18-08:00",
+   "source": "scan",
+   "players": 20
   }
  ],
  "events": [
+  {
+   "id": "2c514a480127",
+   "player": "Niel Cash",
+   "slug": "niel-cash",
+   "ts": "2026-12-16T07:18:32-08:00",
+   "prev_ts": "2026-12-15T08:29:17-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 425599,
+   "new": 419749,
+   "delta": -5850,
+   "pct": -1.37,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "3705592a2e8e",
+   "player": "Mizeravao",
+   "slug": "mizeravao",
+   "ts": "2026-12-16T07:18:01-08:00",
+   "prev_ts": "2026-12-15T09:05:35-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 114,
+   "new": 115,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "3315ece620df",
+   "player": "Mizeravao",
+   "slug": "mizeravao",
+   "ts": "2026-12-16T07:18:01-08:00",
+   "prev_ts": "2026-12-15T09:05:35-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 315132,
+   "new": 297424,
+   "delta": -17708,
+   "pct": -5.62,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "0ce1012b8a76",
+   "player": "Mizeravao",
+   "slug": "mizeravao",
+   "ts": "2026-12-16T07:18:01-08:00",
+   "prev_ts": "2026-12-15T09:05:35-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "earrings",
+   "old": "Chakravarti Earrings",
+   "new": "Spacetime Earrings",
+   "old_power": 1998,
+   "new_power": 2138,
+   "crops": {
+    "old": "img/_feed/0ce1012b8a76_old.webp",
+    "new": "img/_feed/0ce1012b8a76_new.webp"
+   }
+  },
+  {
+   "id": "0fc16ea273d1",
+   "player": "Mizeravao",
+   "slug": "mizeravao",
+   "ts": "2026-12-16T07:18:01-08:00",
+   "prev_ts": "2026-12-15T09:05:35-08:00",
+   "type": "stats",
+   "confidence": "high",
+   "slot": "bracelet",
+   "item": "Spacetime Bracelet",
+   "old": {
+    "Stun RES Boost": "1.5%",
+    "Debilitation Success Boost": "1.5%",
+    "Silence Success Boost": "2.2%",
+    "Stun Success Boost": "2.2%"
+   },
+   "new": {
+    "CRIT DMG Reduction": "1.2%",
+    "Bash ATK DMG Boost": "2.4%",
+    "All ATK DMG Boost": "0.9%",
+    "Hunting EXP Boost": "0.5%",
+    "Silence Success Boost": "2.2%"
+   },
+   "crops": {
+    "old": "img/_feed/0fc16ea273d1_old.webp",
+    "new": "img/_feed/0fc16ea273d1_new.webp"
+   }
+  },
+  {
+   "id": "96f234c5ceb5",
+   "player": "Mizeravao",
+   "slug": "mizeravao",
+   "ts": "2026-12-16T07:18:01-08:00",
+   "prev_ts": "2026-12-15T09:05:35-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "ring",
+   "old": "Spacetime Ring",
+   "new": "Chakravarti Ring",
+   "old_power": 4277,
+   "new_power": 4452,
+   "crops": {
+    "old": "img/_feed/96f234c5ceb5_old.webp",
+    "new": "img/_feed/96f234c5ceb5_new.webp"
+   }
+  },
+  {
+   "id": "673927b201a3",
+   "player": "Mizeravao",
+   "slug": "mizeravao",
+   "ts": "2026-12-16T07:18:01-08:00",
+   "prev_ts": "2026-12-15T09:05:35-08:00",
+   "type": "stats",
+   "confidence": "high",
+   "slot": "charm",
+   "item": "Roar Charm",
+   "old": {
+    "Bash DMG Reduction": "4.8%",
+    "Boss DMG Reduction": "0.9%",
+    "All DMG Reduction": "0.9%",
+    "Lucky Drop Chance Boost": "1.5%"
+   },
+   "new": {
+    "BOSS ATK DMG Boost": "0.9%",
+    "Monster DMG Reduction": "0.5%",
+    "Skill DMG Reduction": "3.5%",
+    "Boss DMG Reduction": "4.1%"
+   },
+   "crops": {
+    "old": "img/_feed/673927b201a3_old.webp",
+    "new": "img/_feed/673927b201a3_new.webp"
+   }
+  },
+  {
+   "id": "38a91280432b",
+   "player": "Huera",
+   "slug": "huera",
+   "ts": "2026-12-16T07:16:05-08:00",
+   "prev_ts": "2026-12-15T08:30:02-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 300572,
+   "new": 299977,
+   "delta": -595,
+   "pct": -0.2,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "a08c433745ae",
+   "player": "Lakoko",
+   "slug": "lakoko",
+   "ts": "2026-12-16T07:15:20-08:00",
+   "prev_ts": "2026-12-15T08:21:15-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 127,
+   "new": 130,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "bdd636a9973c",
+   "player": "Lakoko",
+   "slug": "lakoko",
+   "ts": "2026-12-16T07:15:20-08:00",
+   "prev_ts": "2026-12-15T08:21:15-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 305135,
+   "new": 355862,
+   "delta": 50727,
+   "pct": 16.62,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "fce140eaa2c9",
+   "player": "NightKingBDL",
+   "slug": "nightkingbdl",
+   "ts": "2026-12-16T07:14:48-08:00",
+   "prev_ts": "2026-12-15T08:20:41-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 282055,
+   "new": 288905,
+   "delta": 6850,
+   "pct": 2.43,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "f36e2fdcdb4c",
+   "player": "NightKingBDL",
+   "slug": "nightkingbdl",
+   "ts": "2026-12-16T07:14:48-08:00",
+   "prev_ts": "2026-12-15T08:20:41-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "boots",
+   "item": "Skyearth Sage Outfit Boots",
+   "old": 5,
+   "new": 7,
+   "crops": {
+    "old": "img/_feed/f36e2fdcdb4c_old.webp",
+    "new": "img/_feed/f36e2fdcdb4c_new.webp"
+   }
+  },
+  {
+   "id": "ff2353db17f2",
+   "player": "NightKingBDL",
+   "slug": "nightkingbdl",
+   "ts": "2026-12-16T07:14:48-08:00",
+   "prev_ts": "2026-12-15T08:20:41-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "ring",
+   "item": "Heavenly Connection Ring",
+   "old": 5,
+   "new": 6,
+   "crops": {
+    "old": "img/_feed/ff2353db17f2_old.webp",
+    "new": "img/_feed/ff2353db17f2_new.webp"
+   }
+  },
+  {
+   "id": "bb085d8eb73a",
+   "player": "VK・ 鬼影",
+   "slug": "vk----",
+   "ts": "2026-12-16T07:13:46-08:00",
+   "prev_ts": "2026-12-15T09:05:01-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 124,
+   "new": 126,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "be65b72690ed",
+   "player": "VK・ 鬼影",
+   "slug": "vk----",
+   "ts": "2026-12-16T07:13:46-08:00",
+   "prev_ts": "2026-12-15T09:05:01-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 318132,
+   "new": 322953,
+   "delta": 4821,
+   "pct": 1.52,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "654410d54aab",
+   "player": "Disord3r",
+   "slug": "disord3r",
+   "ts": "2026-12-16T07:13:15-08:00",
+   "prev_ts": "2026-12-15T09:04:26-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 131,
+   "new": 133,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "050ec2777ce7",
+   "player": "Disord3r",
+   "slug": "disord3r",
+   "ts": "2026-12-16T07:13:15-08:00",
+   "prev_ts": "2026-12-15T09:04:26-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 384249,
+   "new": 392615,
+   "delta": 8366,
+   "pct": 2.18,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "043bf4f566ec",
+   "player": "Disord3r",
+   "slug": "disord3r",
+   "ts": "2026-12-16T07:13:15-08:00",
+   "prev_ts": "2026-12-15T09:04:26-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "boots",
+   "item": "Heavenly Connection Martial Uniform Shoes",
+   "old": 5,
+   "new": 6,
+   "crops": {
+    "old": "img/_feed/043bf4f566ec_old.webp",
+    "new": "img/_feed/043bf4f566ec_new.webp"
+   }
+  },
+  {
+   "id": "2a518e24e1dc",
+   "player": "Disord3r",
+   "slug": "disord3r",
+   "ts": "2026-12-16T07:13:15-08:00",
+   "prev_ts": "2026-12-15T09:04:26-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "ring",
+   "item": "Heavenly Connection Ring",
+   "old": 5,
+   "new": 6,
+   "crops": {
+    "old": "img/_feed/2a518e24e1dc_old.webp",
+    "new": "img/_feed/2a518e24e1dc_new.webp"
+   }
+  },
+  {
+   "id": "a662ba3c34c5",
+   "player": "fireangel",
+   "slug": "fireangel",
+   "ts": "2026-12-16T07:12:41-08:00",
+   "prev_ts": "2026-12-15T09:03:56-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 132,
+   "new": 133,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "257928cac633",
+   "player": "fireangel",
+   "slug": "fireangel",
+   "ts": "2026-12-16T07:12:41-08:00",
+   "prev_ts": "2026-12-15T09:03:56-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 285592,
+   "new": 289332,
+   "delta": 3740,
+   "pct": 1.31,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "eb049ca59d99",
+   "player": "fireangel",
+   "slug": "fireangel",
+   "ts": "2026-12-16T07:12:41-08:00",
+   "prev_ts": "2026-12-15T09:03:56-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "secondary_weapon",
+   "old": "Abyssal Specter Doll",
+   "new": "Heaven's Starlight Doll",
+   "old_power": 1940,
+   "new_power": 2037,
+   "crops": {
+    "old": "img/_feed/eb049ca59d99_old.webp",
+    "new": "img/_feed/eb049ca59d99_new.webp"
+   }
+  },
+  {
+   "id": "d19b781f63c2",
+   "player": "fireangel",
+   "slug": "fireangel",
+   "ts": "2026-12-16T07:12:41-08:00",
+   "prev_ts": "2026-12-15T09:03:56-08:00",
+   "type": "stats",
+   "confidence": "high",
+   "slot": "top",
+   "item": "Awakened Azure Spirit Top",
+   "old": {
+    "Monster DMG Reduction": "0.5%",
+    "All DMG Reduction": "1.8%",
+    "Stun RES Boost": "1.5%",
+    "Silence Success Boost": "1.5%"
+   },
+   "new": {
+    "Bash ATK DMG Boost": "9.6%",
+    "PvP DMG Reduction": "0.4%",
+    "Skill ATK DMG Boost": "0.5%",
+    "All DMG Reduction": "0.3%"
+   },
+   "crops": {
+    "old": "img/_feed/d19b781f63c2_old.webp",
+    "new": "img/_feed/d19b781f63c2_new.webp"
+   }
+  },
+  {
+   "id": "8d72694441a9",
+   "player": "fireangel",
+   "slug": "fireangel",
+   "ts": "2026-12-16T07:12:41-08:00",
+   "prev_ts": "2026-12-15T09:03:56-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "earrings",
+   "old": "Chakravarti Earrings",
+   "new": "Spacetime Earrings",
+   "old_power": 1960,
+   "new_power": 2082,
+   "crops": {
+    "old": "img/_feed/8d72694441a9_old.webp",
+    "new": "img/_feed/8d72694441a9_new.webp"
+   }
+  },
+  {
+   "id": "fdbf3f910030",
+   "player": "BuBuZiNhO",
+   "slug": "bubuzinho",
+   "ts": "2026-12-16T07:12:08-08:00",
+   "prev_ts": "2026-12-15T09:03:18-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 130,
+   "new": 131,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "6f79e4bfd4d5",
+   "player": "BuBuZiNhO",
+   "slug": "bubuzinho",
+   "ts": "2026-12-16T07:12:08-08:00",
+   "prev_ts": "2026-12-15T09:03:18-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 334986,
+   "new": 339921,
+   "delta": 4935,
+   "pct": 1.47,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "b60a96d026a2",
+   "player": "BuBuZiNhO",
+   "slug": "bubuzinho",
+   "ts": "2026-12-16T07:12:08-08:00",
+   "prev_ts": "2026-12-15T09:03:18-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "ring",
+   "item": "Heavenly Connection Ring",
+   "old": 4,
+   "new": 6,
+   "crops": {
+    "old": "img/_feed/b60a96d026a2_old.webp",
+    "new": "img/_feed/b60a96d026a2_new.webp"
+   }
+  },
+  {
+   "id": "0731205ec9d0",
+   "player": "GlaiveRiftz",
+   "slug": "glaiveriftz",
+   "ts": "2026-12-16T07:11:38-08:00",
+   "prev_ts": "2026-12-15T09:02:45-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 120,
+   "new": 124,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "b95bf92b8545",
+   "player": "GlaiveRiftz",
+   "slug": "glaiveriftz",
+   "ts": "2026-12-16T07:11:38-08:00",
+   "prev_ts": "2026-12-15T09:02:45-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 334282,
+   "new": 347017,
+   "delta": 12735,
+   "pct": 3.81,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "e303bc05e8b6",
+   "player": "ToqueFatalヅ",
+   "slug": "toquefatal-",
+   "ts": "2026-12-16T07:11:02-08:00",
+   "prev_ts": "2026-12-15T09:02:09-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 336746,
+   "new": 345412,
+   "delta": 8666,
+   "pct": 2.57,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "4cee7031a86c",
+   "player": "ToqueFatalヅ",
+   "slug": "toquefatal-",
+   "ts": "2026-12-16T07:11:02-08:00",
+   "prev_ts": "2026-12-15T09:02:09-08:00",
+   "type": "stats",
+   "confidence": "high",
+   "slot": "bottoms",
+   "item": "Flashy Lighting Armor Bottoms",
+   "old": {
+    "PvP ATK DMG Boost": "0.4%",
+    "BOSS ATK DMG Boost": "0.9%",
+    "Boss DMG Reduction": "0.6%",
+    "All ATK DMG Boost": "0.4%"
+   },
+   "new": {
+    "Bash ATK DMG Boost": "4.8%",
+    "Boss DMG Reduction": "0.9%",
+    "Stun Success Boost": "1.5%",
+    "Basic ATK DMG Boost": "0.9%",
+    "Debilitation Success Boost": "2.2%"
+   },
+   "crops": {
+    "old": "img/_feed/4cee7031a86c_old.webp",
+    "new": "img/_feed/4cee7031a86c_new.webp"
+   }
+  },
+  {
+   "id": "916c4a335ec2",
+   "player": "ToqueFatalヅ",
+   "slug": "toquefatal-",
+   "ts": "2026-12-16T07:11:02-08:00",
+   "prev_ts": "2026-12-15T09:02:09-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "necklace",
+   "item": "Heavenly Connection Necklace",
+   "old": 5,
+   "new": 6,
+   "crops": {
+    "old": "img/_feed/916c4a335ec2_old.webp",
+    "new": "img/_feed/916c4a335ec2_new.webp"
+   }
+  },
+  {
+   "id": "ec09045fed20",
+   "player": "LEPRECHAUN",
+   "slug": "leprechaun",
+   "ts": "2026-12-16T07:05:15-08:00",
+   "prev_ts": "2026-12-15T09:01:36-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 127,
+   "new": 130,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "b1d1ab5644c2",
+   "player": "LEPRECHAUN",
+   "slug": "leprechaun",
+   "ts": "2026-12-16T07:05:15-08:00",
+   "prev_ts": "2026-12-15T09:01:36-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 334862,
+   "new": 376265,
+   "delta": 41403,
+   "pct": 12.36,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "435282a066a9",
+   "player": "LEPRECHAUN",
+   "slug": "leprechaun",
+   "ts": "2026-12-16T07:05:15-08:00",
+   "prev_ts": "2026-12-15T09:01:36-08:00",
+   "type": "stats",
+   "confidence": "high",
+   "slot": "necklace",
+   "item": "Heavenly Connection Necklace",
+   "old": {
+    "Boss DMG Reduction": "0.6%",
+    "All ATK DMG Boost": "1.8%",
+    "Stun Success Boost": "1.5%",
+    "Debilitation RES Boost": "2.2%"
+   },
+   "new": {
+    "Bash ATK DMG Boost": "14.4%",
+    "Hunting EXP Boost": "0.5%",
+    "Lucky Drop Chance Boost": "4.5%",
+    "Basic ATK DMG Boost": "0.3%",
+    "PvP ATK DMG Boost": "0.4%"
+   },
+   "crops": {
+    "old": "img/_feed/435282a066a9_old.webp",
+    "new": "img/_feed/435282a066a9_new.webp"
+   }
+  },
+  {
+   "id": "4d9054ec18b0",
+   "player": "LEPRECHAUN",
+   "slug": "leprechaun",
+   "ts": "2026-12-16T07:05:15-08:00",
+   "prev_ts": "2026-12-15T09:01:36-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "charm",
+   "item": "Roar Charm",
+   "old": 5,
+   "new": 6,
+   "crops": {
+    "old": "img/_feed/4d9054ec18b0_old.webp",
+    "new": "img/_feed/4d9054ec18b0_new.webp"
+   },
+   "note": "old +5 read from the Dec 15 item image"
+  },
+  {
+   "id": "2778a7d91213",
+   "player": "kuys",
+   "slug": "kuys",
+   "ts": "2026-12-16T07:04:43-08:00",
+   "prev_ts": "2026-12-15T09:01:02-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 347802,
+   "new": 349122,
+   "delta": 1320,
+   "pct": 0.38,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "5c8cc92d419b",
+   "player": "enzoya",
+   "slug": "enzoya",
+   "ts": "2026-12-16T07:04:11-08:00",
+   "prev_ts": "2026-12-15T08:22:28-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 127,
+   "new": 128,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "cf45cd0e7b26",
+   "player": "enzoya",
+   "slug": "enzoya",
+   "ts": "2026-12-16T07:04:11-08:00",
+   "prev_ts": "2026-12-15T08:22:28-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 322682,
+   "new": 330516,
+   "delta": 7834,
+   "pct": 2.43,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "e8e9942d3a7e",
+   "player": "enzoya",
+   "slug": "enzoya",
+   "ts": "2026-12-16T07:04:11-08:00",
+   "prev_ts": "2026-12-15T08:22:28-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "gloves",
+   "item": "True Demon Combat Gloves",
+   "old": 7,
+   "new": 8,
+   "crops": {
+    "old": "img/_feed/e8e9942d3a7e_old.webp",
+    "new": "img/_feed/e8e9942d3a7e_new.webp"
+   }
+  },
+  {
+   "id": "237504a078d4",
+   "player": "enzoya",
+   "slug": "enzoya",
+   "ts": "2026-12-16T07:04:11-08:00",
+   "prev_ts": "2026-12-15T08:22:28-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "top",
+   "item": "True Demon Combat Uniform",
+   "old": 7,
+   "new": 8,
+   "crops": {
+    "old": "img/_feed/237504a078d4_old.webp",
+    "new": "img/_feed/237504a078d4_new.webp"
+   }
+  },
+  {
+   "id": "fc4b33a58cc1",
+   "player": "enzoya",
+   "slug": "enzoya",
+   "ts": "2026-12-16T07:04:11-08:00",
+   "prev_ts": "2026-12-15T08:22:28-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "boots",
+   "item": "True Demon Combat Boots",
+   "old": 7,
+   "new": 8,
+   "crops": {
+    "old": "img/_feed/fc4b33a58cc1_old.webp",
+    "new": "img/_feed/fc4b33a58cc1_new.webp"
+   }
+  },
+  {
+   "id": "81459f940867",
+   "player": "BDL MeuPeru",
+   "slug": "bdl-megabada",
+   "ts": "2026-12-16T07:03:39-08:00",
+   "prev_ts": "2026-12-15T09:00:28-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 133,
+   "new": 134,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "a359936e6d87",
+   "player": "BDL MeuPeru",
+   "slug": "bdl-megabada",
+   "ts": "2026-12-16T07:03:39-08:00",
+   "prev_ts": "2026-12-15T09:00:28-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 352914,
+   "new": 359818,
+   "delta": 6904,
+   "pct": 1.96,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "10c7c06963ad",
+   "player": "Slush",
+   "slug": "slush",
+   "ts": "2026-12-16T07:03:09-08:00",
+   "prev_ts": "2026-12-15T08:59:57-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 138,
+   "new": 139,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "46bb1d93c124",
+   "player": "Slush",
+   "slug": "slush",
+   "ts": "2026-12-16T07:03:09-08:00",
+   "prev_ts": "2026-12-15T08:59:57-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 374766,
+   "new": 361842,
+   "delta": -12924,
+   "pct": -3.45,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "917ce0373a0d",
+   "player": "Anom",
+   "slug": "anom",
+   "ts": "2026-12-16T07:02:39-08:00",
+   "prev_ts": "2026-12-15T08:26:23-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 135,
+   "new": 137,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "9f80543adc71",
+   "player": "Anom",
+   "slug": "anom",
+   "ts": "2026-12-16T07:02:39-08:00",
+   "prev_ts": "2026-12-15T08:26:23-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 388134,
+   "new": 392361,
+   "delta": 4227,
+   "pct": 1.09,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "6a57ba688bb2",
+   "player": "Lord Gera",
+   "slug": "lord-gera",
+   "ts": "2026-12-16T07:02:09-08:00",
+   "prev_ts": "2026-12-15T08:25:50-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 135,
+   "new": 136,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "9a848988d564",
+   "player": "Lord Gera",
+   "slug": "lord-gera",
+   "ts": "2026-12-16T07:02:09-08:00",
+   "prev_ts": "2026-12-15T08:25:50-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 390874,
+   "new": 404909,
+   "delta": 14035,
+   "pct": 3.59,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "15484cce1b71",
+   "player": "28383283",
+   "slug": "28383283",
+   "ts": "2026-12-16T07:01:08-08:00",
+   "prev_ts": "2026-12-15T08:24:46-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 139,
+   "new": 141,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "6359df4327b4",
+   "player": "28383283",
+   "slug": "28383283",
+   "ts": "2026-12-16T07:01:08-08:00",
+   "prev_ts": "2026-12-15T08:24:46-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 455222,
+   "new": 418302,
+   "delta": -36920,
+   "pct": -8.11,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "aab96ad28339",
+   "player": "SHEIKZADATV",
+   "slug": "sheikzadatv",
+   "ts": "2026-12-16T07:00:37-08:00",
+   "prev_ts": "2026-12-15T08:24:16-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 139,
+   "new": 140,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "134127ff9784",
+   "player": "SHEIKZADATV",
+   "slug": "sheikzadatv",
+   "ts": "2026-12-16T07:00:37-08:00",
+   "prev_ts": "2026-12-15T08:24:16-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 432295,
+   "new": 440099,
+   "delta": 7804,
+   "pct": 1.81,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
   {
    "id": "0cdbc1be555f",
    "player": "Mizeravao",

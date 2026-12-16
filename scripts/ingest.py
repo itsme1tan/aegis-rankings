@@ -43,6 +43,15 @@ def save(p, obj):
     os.replace(tmp, p)
 
 
+# Renamed players: the scanner gives the new name its own slug. Keep the first slug so history,
+# images and old links stay on one player. alias slug -> canonical slug.
+SLUG_ALIAS = {'bdl-meuperu': 'bdl-megabada'}   # BDL MegaBada renamed to BDL MeuPeru on Dec 16 2026
+
+
+def canon_slug(slug):
+    return SLUG_ALIAS.get(slug, slug)
+
+
 def slugify(name, given=None, rank=None):
     """Use the scanner's slug. Fallback: lowercase a-z0-9 with dashes; a name with no a-z0-9 at all
     becomes name-<first 8 hex of SHA-1 of the UTF-8 name>. No name at all becomes rank-<n>."""
@@ -232,6 +241,10 @@ def ingest_feed(folder):
     n = 0
     kept = 0
     for e in feed.get('events', []):
+        # renamed player: point new events at the canonical slug so they link to the same player page.
+        # The event's player name is left as the export has it.
+        if e.get('slug') in SLUG_ALIAS:
+            e['slug'] = SLUG_ALIAS[e['slug']]
         crops = e.get('crops') or {}
         for side in ('old', 'new'):
             rel = crops.get(side)
@@ -265,7 +278,7 @@ def ingest(folder):
     export = load(exp_path)
     sid = scan_id_for(folder, export)
     for p in export.get('players', []):
-        p['slug'] = slugify(p.get('name'), p.get('slug'), p.get('rank'))
+        p['slug'] = canon_slug(slugify(p.get('name'), p.get('slug'), p.get('rank')))
     export.setdefault('scan_id', sid)
     save(os.path.join(SCANS, sid + '.json'), export)
     # scanner per-player history files
@@ -380,13 +393,16 @@ def rebuild():
         sh = {}
         for f in glob.glob(os.path.join(RAWP, sid, '*.json')):
             h = load(f) or {}
-            sh[h.get('slug') or os.path.basename(f)[:-5]] = h
+            sh[canon_slug(h.get('slug') or os.path.basename(f)[:-5])] = h
         for p in s.get('players', []):
             slug = p['slug']
             rec = people.setdefault(slug, {'slug': slug, 'name': p.get('name'), 'names': [], 'hist': {}, 'scanner': {}})
             rec['name'] = p.get('name') or rec['name']
             if p.get('name') and p['name'] not in rec['names']:
                 rec['names'].append(p['name'])
+            for prev in p.get('previous_names') or []:
+                if prev not in rec['names']:
+                    rec['names'].insert(0, prev)
             e = entry_from_scan(p, s)
             rec['hist'][sid] = e
             rec['last'] = p
@@ -461,6 +477,10 @@ def rebuild():
         }
         save(os.path.join(PLAYERS, slug + '.json'), out)
         keep.add(slug + '.json')
+    for alias, canon in SLUG_ALIAS.items():
+        if canon + '.json' in keep:
+            save(os.path.join(PLAYERS, alias + '.json'), {'redirect': canon})
+            keep.add(alias + '.json')
     for f in os.listdir(PLAYERS):
         if f.endswith('.json') and f not in keep:
             os.remove(os.path.join(PLAYERS, f))

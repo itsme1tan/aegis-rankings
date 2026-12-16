@@ -11,10 +11,8 @@
  "class_switch": null,
  "possible_leveling_alt": false,
  "gear_anomaly": {
-  "flag": true,
-  "reasons": [
-   "power jumped +17.0% (244,073 -> 285,592) since 2026-12-13T16:38:25-08:00"
-  ]
+  "flag": false,
+  "reasons": []
  },
  "class_history": [
   {
@@ -25,76 +23,76 @@
  "images": {
   "character": {
    "path": "img/fireangel/character.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/fireangel/equip.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/fireangel/equip_set2.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/fireangel/train.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/fireangel/items/armor_top-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_top-right": {
     "path": "img/fireangel/items/armor_top-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_mid-left": {
     "path": "img/fireangel/items/armor_mid-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_mid-right": {
     "path": "img/fireangel/items/armor_mid-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_bottom-left": {
     "path": "img/fireangel/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_bottom-right": {
     "path": "img/fireangel/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_top-left": {
     "path": "img/fireangel/items/accessories_top-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_top-right": {
     "path": "img/fireangel/items/accessories_top-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_mid-left": {
     "path": "img/fireangel/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_mid-right": {
     "path": "img/fireangel/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_bottom-left": {
     "path": "img/fireangel/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_bottom-right": {
     "path": "img/fireangel/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    }
   }
  },
@@ -1386,6 +1384,281 @@
    "list_power": 327183,
    "profile_power": 285592,
    "power": 285592,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Mirage Butterfly Staff",
+     "enhance": 6,
+     "power": 5579
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Divine Soul Bottoms",
+     "enhance": 7,
+     "power": 5409
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Abyssal Specter Doll",
+     "enhance": 7,
+     "power": 1940
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Divine Soul Gloves",
+     "enhance": 7,
+     "power": 3330
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Awakened Azure Spirit Top",
+     "enhance": 6,
+     "power": 6937
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Divine Boots",
+     "enhance": 7,
+     "power": 3617
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "power": 5697
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Chakravarti Earrings",
+     "enhance": 7,
+     "power": 1960
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 8,
+     "power": 6257
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": null,
+     "power": 1292
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Spacetime Ring",
+     "enhance": 7,
+     "power": 4326
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": null,
+     "power": 1381
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "level": 133,
+   "class": "Spirit Summoner",
+   "main_class": "Spirit Summoner",
+   "class_switch": null,
+   "possible_leveling_alt": false,
+   "clan": "Vikings",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "9",
+    "Power Score": "14",
+    "Codex": "40",
+    "Clan": "1",
+    "Collection Catalog": "23"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 15",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 3",
+     "Northern Profound Art": "Tier 3",
+     "Toad Stance": "Tier 5"
+    },
+    "solitude": "Tier 200(Limbo Realm Stage 5)",
+    "conquests": {
+     "Tower of Conquest": "Stage 17",
+     "Forge": "Stage 15",
+     "Mine": "Stage 15",
+     "Millennial Tree": "Stage 16",
+     "Training Sanctum": "Stage 17",
+     "Tower of Quintessence": "Stage 16",
+     "Tower of Victory": "Stage 16",
+     "Holy Shrine": "Stage 8",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Locked"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "157",
+     "secondary": "159",
+     "pvp": "154"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 2",
+     "Heavenly Worship": "Tier 2",
+     "One Earth": "Tier 2",
+     "United Protection": "Tier 2"
+    },
+    "divine_chart": {
+     "Hwayang": "11",
+     "Haryeon": "11",
+     "Yuwoon": "9",
+     "Gangrim": "7"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(22 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 15,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 3,
+     "Northern Profound Art": 3,
+     "Toad Stance": 5
+    },
+    "solitude": {
+     "tier": 200,
+     "realm": "Limbo Realm",
+     "realm_stage": 5
+    },
+    "conquests": {
+     "Tower of Conquest": 17,
+     "Forge": 15,
+     "Mine": 15,
+     "Millennial Tree": 16,
+     "Training Sanctum": 17,
+     "Tower of Quintessence": 16,
+     "Tower of Victory": 16,
+     "Holy Shrine": 8,
+     "Portal": 10,
+     "Sanctuary of Hydra": null
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 157,
+     "secondary": 159,
+     "pvp": 154
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 2,
+     "Heavenly Worship": 2,
+     "One Earth": 2,
+     "United Protection": 2
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 22
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 11,
+     "Haryeon": 11,
+     "Yuwoon": 9,
+     "Gangrim": 7
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.08,
+     "Spirit": 0.12,
+     "Mystical Piece": 0.87,
+     "Magical Soul Orb": 0.16,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 6.84
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 311589,
+   "best_power_at": "2026-12-13T10:21:38-08:00",
+   "last_seen_rank": 14,
+   "last_seen_rank_date": "2026-12-16",
+   "page_power": {
+    "armor": 26949,
+    "accessories": 21035
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 4
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-16 07:12",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-16_0659",
+   "scanned_at": "2026-12-16T07:17:18-08:00",
+   "read_at": "2026-12-16T07:12:41-08:00",
+   "list_power": 327183,
+   "profile_power": 289332,
+   "power": 289332,
    "items": [
     {
      "slot": "weapon",
@@ -1436,10 +1709,10 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 255,
+      "bright": 252,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.15
      },
      "crop": "items/fireangel_item_armor_top-left.png"
     },
@@ -1495,53 +1768,49 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.18
      },
      "crop": "items/fireangel_item_armor_top-right.png"
     },
     {
      "slot": "secondary_weapon",
-     "name": "Abyssal Specter Doll",
+     "name": "Heaven's Starlight Doll",
      "enhance": 7,
      "grade": "Epic",
      "bound": null,
      "tier": null,
-     "power": 1940,
-     "power_base": 986,
-     "power_bonus": 954,
+     "power": 2037,
+     "power_base": 1046,
+     "power_bonus": 991,
      "item_type": "Spirit Summoner Secondary Weapon",
      "base_stats": {
       "Spell ATK": "427",
       "Basic ATK DMG Boost": "34.6%",
-      "Accuracy": "127"
+      "Monster ATK DMG Boost": "36.7%"
      },
      "base_stats_num": {
       "Spell ATK": 427,
       "Basic ATK DMG Boost": 34.6,
-      "Accuracy": 127
+      "Monster ATK DMG Boost": 36.7
      },
      "additional": {
-      "CRIT": "24",
+      "CRIT DMG Reduction": "1.2%",
       "Skill DMG Reduction": "0.5%",
-      "Stun RES Boost": "1.5%",
-      "Knockdown Success Boost": "1.5%"
+      "Knockdown RES Boost": "2.2%"
      },
      "additional_num": {
-      "CRIT": 24,
+      "CRIT DMG Reduction": 1.2,
       "Skill DMG Reduction": 0.5,
-      "Stun RES Boost": 1.5,
-      "Knockdown Success Boost": 1.5
+      "Knockdown RES Boost": 2.2
      },
      "additional_rarity": {
-      "CRIT": "S",
+      "CRIT DMG Reduction": "C",
       "Skill DMG Reduction": "C",
-      "Stun RES Boost": "C",
-      "Knockdown Success Boost": "C"
+      "Knockdown RES Boost": "B"
      },
      "primal_force_header": true,
      "more_below": false,
-     "power_conf": 0.8,
-     "grade_source": "title_color",
+     "power_conf": 0.82,
      "idx": 3,
      "page": 1,
      "page_name": "armor",
@@ -1550,7 +1819,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/fireangel_item_armor_mid-left.png"
     },
@@ -1559,8 +1828,8 @@
      "name": "Divine Soul Gloves",
      "enhance": 7,
      "grade": "Epic",
-     "bound": true,
-     "tier": "IV",
+     "bound": null,
+     "tier": null,
      "power": 3330,
      "power_base": 1715,
      "power_bonus": 1615,
@@ -1617,9 +1886,9 @@
      "grade": "Legendary",
      "bound": true,
      "tier": null,
-     "power": 6937,
+     "power": 6977,
      "power_base": 3794,
-     "power_bonus": 3143,
+     "power_bonus": 3183,
      "item_type": "Spirit Summoner Top",
      "base_stats": {
       "PHYS DEF": "630",
@@ -1636,50 +1905,44 @@
       "CRIT DMG Reduction": 101.1
      },
      "additional": {
-      "Monster DMG Reduction": "0.5%",
-      "All DMG Reduction": "1.8%",
-      "Stun RES Boost": "1.5%",
-      "Silence Success Boost": "1.5%"
+      "Bash ATK DMG Boost": "9.6%",
+      "PvP DMG Reduction": "0.4%",
+      "Skill ATK DMG Boost": "0.5%",
+      "All DMG Reduction": "0.3%"
      },
      "additional_num": {
-      "Monster DMG Reduction": 0.5,
-      "All DMG Reduction": 1.8,
-      "Stun RES Boost": 1.5,
-      "Silence Success Boost": 1.5
+      "Bash ATK DMG Boost": 9.6,
+      "PvP DMG Reduction": 0.4,
+      "Skill ATK DMG Boost": 0.5,
+      "All DMG Reduction": 0.3
      },
      "additional_rarity": {
-      "Monster DMG Reduction": "C",
-      "All DMG Reduction": "S",
-      "Stun RES Boost": "C",
-      "Silence Success Boost": "C"
+      "Bash ATK DMG Boost": "S",
+      "PvP DMG Reduction": "C",
+      "Skill ATK DMG Boost": "C",
+      "All DMG Reduction": "C"
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "additional",
-       "value": "7"
-      }
-     ],
-     "power_conf": 0.8,
+     "power_conf": 0.83,
      "idx": 5,
      "page": 1,
      "page_name": "armor",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 238,
+      "bright": 244,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/fireangel_item_armor_bottom-left.png"
     },
     {
      "slot": "boots",
-     "name": "Divine Boots",
+     "name": "Divine Soul Boots",
      "enhance": 7,
      "grade": "Epic",
-     "bound": true,
+     "bound": null,
      "tier": null,
      "power": 3617,
      "power_base": 1855,
@@ -1723,7 +1986,7 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 255,
+      "bright": 254,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -1778,7 +2041,7 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 252,
+      "bright": 254,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -1787,45 +2050,48 @@
     },
     {
      "slot": "earrings",
-     "name": "Chakravarti Earrings",
+     "name": "Spacetime Earrings",
      "enhance": 7,
      "grade": "Epic",
-     "bound": true,
-     "tier": "IV",
-     "power": 1960,
-     "power_base": 961,
-     "power_bonus": 999,
+     "bound": null,
+     "tier": null,
+     "power": 2082,
+     "power_base": 1058,
+     "power_bonus": 1024,
      "item_type": "Common Earrings",
      "base_stats": {
       "PHYS DEF": "220",
       "Spell DEF": "220",
       "Basic DMG Reduction": "34.6%",
-      "Debilitation Success Boost": "18.7%"
+      "Monster DMG Reduction": "36.7%"
      },
      "base_stats_num": {
       "PHYS DEF": 220,
       "Spell DEF": 220,
       "Basic DMG Reduction": 34.6,
-      "Debilitation Success Boost": 18.7
+      "Monster DMG Reduction": 36.7
      },
      "additional": {
-      "Monster ATK DMG Boost": "0.5%",
-      "Boss DMG Reduction": "0.6%",
-      "All DMG Reduction": "0.3%"
+      "PvP DMG Reduction": "0.4%",
+      "Monster ATK DMG Boost": "1.5%",
+      "Stun Success Boost": "1.5%",
+      "Debilitation Success Boost": "1.5%"
      },
      "additional_num": {
-      "Monster ATK DMG Boost": 0.5,
-      "Boss DMG Reduction": 0.6,
-      "All DMG Reduction": 0.3
+      "PvP DMG Reduction": 0.4,
+      "Monster ATK DMG Boost": 1.5,
+      "Stun Success Boost": 1.5,
+      "Debilitation Success Boost": 1.5
      },
      "additional_rarity": {
-      "Monster ATK DMG Boost": "C",
-      "Boss DMG Reduction": "C",
-      "All DMG Reduction": "C"
+      "PvP DMG Reduction": "C",
+      "Monster ATK DMG Boost": "A",
+      "Stun Success Boost": "C",
+      "Debilitation Success Boost": "C"
      },
      "primal_force_header": false,
      "more_below": false,
-     "power_conf": 0.82,
+     "power_conf": 0.8,
      "idx": 2,
      "page": 2,
      "page_name": "accessories",
@@ -1879,7 +2145,6 @@
      "primal_force_header": false,
      "more_below": false,
      "power_conf": 0.8,
-     "grade_source": "title_color",
      "idx": 3,
      "page": 2,
      "page_name": "accessories",
@@ -1888,7 +2153,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/fireangel_item_accessories_mid-left.png"
     },
@@ -1944,7 +2209,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.15
+      "waited_s": 0.17
      },
      "crop": "items/fireangel_item_accessories_mid-right.png"
     },
@@ -2049,7 +2314,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/fireangel_item_accessories_bottom-right.png"
     }
@@ -2073,9 +2338,9 @@
     {
      "set": "armor",
      "slot": "Secondary Weapon",
-     "name": "Abyssal Specter Doll",
+     "name": "Heaven's Starlight Doll",
      "enhance": 7,
-     "power": 1940
+     "power": 2037
     },
     {
      "set": "armor",
@@ -2089,12 +2354,12 @@
      "slot": "Top",
      "name": "Awakened Azure Spirit Top",
      "enhance": 6,
-     "power": 6937
+     "power": 6977
     },
     {
      "set": "armor",
      "slot": "Boots",
-     "name": "Divine Boots",
+     "name": "Divine Soul Boots",
      "enhance": 7,
      "power": 3617
     },
@@ -2108,9 +2373,9 @@
     {
      "set": "accessories",
      "slot": "Earrings",
-     "name": "Chakravarti Earrings",
+     "name": "Spacetime Earrings",
      "enhance": 7,
-     "power": 1960
+     "power": 2082
     },
     {
      "set": "accessories",
@@ -2423,6 +2688,76 @@
      "better": true
     }
    ]
+  },
+  {
+   "from_scan": "2026-12-15_0820",
+   "to_scan": "2026-12-16_0659",
+   "scanned_at": "2026-12-16T07:17:18-08:00",
+   "changes": [
+    {
+     "stat": "Level",
+     "from": 132,
+     "to": 133,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 285592,
+     "to": 289332,
+     "delta": 3740,
+     "better": true
+    },
+    {
+     "stat": "Gear Secondary Weapon",
+     "from": "Abyssal Specter Doll",
+     "to": "Heaven's Starlight Doll",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Top power (Awakened Azure Spirit Top)",
+     "from": 6937,
+     "to": 6977,
+     "delta": 40,
+     "better": true
+    },
+    {
+     "stat": "Gear Boots",
+     "from": "Divine Boots",
+     "to": "Divine Soul Boots",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Earrings",
+     "from": "Chakravarti Earrings",
+     "to": "Spacetime Earrings",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Conquests: Training Sanctum",
+     "from": 16,
+     "to": 17,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Yuwoon",
+     "from": 8,
+     "to": 9,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Potential: pvp",
+     "from": 150,
+     "to": 154,
+     "delta": 4,
+     "better": true
+    }
+   ]
   }
  ],
  "scanner_changes": [
@@ -2483,6 +2818,18 @@
     "Equip changed: Magic Stone",
     "Equip changed: Mystical Piece",
     "Equip changed: Spirit"
+   ]
+  },
+  {
+   "scan": "2026-12-16",
+   "scanned_at": "2026-12-16T06:59:57-08:00",
+   "changes": [
+    "Level 132 -> 133 (+1)",
+    "Power 285,592 -> 289,332 (+3,740)",
+    "conquests: Training Sanctum 16 -> 17 (+1)",
+    "divine_chart: Yuwoon 8 -> 9 (+1)",
+    "potential: pvp 150 -> 154 (+4)",
+    "Equip changed: Magic Stone"
    ]
   }
  ]

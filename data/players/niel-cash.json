@@ -11,10 +11,8 @@
  "class_switch": null,
  "possible_leveling_alt": false,
  "gear_anomaly": {
-  "flag": true,
-  "reasons": [
-   "equipment changed then reverted: Ancient Treasure"
-  ]
+  "flag": false,
+  "reasons": []
  },
  "class_history": [
   {
@@ -25,76 +23,76 @@
  "images": {
   "character": {
    "path": "img/niel-cash/character.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/niel-cash/equip.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/niel-cash/equip_set2.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/niel-cash/train.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/niel-cash/items/armor_top-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_top-right": {
     "path": "img/niel-cash/items/armor_top-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_mid-left": {
     "path": "img/niel-cash/items/armor_mid-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_mid-right": {
     "path": "img/niel-cash/items/armor_mid-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_bottom-left": {
     "path": "img/niel-cash/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_bottom-right": {
     "path": "img/niel-cash/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_top-left": {
     "path": "img/niel-cash/items/accessories_top-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_top-right": {
     "path": "img/niel-cash/items/accessories_top-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_mid-left": {
     "path": "img/niel-cash/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_mid-right": {
     "path": "img/niel-cash/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_bottom-left": {
     "path": "img/niel-cash/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_bottom-right": {
     "path": "img/niel-cash/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    }
   }
  },
@@ -1647,6 +1645,280 @@
    "list_power": 425599,
    "profile_power": 425599,
    "power": 425599,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Mirage Butterfly Staff",
+     "enhance": 6,
+     "power": 5523
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Awakened Azure Spirit Bottoms",
+     "enhance": 6,
+     "power": 6346
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Abyssal Specter Doll",
+     "enhance": 8,
+     "power": 2096
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Divine Soul Gloves",
+     "enhance": 8,
+     "power": 3572
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Divine Soul Top",
+     "enhance": 8,
+     "power": 5233
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Awakened Azure Spirit Boots",
+     "enhance": 6,
+     "power": 4605
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "power": 5986
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2088
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 8,
+     "power": 6291
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": null,
+     "power": 1301
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 5,
+     "power": 4779
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": 7,
+     "power": 1409
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "level": 137,
+   "class": "Spirit Summoner",
+   "main_class": "Spirit Summoner",
+   "class_switch": null,
+   "possible_leveling_alt": false,
+   "clan": "INVICTUS ツ",
+   "clan_position": "Leader",
+   "alias": "Leader",
+   "rankings": {
+    "Level": "4",
+    "Power Score": "3",
+    "Codex": "7",
+    "Clan": "4",
+    "Collection Catalog": "5"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 19",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 3",
+     "Northern Profound Art": "Tier 3",
+     "Toad Stance": "Tier 9"
+    },
+    "solitude": "Tier 306(God Realm Stage 8)",
+    "conquests": {
+     "Tower of Conquest": "Stage 18",
+     "Forge": "Stage 18",
+     "Mine": "Stage 18",
+     "Millennial Tree": "Stage 17",
+     "Training Sanctum": "Stage 18",
+     "Tower of Quintessence": "Stage 18",
+     "Tower of Victory": "Stage 17",
+     "Holy Shrine": "Stage 13",
+     "Portal": "Stage 11",
+     "Sanctuary of Hydra": "Stage 5"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 2",
+     "Black Tortoise Mystique": "Stage 2",
+     "White Tiger Mystique": "Stage 2",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "182",
+     "secondary": "168",
+     "pvp": "191"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 3",
+     "Heavenly Worship": "Tier 3",
+     "One Earth": "Tier 3",
+     "United Protection": "Tier 3"
+    },
+    "divine_chart": {
+     "Hwayang": "32",
+     "Haryeon": "33",
+     "Yuwoon": "7",
+     "Gangrim": "3"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(40 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 19,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 3,
+     "Northern Profound Art": 3,
+     "Toad Stance": 9
+    },
+    "solitude": {
+     "tier": 306,
+     "realm": "God Realm",
+     "realm_stage": 8
+    },
+    "conquests": {
+     "Tower of Conquest": 18,
+     "Forge": 18,
+     "Mine": 18,
+     "Millennial Tree": 17,
+     "Training Sanctum": 18,
+     "Tower of Quintessence": 18,
+     "Tower of Victory": 17,
+     "Holy Shrine": 13,
+     "Portal": 11,
+     "Sanctuary of Hydra": 5
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 2,
+     "Black Tortoise Mystique": 2,
+     "White Tiger Mystique": 2,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 182,
+     "secondary": 168,
+     "pvp": 191
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 3,
+     "Heavenly Worship": 3,
+     "One Earth": 3,
+     "United Protection": 3
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 40
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 32,
+     "Haryeon": 33,
+     "Yuwoon": 7,
+     "Gangrim": 3
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.01,
+     "Spirit": 0.74,
+     "Magical Soul Orb": 0.11,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 6.69
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 425599,
+   "best_power_at": "2026-12-15T08:29:17-08:00",
+   "last_seen_rank": 3,
+   "last_seen_rank_date": "2026-12-16",
+   "page_power": {
+    "armor": 27375,
+    "accessories": 21854
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 6
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-16 07:18",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-16_0659",
+   "scanned_at": "2026-12-16T07:17:18-08:00",
+   "read_at": "2026-12-16T07:18:32-08:00",
+   "list_power": 425599,
+   "profile_power": 419749,
+   "power": 419749,
    "items": [
     {
      "slot": "weapon",
@@ -1694,10 +1966,10 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 248,
+      "bright": 247,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
      "crop": "items/niel-cash_item_armor_top-left.png"
     },
@@ -1752,10 +2024,10 @@
      "page_name": "armor",
      "pos": "top-right",
      "read_quality": {
-      "bright": 231,
+      "bright": 232,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/niel-cash_item_armor_top-right.png"
     },
@@ -1816,8 +2088,8 @@
      "name": "Divine Soul Gloves",
      "enhance": 8,
      "grade": "Epic",
-     "bound": true,
-     "tier": "IV",
+     "bound": null,
+     "tier": null,
      "power": 3572,
      "power_base": 1715,
      "power_bonus": 1857,
@@ -1863,7 +2135,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.16
      },
      "crop": "items/niel-cash_item_armor_mid-right.png"
     },
@@ -1916,7 +2188,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/niel-cash_item_armor_bottom-left.png"
     },
@@ -1965,10 +2237,10 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 235,
+      "bright": 231,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.17
      },
      "crop": "items/niel-cash_item_armor_bottom-right.png"
     },
@@ -2023,10 +2295,10 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 247,
+      "bright": 250,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.15
      },
      "crop": "items/niel-cash_item_accessories_top-left.png"
     },
@@ -2035,8 +2307,8 @@
      "name": "Spacetime Earrings",
      "enhance": 7,
      "grade": "Epic",
-     "bound": true,
-     "tier": "IV",
+     "bound": null,
+     "tier": null,
      "power": 2088,
      "power_base": 1058,
      "power_bonus": 1030,
@@ -2129,7 +2401,6 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "grade_source": "title_color",
      "idx": 3,
      "page": 2,
      "page_name": "accessories",
@@ -2193,7 +2464,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/niel-cash_item_accessories_mid-right.png"
     },
@@ -2251,7 +2522,7 @@
       "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.15
      },
      "crop": "items/niel-cash_item_accessories_bottom-left.png"
     },
@@ -2305,7 +2576,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/niel-cash_item_accessories_bottom-right.png"
     }
@@ -2721,6 +2992,62 @@
      "better": true
     }
    ]
+  },
+  {
+   "from_scan": "2026-12-15_0820",
+   "to_scan": "2026-12-16_0659",
+   "scanned_at": "2026-12-16T07:17:18-08:00",
+   "changes": [
+    {
+     "stat": "Power (profile)",
+     "from": 425599,
+     "to": 419749,
+     "delta": -5850,
+     "better": false
+    },
+    {
+     "stat": "Conquests: Holy Shrine",
+     "from": 11,
+     "to": 13,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Portal",
+     "from": 10,
+     "to": 11,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Sanctuary of Hydra",
+     "from": 4,
+     "to": 5,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Haryeon",
+     "from": 19,
+     "to": 33,
+     "delta": 14,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Yuwoon",
+     "from": 6,
+     "to": 7,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Training: Toad Stance",
+     "from": 7,
+     "to": 9,
+     "delta": 2,
+     "better": true
+    }
+   ]
   }
  ],
  "scanner_changes": [
@@ -2762,6 +3089,20 @@
     "mystique: White Tiger Mystique 1 -> 2 (+1)",
     "solitude: tier 304 -> 306 (+2)",
     "Equip changed: Ancient Treasure"
+   ]
+  },
+  {
+   "scan": "2026-12-16",
+   "scanned_at": "2026-12-16T06:59:57-08:00",
+   "changes": [
+    "Power 425,599 -> 419,749 (-5,850)",
+    "conquests: Holy Shrine 11 -> 13 (+2)",
+    "conquests: Portal 10 -> 11 (+1)",
+    "conquests: Sanctuary of Hydra 4 -> 5 (+1)",
+    "divine_chart: Haryeon 19 -> 33 (+14)",
+    "divine_chart: Yuwoon 6 -> 7 (+1)",
+    "training: Toad Stance 7 -> 9 (+2)",
+    "Equip changed: Spirit"
    ]
   }
  ]

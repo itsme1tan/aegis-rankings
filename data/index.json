@@ -43,7 +43,14 @@
    "players": 24,
    "has_me": true,
    "file": "data/scans/2026-12-15_0820.json"
+  },
+  {
+   "id": "2026-12-16_0659",
+   "scanned_at": "2026-12-16T07:17:18-08:00",
+   "players": 24,
+   "has_me": true,
+   "file": "data/scans/2026-12-16_0659.json"
   }
  ],
- "latest": "2026-12-15_0820"
+ "latest": "2026-12-16_0659"
 }

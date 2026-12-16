@@ -1,0 +1,4007 @@
+{
+ "name": "enzoya",
+ "key": "enzoya",
+ "slug": "enzoya",
+ "history": [
+  {
+   "scanned_at": "2026-12-12T13:45:14-08:00",
+   "scan_id": "2026-12-12",
+   "rank": 10,
+   "level": 118,
+   "power": 293394,
+   "class": "Lancer",
+   "clan": "Kaizen",
+   "clan_position": "Leader",
+   "alias": "Leader",
+   "rankings": {
+    "Level": "23",
+    "Power Score": "10",
+    "Codex": "18",
+    "Clan": "13",
+    "Collection Catalog": "16"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 15",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 9",
+     "Violet Mist Art": "Locked",
+     "Northern Profound Art": "Tier 4",
+     "Toad Stance": "Tier 7"
+    },
+    "solitude": "Tier 155(Profound Realm Stage 9)",
+    "conquests": {
+     "Tower of Conquest": "Stage 14",
+     "Forge": "Stage 14",
+     "Mine": "Stage 13",
+     "Millennial Tree": "Stage 14",
+     "Training Sanctum": "Stage 14",
+     "Tower of Quintessence": "Stage 13",
+     "Tower of Victory": "Stage 14",
+     "Holy Shrine": "Stage 8",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Locked"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "170",
+     "secondary": "154",
+     "pvp": "159"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Locked",
+     "Heavenly Worship": "Locked",
+     "One Earth": "Locked",
+     "United Protection": "Locked"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(29 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "13",
+     "Haryeon": "14",
+     "Yuwoon": "11",
+     "Gangrim": "10"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 15,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 9,
+     "Violet Mist Art": null,
+     "Northern Profound Art": 4,
+     "Toad Stance": 7
+    },
+    "solitude": {
+     "tier": 155,
+     "realm": "Profound Realm",
+     "realm_stage": 9
+    },
+    "conquests": {
+     "Tower of Conquest": 14,
+     "Forge": 14,
+     "Mine": 13,
+     "Millennial Tree": 14,
+     "Training Sanctum": 14,
+     "Tower of Quintessence": 13,
+     "Tower of Victory": 14,
+     "Holy Shrine": 8,
+     "Portal": 10,
+     "Sanctuary of Hydra": null
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 170,
+     "secondary": 154,
+     "pvp": 159
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": null,
+     "Heavenly Worship": null,
+     "One Earth": null,
+     "United Protection": null
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 29
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 13,
+     "Haryeon": 14,
+     "Yuwoon": 11,
+     "Gangrim": 10
+    }
+   },
+   "equip_fp": {
+    "Magic Stone": "000020003d5a7ffe7ffe3ffe3d5e7000060006005eb45ea45e00000000000000",
+    "Spirit": "707079fc1ffe5ffefffefffefffe000060006000612465246000600000000000",
+    "Mystical Piece": "6000fdb6fffefffefffe000000366dfe6dfe007e000000006c006c0000000000",
+    "Magical Soul Orb": "000035a0000048006a100000000000002db47ffe7ffe7ffe7ffe7fde7ffe0000",
+    "Ancient Treasure": "ff809000ec20edb4edb6edb6e9248000f800fc00fc00f000f000f000f000f000"
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "diff_scores": {
+     "Magic Stone": 0.06,
+     "Spirit": 0.37,
+     "Mystical Piece": 0.09,
+     "Magical Soul Orb": 0.1,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 4.97
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "items": [
+    {
+     "slot": "weapon",
+     "name": "Dragon Frenzy Halberd",
+     "enhance": 5,
+     "grade": "Legendary",
+     "bound": null,
+     "tier": null,
+     "power": 8307,
+     "power_base": 5140,
+     "power_bonus": 3167,
+     "item_type": "Lancer Weapon",
+     "base_stats": {
+      "Accuracy": "254"
+     },
+     "base_stats_num": {
+      "Accuracy": 254
+     },
+     "additional": {
+      "CRIT": "36",
+      "CRIT DMG Reduction": "1.8%",
+      "Debilitation RES Boost": "1.5%",
+      "Knockdown Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "CRIT": 36,
+      "CRIT DMG Reduction": 1.8,
+      "Debilitation RES Boost": 1.5,
+      "Knockdown Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "CRIT": "S",
+      "CRIT DMG Reduction": "B",
+      "Debilitation RES Boost": "C",
+      "Knockdown Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 1,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "bottoms",
+     "name": "True Demon Combat Uniform",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 5418,
+     "power_base": 2774,
+     "power_bonus": 2644,
+     "item_type": "Lancer Bottoms",
+     "base_stats": {
+      "PHYS DEF": "270",
+      "EVA": "239"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 270,
+      "EVA": 239
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "1.6%",
+      "Bash DMG Reduction": "9.6%",
+      "Stun RES Boost": "2.2%",
+      "Silence Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 1.6,
+      "Bash DMG Reduction": 9.6,
+      "Stun RES Boost": 2.2,
+      "Silence Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "C",
+      "Bash DMG Reduction": "S",
+      "Stun RES Boost": "B",
+      "Silence Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 2,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 248,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     }
+    },
+    {
+     "slot": "secondary_weapon",
+     "name": "Heavenly Thunder Hand Polearm",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 3226,
+     "power_base": 1658,
+     "power_bonus": 1568,
+     "item_type": "Lancer Secondary Weapon",
+     "base_stats": {
+      "PHYS ATK": "427",
+      "Spell ATK": "427",
+      "Accuracy": "127"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 427,
+      "Spell ATK": 427,
+      "Accuracy": 127
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%",
+      "Boss DMG Reduction": "0.9%",
+      "Debilitation RES Boost": "2.2%",
+      "Knockdown RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8,
+      "Boss DMG Reduction": 0.9,
+      "Debilitation RES Boost": 2.2,
+      "Knockdown RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B",
+      "Boss DMG Reduction": "B",
+      "Debilitation RES Boost": "B",
+      "Knockdown RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 3,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "gloves",
+     "name": "True Demon Combat Gloves",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3382,
+     "power_base": 1715,
+     "power_bonus": 1667,
+     "item_type": "Lancer Gloves",
+     "base_stats": {
+      "Accuracy": "239",
+      "HP": "6,321"
+     },
+     "base_stats_num": {
+      "Accuracy": 239,
+      "HP": 6321
+     },
+     "additional": {
+      "Bash DMG Reduction": "9.6%",
+      "Boss DMG Reduction": "0.6%",
+      "All DMG Reduction": "0.3%",
+      "Knockdown RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 9.6,
+      "Boss DMG Reduction": 0.6,
+      "All DMG Reduction": 0.3,
+      "Knockdown RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "S",
+      "Boss DMG Reduction": "C",
+      "All DMG Reduction": "C",
+      "Knockdown RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 4,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "top",
+     "name": "True Demon Combat Uniform",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 4861,
+     "power_base": 2539,
+     "power_bonus": 2322,
+     "item_type": "Lancer Top",
+     "base_stats": {
+      "PHYS DEF": "542",
+      "Spell DEF": "542"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 542,
+      "Spell DEF": 542
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%",
+      "Silence Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8,
+      "Silence Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B",
+      "Silence Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "idx": 5,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "boots",
+     "name": "True Demon Combat Boots",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3589,
+     "power_base": 1855,
+     "power_bonus": 1734,
+     "item_type": "Lancer Boots",
+     "base_stats": {
+      "PHYS DEF": "270",
+      "EVA": "239",
+      "HP": "6,321"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 270,
+      "EVA": 239,
+      "HP": 6321
+     },
+     "additional": {
+      "Skill ATK DMG Boost": "0.7%",
+      "Stun Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "Skill ATK DMG Boost": 0.7,
+      "Stun Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "Skill ATK DMG Boost": "B",
+      "Stun Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 6,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 254,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 5,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5175,
+     "power_base": 3196,
+     "power_bonus": 1979,
+     "item_type": "Common Necklace",
+     "base_stats": {
+      "PHYS ATK": "548",
+      "CRIT": "471",
+      "CRIT EVA": "471"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 548,
+      "CRIT": 471,
+      "CRIT EVA": 471
+     },
+     "additional": {
+      "Bash DMG Reduction": "2.4%",
+      "Debilitation Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 2.4,
+      "Debilitation Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "B",
+      "Debilitation Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.74,
+     "idx": 1,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 246,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 2116,
+     "power_base": 1058,
+     "power_bonus": 1058,
+     "item_type": "Common Earrings",
+     "base_stats": {
+      "PHYS DEF": "220",
+      "Spell DEF": "220"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 220,
+      "Spell DEF": 220
+     },
+     "additional": {
+      "Skill DMG Reduction": "0.5%",
+      "All DMG Reduction": "0.9%",
+      "Stun RES Boost": "1.5%",
+      "Knockdown Success Boost": "4.5%"
+     },
+     "additional_num": {
+      "Skill DMG Reduction": 0.5,
+      "All DMG Reduction": 0.9,
+      "Stun RES Boost": 1.5,
+      "Knockdown Success Boost": 4.5
+     },
+     "additional_rarity": {
+      "Skill DMG Reduction": "C",
+      "All DMG Reduction": "A",
+      "Stun RES Boost": "C",
+      "Knockdown Success Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 2,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 5798,
+     "power_base": 3026,
+     "power_bonus": 2772,
+     "item_type": "Common Bracelet",
+     "base_stats": {
+      "Spell ATK": "536",
+      "Spell DEF": "542"
+     },
+     "base_stats_num": {
+      "Spell ATK": 536,
+      "Spell DEF": 542
+     },
+     "additional": {
+      "CRIT": "12",
+      "Skill DMG Reduction": "0.7%",
+      "Stun RES Boost": "2.2%"
+     },
+     "additional_num": {
+      "CRIT": 12,
+      "Skill DMG Reduction": 0.7,
+      "Stun RES Boost": 2.2
+     },
+     "additional_rarity": {
+      "CRIT": "A",
+      "Skill DMG Reduction": "B",
+      "Stun RES Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "grade_source": "title_color",
+     "idx": 3,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": 2,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 950,
+     "power_base": 700,
+     "power_bonus": 250,
+     "item_type": "Common Medallion",
+     "base_stats": {
+      "CRIT EVA": "173",
+      "Monster Accuracy Boost": "53"
+     },
+     "base_stats_num": {
+      "CRIT EVA": 173,
+      "Monster Accuracy Boost": 53
+     },
+     "additional": {
+      "Skill ATK DMG Boost": "0.7%"
+     },
+     "additional_num": {
+      "Skill ATK DMG Boost": 0.7
+     },
+     "additional_rarity": {
+      "Skill ATK DMG Boost": "B"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "idx": 4,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Spacetime Ring",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 4670,
+     "power_base": 2224,
+     "power_bonus": 2446,
+     "item_type": "Common Ring",
+     "base_stats": {
+      "PHYS ATK": "579",
+      "Spell ATK": "579"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 579,
+      "Spell ATK": 579
+     },
+     "additional": {
+      "PvP ATK DMG Boost": "0.4%",
+      "BOSS ATK DMG Boost": "0.9%",
+      "Knockdown Success Boost": "1.5%",
+      "Knockdown RES Boost": "4.5%"
+     },
+     "additional_num": {
+      "PvP ATK DMG Boost": 0.4,
+      "BOSS ATK DMG Boost": 0.9,
+      "Knockdown Success Boost": 1.5,
+      "Knockdown RES Boost": 4.5
+     },
+     "additional_rarity": {
+      "PvP ATK DMG Boost": "C",
+      "BOSS ATK DMG Boost": "B",
+      "Knockdown Success Boost": "C",
+      "Knockdown RES Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 5,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     }
+    },
+    {
+     "slot": "charm",
+     "name": "Primal Charm",
+     "enhance": 3,
+     "grade": "Primal",
+     "bound": null,
+     "tier": null,
+     "power": 1018,
+     "power_base": 700,
+     "power_bonus": 318,
+     "item_type": "Common Charm",
+     "base_stats": {
+      "CRIT": "190",
+      "Monster EVA Boost": "58"
+     },
+     "base_stats_num": {
+      "CRIT": 190,
+      "Monster EVA Boost": 58
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 6,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     }
+    }
+   ],
+   "list_power": null,
+   "profile_power": 293394,
+   "started_at": "2026-12-12T13:34:10-08:00",
+   "resumed_at": "2026-12-12T13:45:14-08:00",
+   "images": {
+    "character": "images/2026-12-12/enzoya_character.png",
+    "equip": "images/2026-12-12/enzoya_equip.png",
+    "equip_set2": "images/2026-12-12/enzoya_equip_set2.png",
+    "train": "images/2026-12-12/enzoya_train.png"
+   }
+  },
+  {
+   "scanned_at": "2026-12-13T10:19:11-08:00",
+   "scan_id": "2026-12-13",
+   "rank": 10,
+   "level": 120,
+   "power": 298024,
+   "class": "Lancer",
+   "clan": "Kaizen",
+   "clan_position": "Leader",
+   "alias": "Leader",
+   "rankings": {
+    "Level": "23",
+    "Power Score": "10",
+    "Codex": "17",
+    "Clan": "13",
+    "Collection Catalog": "16"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 15",
+     "Muscle STR M.": "Tier 12",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 9",
+     "Violet Mist Art": "Locked",
+     "Northern Profound Art": "Tier 4",
+     "Toad Stance": "Tier 9"
+    },
+    "solitude": "Tier 164(Profound Realm Stage 10)",
+    "conquests": {
+     "Tower of Conquest": "Stage 15",
+     "Forge": "Stage 14",
+     "Mine": "Stage 13",
+     "Millennial Tree": "Stage 15",
+     "Training Sanctum": "Stage 15",
+     "Tower of Quintessence": "Stage 14",
+     "Tower of Victory": "Stage 14",
+     "Holy Shrine": "Stage 8",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Locked"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "170",
+     "secondary": "154",
+     "pvp": "159"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Locked",
+     "Heavenly Worship": "Locked",
+     "One Earth": "Locked",
+     "United Protection": "Locked"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(29 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "14",
+     "Haryeon": "14",
+     "Yuwoon": "12",
+     "Gangrim": "10"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 15,
+     "Muscle STR M.": 12,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 9,
+     "Violet Mist Art": null,
+     "Northern Profound Art": 4,
+     "Toad Stance": 9
+    },
+    "solitude": {
+     "tier": 164,
+     "realm": "Profound Realm",
+     "realm_stage": 10
+    },
+    "conquests": {
+     "Tower of Conquest": 15,
+     "Forge": 14,
+     "Mine": 13,
+     "Millennial Tree": 15,
+     "Training Sanctum": 15,
+     "Tower of Quintessence": 14,
+     "Tower of Victory": 14,
+     "Holy Shrine": 8,
+     "Portal": 10,
+     "Sanctuary of Hydra": null
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 170,
+     "secondary": 154,
+     "pvp": 159
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": null,
+     "Heavenly Worship": null,
+     "One Earth": null,
+     "United Protection": null
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 29
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 14,
+     "Haryeon": 14,
+     "Yuwoon": 12,
+     "Gangrim": 10
+    }
+   },
+   "equip_fp": {
+    "Magic Stone": "0000200035423ffe7ffe3ffe3d5e7000020006005eb45ea45e00000000000000",
+    "Spirit": "707079f49ffedffefffefffe7ffe000060006000612465246000600000000000",
+    "Mystical Piece": "6000edb6fffefffefffe000000366dfe6dfe007e000000006c006c0000000000",
+    "Magical Soul Orb": "000035a0000048006a100000000000006da47ffe7ffe7ffe7ffe7ffe7ffe0000",
+    "Ancient Treasure": "ff809000ec20edb4edb6edb6e9248000f800fe00fc00f000f000f000f000f000"
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "diff_scores": {
+     "Magic Stone": 0.03,
+     "Spirit": 0.43,
+     "Mystical Piece": 0.06,
+     "Magical Soul Orb": 0.06,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 3.27
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "items": [
+    {
+     "slot": "weapon",
+     "name": "Dragon Frenzy Halberd",
+     "enhance": 5,
+     "grade": "Legendary",
+     "bound": null,
+     "tier": null,
+     "power": 8307,
+     "power_base": 5140,
+     "power_bonus": 3167,
+     "item_type": "Lancer Weapon",
+     "base_stats": {
+      "Accuracy": "254"
+     },
+     "base_stats_num": {
+      "Accuracy": 254
+     },
+     "additional": {
+      "CRIT": "36",
+      "CRIT DMG Reduction": "1.8%",
+      "Debilitation RES Boost": "1.5%",
+      "Knockdown Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "CRIT": 36,
+      "CRIT DMG Reduction": 1.8,
+      "Debilitation RES Boost": 1.5,
+      "Knockdown Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "CRIT": "S",
+      "CRIT DMG Reduction": "B",
+      "Debilitation RES Boost": "C",
+      "Knockdown Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 1,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 251,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "bottoms",
+     "name": "True Demon Combat Uniform",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 5418,
+     "power_base": 2774,
+     "power_bonus": 2644,
+     "item_type": "Lancer Bottoms",
+     "base_stats": {
+      "PHYS DEF": "270",
+      "EVA": "239"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 270,
+      "EVA": 239
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "1.6%",
+      "Bash DMG Reduction": "9.6%",
+      "Stun RES Boost": "2.2%",
+      "Silence Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 1.6,
+      "Bash DMG Reduction": 9.6,
+      "Stun RES Boost": 2.2,
+      "Silence Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "C",
+      "Bash DMG Reduction": "S",
+      "Stun RES Boost": "B",
+      "Silence Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 2,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 248,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     }
+    },
+    {
+     "slot": "secondary_weapon",
+     "name": "Heavenly Thunder Hand Polearm",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 3226,
+     "power_base": 1658,
+     "power_bonus": 1568,
+     "item_type": "Lancer Secondary Weapon",
+     "base_stats": {
+      "PHYS ATK": "427",
+      "Spell ATK": "427",
+      "Accuracy": "127"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 427,
+      "Spell ATK": 427,
+      "Accuracy": 127
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%",
+      "Boss DMG Reduction": "0.9%",
+      "Debilitation RES Boost": "2.2%",
+      "Knockdown RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8,
+      "Boss DMG Reduction": 0.9,
+      "Debilitation RES Boost": 2.2,
+      "Knockdown RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B",
+      "Boss DMG Reduction": "B",
+      "Debilitation RES Boost": "B",
+      "Knockdown RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 3,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 254,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     }
+    },
+    {
+     "slot": "gloves",
+     "name": "True Demon Combat Gloves",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3382,
+     "power_base": 1715,
+     "power_bonus": 1667,
+     "item_type": "Lancer Gloves",
+     "base_stats": {
+      "Accuracy": "239",
+      "HP": "6,321"
+     },
+     "base_stats_num": {
+      "Accuracy": 239,
+      "HP": 6321
+     },
+     "additional": {
+      "Bash DMG Reduction": "9.6%",
+      "Boss DMG Reduction": "0.6%",
+      "All DMG Reduction": "0.3%",
+      "Knockdown RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 9.6,
+      "Boss DMG Reduction": 0.6,
+      "All DMG Reduction": 0.3,
+      "Knockdown RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "S",
+      "Boss DMG Reduction": "C",
+      "All DMG Reduction": "C",
+      "Knockdown RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 4,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "top",
+     "name": "True Demon Combat Uniform",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 4861,
+     "power_base": 2539,
+     "power_bonus": 2322,
+     "item_type": "Lancer Top",
+     "base_stats": {
+      "PHYS DEF": "542",
+      "Spell DEF": "542"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 542,
+      "Spell DEF": 542
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%",
+      "Silence Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8,
+      "Silence Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B",
+      "Silence Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "idx": 5,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "boots",
+     "name": "True Demon Combat Boots",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3589,
+     "power_base": 1855,
+     "power_bonus": 1734,
+     "item_type": "Lancer Boots",
+     "base_stats": {
+      "PHYS DEF": "270",
+      "EVA": "239",
+      "HP": "6,321"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 270,
+      "EVA": 239,
+      "HP": 6321
+     },
+     "additional": {
+      "Skill ATK DMG Boost": "0.7%",
+      "Stun Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "Skill ATK DMG Boost": 0.7,
+      "Stun Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "Skill ATK DMG Boost": "B",
+      "Stun Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 6,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 5,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5175,
+     "power_base": 3196,
+     "power_bonus": 1979,
+     "item_type": "Common Necklace",
+     "base_stats": {
+      "PHYS ATK": "548",
+      "CRIT": "471",
+      "CRIT EVA": "471"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 548,
+      "CRIT": 471,
+      "CRIT EVA": 471
+     },
+     "additional": {
+      "Bash DMG Reduction": "2.4%",
+      "Debilitation Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 2.4,
+      "Debilitation Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "B",
+      "Debilitation Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.74,
+     "idx": 1,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 254,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 2116,
+     "power_base": 1058,
+     "power_bonus": 1058,
+     "item_type": "Common Earrings",
+     "base_stats": {
+      "PHYS DEF": "220",
+      "Spell DEF": "220"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 220,
+      "Spell DEF": 220
+     },
+     "additional": {
+      "Skill DMG Reduction": "0.5%",
+      "All DMG Reduction": "0.9%",
+      "Stun RES Boost": "1.5%",
+      "Knockdown Success Boost": "4.5%"
+     },
+     "additional_num": {
+      "Skill DMG Reduction": 0.5,
+      "All DMG Reduction": 0.9,
+      "Stun RES Boost": 1.5,
+      "Knockdown Success Boost": 4.5
+     },
+     "additional_rarity": {
+      "Skill DMG Reduction": "C",
+      "All DMG Reduction": "A",
+      "Stun RES Boost": "C",
+      "Knockdown Success Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 2,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 5798,
+     "power_base": 3026,
+     "power_bonus": 2772,
+     "item_type": "Common Bracelet",
+     "base_stats": {
+      "Spell ATK": "536",
+      "Spell DEF": "542"
+     },
+     "base_stats_num": {
+      "Spell ATK": 536,
+      "Spell DEF": 542
+     },
+     "additional": {
+      "CRIT": "12",
+      "Skill DMG Reduction": "0.7%",
+      "Stun RES Boost": "2.2%"
+     },
+     "additional_num": {
+      "CRIT": 12,
+      "Skill DMG Reduction": 0.7,
+      "Stun RES Boost": 2.2
+     },
+     "additional_rarity": {
+      "CRIT": "A",
+      "Skill DMG Reduction": "B",
+      "Stun RES Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "grade_source": "title_color",
+     "idx": 3,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": 2,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 950,
+     "power_base": 700,
+     "power_bonus": 250,
+     "item_type": "Common Medallion",
+     "base_stats": {
+      "CRIT EVA": "173",
+      "Monster Accuracy Boost": "53"
+     },
+     "base_stats_num": {
+      "CRIT EVA": 173,
+      "Monster Accuracy Boost": 53
+     },
+     "additional": {
+      "Skill ATK DMG Boost": "0.7%"
+     },
+     "additional_num": {
+      "Skill ATK DMG Boost": 0.7
+     },
+     "additional_rarity": {
+      "Skill ATK DMG Boost": "B"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "idx": 4,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Spacetime Ring",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 4670,
+     "power_base": 2224,
+     "power_bonus": 2446,
+     "item_type": "Common Ring",
+     "base_stats": {
+      "PHYS ATK": "579",
+      "Spell ATK": "579"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 579,
+      "Spell ATK": 579
+     },
+     "additional": {
+      "PvP ATK DMG Boost": "0.4%",
+      "BOSS ATK DMG Boost": "0.9%",
+      "Knockdown Success Boost": "1.5%",
+      "Knockdown RES Boost": "4.5%"
+     },
+     "additional_num": {
+      "PvP ATK DMG Boost": 0.4,
+      "BOSS ATK DMG Boost": 0.9,
+      "Knockdown Success Boost": 1.5,
+      "Knockdown RES Boost": 4.5
+     },
+     "additional_rarity": {
+      "PvP ATK DMG Boost": "C",
+      "BOSS ATK DMG Boost": "B",
+      "Knockdown Success Boost": "C",
+      "Knockdown RES Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 5,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     }
+    },
+    {
+     "slot": "charm",
+     "name": "Primal Charm",
+     "enhance": 3,
+     "grade": "Primal",
+     "bound": null,
+     "tier": null,
+     "power": 1018,
+     "power_base": 700,
+     "power_bonus": 318,
+     "item_type": "Common Charm",
+     "base_stats": {
+      "CRIT": "190",
+      "Monster EVA Boost": "58"
+     },
+     "base_stats_num": {
+      "CRIT": 190,
+      "Monster EVA Boost": 58
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 6,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     }
+    }
+   ],
+   "list_power": null,
+   "profile_power": 298024,
+   "started_at": "2026-12-13T10:19:11-08:00",
+   "resumed_at": null,
+   "images": {
+    "character": "images/2026-12-13/enzoya_character.png",
+    "equip": "images/2026-12-13/enzoya_equip.png",
+    "equip_set2": "images/2026-12-13/enzoya_equip_set2.png",
+    "train": "images/2026-12-13/enzoya_train.png"
+   }
+  },
+  {
+   "scanned_at": "2026-12-13T16:48:39-08:00",
+   "scan_id": "2026-12-13",
+   "rank": 10,
+   "level": 121,
+   "power": 310161,
+   "class": "Lancer",
+   "clan": "Kaizen",
+   "clan_position": "Leader",
+   "alias": "Leader",
+   "rankings": {
+    "Level": "23",
+    "Power Score": "10",
+    "Codex": "17",
+    "Clan": "13",
+    "Collection Catalog": "16"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 16",
+     "Muscle STR M.": "Tier 12",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 9",
+     "Violet Mist Art": "Locked",
+     "Northern Profound Art": "Tier 4",
+     "Toad Stance": "Tier 9"
+    },
+    "solitude": "Tier 164(Profound Realm Stage 10)",
+    "conquests": {
+     "Tower of Conquest": "Stage 15",
+     "Forge": "Stage 14",
+     "Mine": "Stage 13",
+     "Millennial Tree": "Stage 15",
+     "Training Sanctum": "Stage 15",
+     "Tower of Quintessence": "Stage 14",
+     "Tower of Victory": "Stage 14",
+     "Holy Shrine": "Stage 8",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Locked"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "170",
+     "secondary": "154",
+     "pvp": "159"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Locked",
+     "Heavenly Worship": "Locked",
+     "One Earth": "Locked",
+     "United Protection": "Locked"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(29 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "14",
+     "Haryeon": "15",
+     "Yuwoon": "12",
+     "Gangrim": "10"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 16,
+     "Muscle STR M.": 12,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 9,
+     "Violet Mist Art": null,
+     "Northern Profound Art": 4,
+     "Toad Stance": 9
+    },
+    "solitude": {
+     "tier": 164,
+     "realm": "Profound Realm",
+     "realm_stage": 10
+    },
+    "conquests": {
+     "Tower of Conquest": 15,
+     "Forge": 14,
+     "Mine": 13,
+     "Millennial Tree": 15,
+     "Training Sanctum": 15,
+     "Tower of Quintessence": 14,
+     "Tower of Victory": 14,
+     "Holy Shrine": 8,
+     "Portal": 10,
+     "Sanctuary of Hydra": null
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 170,
+     "secondary": 154,
+     "pvp": 159
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": null,
+     "Heavenly Worship": null,
+     "One Earth": null,
+     "United Protection": null
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 29
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 14,
+     "Haryeon": 15,
+     "Yuwoon": 12,
+     "Gangrim": 10
+    }
+   },
+   "equip_fp": {
+    "Magic Stone": "0000200031427ffe7ffe3ffe3d5e5000028006c05ff456e45680000000000000",
+    "Spirit": "7fc07ff4f3fed7feff7eff7efffe000060006000602461246000600000000000",
+    "Mystical Piece": "6000fdb6fffefffefffe000000366dfe6dfe007e000000006c006c0000000000",
+    "Magical Soul Orb": "000035a0000048006a100000000000006da47ffe7ffe7ffe7ffe7ffe7ffe0000",
+    "Ancient Treasure": "ff809000ec20edb4edb6edb6e9248000f800fc00fc00f000f000f000f000f000"
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "diff_scores": {
+     "Magic Stone": 0.11,
+     "Spirit": 0.42,
+     "Mystical Piece": 0.1,
+     "Magical Soul Orb": 0.17,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 8.29
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "items": [
+    {
+     "slot": "weapon",
+     "name": "Dragon Frenzy Halberd",
+     "enhance": 5,
+     "grade": "Legendary",
+     "bound": null,
+     "tier": null,
+     "power": 8307,
+     "power_base": 5140,
+     "power_bonus": 3167,
+     "item_type": "Lancer Weapon",
+     "base_stats": {
+      "Accuracy": "254"
+     },
+     "base_stats_num": {
+      "Accuracy": 254
+     },
+     "additional": {
+      "CRIT": "36",
+      "CRIT DMG Reduction": "1.8%",
+      "Debilitation RES Boost": "1.5%",
+      "Knockdown Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "CRIT": 36,
+      "CRIT DMG Reduction": 1.8,
+      "Debilitation RES Boost": 1.5,
+      "Knockdown Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "CRIT": "S",
+      "CRIT DMG Reduction": "B",
+      "Debilitation RES Boost": "C",
+      "Knockdown Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 1,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 253,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     }
+    },
+    {
+     "slot": "bottoms",
+     "name": "True Demon Combat Uniform",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 5418,
+     "power_base": 2774,
+     "power_bonus": 2644,
+     "item_type": "Lancer Bottoms",
+     "base_stats": {
+      "PHYS DEF": "270",
+      "EVA": "239"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 270,
+      "EVA": 239
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "1.6%",
+      "Bash DMG Reduction": "9.6%",
+      "Stun RES Boost": "2.2%",
+      "Silence Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 1.6,
+      "Bash DMG Reduction": 9.6,
+      "Stun RES Boost": 2.2,
+      "Silence Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "C",
+      "Bash DMG Reduction": "S",
+      "Stun RES Boost": "B",
+      "Silence Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 2,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 249,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "secondary_weapon",
+     "name": "Heavenly Thunder Hand Polearm",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 3226,
+     "power_base": 1658,
+     "power_bonus": 1568,
+     "item_type": "Lancer Secondary Weapon",
+     "base_stats": {
+      "PHYS ATK": "427",
+      "Spell ATK": "427",
+      "Accuracy": "127"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 427,
+      "Spell ATK": 427,
+      "Accuracy": 127
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%",
+      "Boss DMG Reduction": "0.9%",
+      "Debilitation RES Boost": "2.2%",
+      "Knockdown RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8,
+      "Boss DMG Reduction": 0.9,
+      "Debilitation RES Boost": 2.2,
+      "Knockdown RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B",
+      "Boss DMG Reduction": "B",
+      "Debilitation RES Boost": "B",
+      "Knockdown RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 3,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "gloves",
+     "name": "True Demon Combat Gloves",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3382,
+     "power_base": 1715,
+     "power_bonus": 1667,
+     "item_type": "Lancer Gloves",
+     "base_stats": {
+      "Accuracy": "239",
+      "HP": "6,321"
+     },
+     "base_stats_num": {
+      "Accuracy": 239,
+      "HP": 6321
+     },
+     "additional": {
+      "Bash DMG Reduction": "9.6%",
+      "Boss DMG Reduction": "0.6%",
+      "All DMG Reduction": "0.3%",
+      "Knockdown RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 9.6,
+      "Boss DMG Reduction": 0.6,
+      "All DMG Reduction": 0.3,
+      "Knockdown RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "S",
+      "Boss DMG Reduction": "C",
+      "All DMG Reduction": "C",
+      "Knockdown RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 4,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "top",
+     "name": "True Demon Combat Uniform",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 4861,
+     "power_base": 2539,
+     "power_bonus": 2322,
+     "item_type": "Lancer Top",
+     "base_stats": {
+      "PHYS DEF": "542",
+      "Spell DEF": "542"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 542,
+      "Spell DEF": 542
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%",
+      "Silence Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8,
+      "Silence Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B",
+      "Silence Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "idx": 5,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.22
+     }
+    },
+    {
+     "slot": "boots",
+     "name": "True Demon Combat Boots",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3589,
+     "power_base": 1855,
+     "power_bonus": 1734,
+     "item_type": "Lancer Boots",
+     "base_stats": {
+      "PHYS DEF": "270",
+      "EVA": "239",
+      "HP": "6,321"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 270,
+      "EVA": 239,
+      "HP": 6321
+     },
+     "additional": {
+      "Skill ATK DMG Boost": "0.7%",
+      "Stun Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "Skill ATK DMG Boost": 0.7,
+      "Stun Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "Skill ATK DMG Boost": "B",
+      "Stun Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 6,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 5,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5175,
+     "power_base": 3196,
+     "power_bonus": 1979,
+     "item_type": "Common Necklace",
+     "base_stats": {
+      "PHYS ATK": "548",
+      "CRIT": "471",
+      "CRIT EVA": "471"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 548,
+      "CRIT": 471,
+      "CRIT EVA": 471
+     },
+     "additional": {
+      "Bash DMG Reduction": "2.4%",
+      "Debilitation Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 2.4,
+      "Debilitation Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "B",
+      "Debilitation Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.74,
+     "idx": 1,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 2116,
+     "power_base": 1058,
+     "power_bonus": 1058,
+     "item_type": "Common Earrings",
+     "base_stats": {
+      "PHYS DEF": "220",
+      "Spell DEF": "220"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 220,
+      "Spell DEF": 220
+     },
+     "additional": {
+      "Skill DMG Reduction": "0.5%",
+      "All DMG Reduction": "0.9%",
+      "Stun RES Boost": "1.5%",
+      "Knockdown Success Boost": "4.5%"
+     },
+     "additional_num": {
+      "Skill DMG Reduction": 0.5,
+      "All DMG Reduction": 0.9,
+      "Stun RES Boost": 1.5,
+      "Knockdown Success Boost": 4.5
+     },
+     "additional_rarity": {
+      "Skill DMG Reduction": "C",
+      "All DMG Reduction": "A",
+      "Stun RES Boost": "C",
+      "Knockdown Success Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 2,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 5798,
+     "power_base": 3026,
+     "power_bonus": 2772,
+     "item_type": "Common Bracelet",
+     "base_stats": {
+      "Spell ATK": "536",
+      "Spell DEF": "542"
+     },
+     "base_stats_num": {
+      "Spell ATK": 536,
+      "Spell DEF": 542
+     },
+     "additional": {
+      "CRIT": "12",
+      "Skill DMG Reduction": "0.7%",
+      "Stun RES Boost": "2.2%"
+     },
+     "additional_num": {
+      "CRIT": 12,
+      "Skill DMG Reduction": 0.7,
+      "Stun RES Boost": 2.2
+     },
+     "additional_rarity": {
+      "CRIT": "A",
+      "Skill DMG Reduction": "B",
+      "Stun RES Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "grade_source": "title_color",
+     "idx": 3,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": 2,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 950,
+     "power_base": 700,
+     "power_bonus": 250,
+     "item_type": "Common Medallion",
+     "base_stats": {
+      "CRIT EVA": "173",
+      "Monster Accuracy Boost": "53"
+     },
+     "base_stats_num": {
+      "CRIT EVA": 173,
+      "Monster Accuracy Boost": 53
+     },
+     "additional": {
+      "Skill ATK DMG Boost": "0.7%"
+     },
+     "additional_num": {
+      "Skill ATK DMG Boost": 0.7
+     },
+     "additional_rarity": {
+      "Skill ATK DMG Boost": "B"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "idx": 4,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": "I",
+     "power": 5293,
+     "power_base": 2958,
+     "power_bonus": 2335,
+     "item_type": "Common Ring",
+     "base_stats": {
+      "PHYS ATK": "599",
+      "Spell ATK": "599"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 599,
+      "Spell ATK": 599
+     },
+     "additional": {
+      "Boss ATK DMG Boost": "0.6%",
+      "Skill ATK DMG Boost": "0.7%",
+      "Silence RES Boost": "2.2%"
+     },
+     "additional_num": {
+      "Boss ATK DMG Boost": 0.6,
+      "Skill ATK DMG Boost": 0.7,
+      "Silence RES Boost": 2.2
+     },
+     "additional_rarity": {
+      "Boss ATK DMG Boost": "C",
+      "Skill ATK DMG Boost": "B",
+      "Silence RES Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 5,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 246,
+      "settled": true,
+      "reread": true,
+      "waited_s": 0.15
+     }
+    },
+    {
+     "slot": "charm",
+     "name": "Primal Charm",
+     "enhance": 3,
+     "grade": "Primal",
+     "bound": null,
+     "tier": null,
+     "power": 1018,
+     "power_base": 700,
+     "power_bonus": 318,
+     "item_type": "Common Charm",
+     "base_stats": {
+      "CRIT": "190",
+      "Monster EVA Boost": "58"
+     },
+     "base_stats_num": {
+      "CRIT": 190,
+      "Monster EVA Boost": 58
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 6,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     }
+    }
+   ],
+   "list_power": null,
+   "profile_power": 310161,
+   "started_at": "2026-12-13T16:48:39-08:00",
+   "resumed_at": null,
+   "images": {
+    "character": "images/2026-12-13/enzoya_character.png",
+    "equip": "images/2026-12-13/enzoya_equip.png",
+    "equip_set2": "images/2026-12-13/enzoya_equip_set2.png",
+    "train": "images/2026-12-13/enzoya_train.png"
+   }
+  },
+  {
+   "rank": 8,
+   "confidence": {
+    "name": 1.0,
+    "level": 1.0,
+    "power": 1.0,
+    "clan": 1.0,
+    "clan_position": 1.0,
+    "alias": 1.0,
+    "rankings.Level": 0.77,
+    "rankings.Power Score": 0.77,
+    "rankings.Codex": 0.94,
+    "rankings.Clan": 0.76,
+    "rankings.Collection Catalog": 0.8,
+    "train.training.Constitution": 1.0,
+    "train.training.Muscle STR M.": 1.0,
+    "train.training.Nine Yin M.": 1.0,
+    "train.training.Nine Yang M.": 1.0,
+    "train.training.Violet Mist Art": 1.0,
+    "train.training.Northern Profound Art": 1.0,
+    "train.training.Toad Stance": 1.0,
+    "train.solitude.Solitude Training": 1.0,
+    "train.conquests.Tower of Conquest": 1.0,
+    "train.conquests.Forge": 1.0,
+    "train.conquests.Mine": 1.0,
+    "train.conquests.Millennial Tree": 1.0,
+    "train.conquests.Training Sanctum": 1.0,
+    "train.conquests.Tower of Quintessence": 1.0,
+    "train.conquests.Tower of Victory": 1.0,
+    "train.conquests.Holy Shrine": 1.0,
+    "train.conquests.Portal": 1.0,
+    "train.conquests.Sanctuary of Hydra": 1.0,
+    "train.mystique.Unicorn Lion Mystique": 1.0,
+    "train.mystique.Vermilion Bird Mystique": 1.0,
+    "train.mystique.Black Tortoise Mystique": 1.0,
+    "train.mystique.White Tiger Mystique": 1.0,
+    "train.mystique.Blue Dragon Mystique": 1.0,
+    "train.potential.Hunt": 1.0,
+    "train.potential.Secondary": 1.0,
+    "train.potential.PvP": 1.0,
+    "train.cosmic_harmony.Heaven and Earth": 1.0,
+    "train.cosmic_harmony.Heavenly Worship": 1.0,
+    "train.cosmic_harmony.One Earth": 1.0,
+    "train.cosmic_harmony.United Protection": 1.0,
+    "train.divine_dragon_descent.Pressure Points": 1.0,
+    "train.divine_chart.Hwayang": 1.0,
+    "train.divine_chart.Haryeon": 1.0,
+    "train.divine_chart.Yuwoon": 1.0,
+    "train.divine_chart.Gangrim": 1.0,
+    "class": 1.0
+   },
+   "images": {
+    "character": "enzoya_character.png",
+    "equip": "enzoya_equip.png",
+    "equip_set2": "enzoya_equip_set2.png",
+    "train": "enzoya_train.png"
+   },
+   "errors": [],
+   "power_check": {
+    "header": 322682,
+    "general": 322682,
+    "rereads": 0
+   },
+   "name": "enzoya",
+   "name_source": "own_window",
+   "level": 127,
+   "power": 322682,
+   "clan": "Kaizen",
+   "clan_position": "Leader",
+   "alias": "Leader",
+   "general": {
+    "Epithet": null,
+    "Power Score": "322,682",
+    "Alignment": "Normal (0)",
+    "Admiration Point": "0",
+    "Daily Admiration Point": "0/100"
+   },
+   "rankings": {
+    "Level": "18",
+    "Power Score": "8",
+    "Codex": "17",
+    "Clan": "13",
+    "Collection Catalog": "16"
+   },
+   "equip_fp": {
+    "Magic Stone": "0000200035427ffe7ffe3ffe3d5e5000028006805ef456e45680000000000000",
+    "Spirit": "7fc07ff473fed7feff7eff7efffe000020006000602461246000600000000000",
+    "Mystical Piece": "60006db6ffbefffefffe000060366dfe7dfe603e000000006c002c0000000000",
+    "Magical Soul Orb": "000035a0000048006a100000000000006da47ffe7ffe7ffe7ffe7ffe7ffe0000",
+    "Ancient Treasure": "ff809000ec20edb4edb6edb6e9248000f800fc00fc00f000f000f000f000f000"
+   },
+   "items": [
+    {
+     "slot": "weapon",
+     "name": "Dragon Frenzy Halberd",
+     "enhance": 5,
+     "grade": "Legendary",
+     "bound": null,
+     "tier": null,
+     "power": 8307,
+     "power_base": 5140,
+     "power_bonus": 3167,
+     "item_type": "Lancer Weapon",
+     "base_stats": {
+      "Accuracy": "254"
+     },
+     "base_stats_num": {
+      "Accuracy": 254
+     },
+     "additional": {
+      "CRIT": "36",
+      "CRIT DMG Reduction": "1.8%",
+      "Debilitation RES Boost": "1.5%",
+      "Knockdown Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "CRIT": 36,
+      "CRIT DMG Reduction": 1.8,
+      "Debilitation RES Boost": 1.5,
+      "Knockdown Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "CRIT": "S",
+      "CRIT DMG Reduction": "B",
+      "Debilitation RES Boost": "C",
+      "Knockdown Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 1,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 254,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.17
+     },
+     "crop": "enzoya_item_armor_top-left.png"
+    },
+    {
+     "slot": "bottoms",
+     "name": "True Demon Combat Uniform",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 5418,
+     "power_base": 2774,
+     "power_bonus": 2644,
+     "item_type": "Lancer Bottoms",
+     "base_stats": {
+      "PHYS DEF": "270",
+      "EVA": "239"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 270,
+      "EVA": 239
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "1.6%",
+      "Bash DMG Reduction": "9.6%",
+      "Stun RES Boost": "2.2%",
+      "Silence Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 1.6,
+      "Bash DMG Reduction": 9.6,
+      "Stun RES Boost": 2.2,
+      "Silence Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "C",
+      "Bash DMG Reduction": "S",
+      "Stun RES Boost": "B",
+      "Silence Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 2,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 249,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "enzoya_item_armor_top-right.png"
+    },
+    {
+     "slot": "secondary_weapon",
+     "name": "Heavenly Thunder Hand Polearm",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 3226,
+     "power_base": 1658,
+     "power_bonus": 1568,
+     "item_type": "Lancer Secondary Weapon",
+     "base_stats": {
+      "PHYS ATK": "427",
+      "Spell ATK": "427",
+      "Accuracy": "127"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 427,
+      "Spell ATK": 427,
+      "Accuracy": 127
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%",
+      "Boss DMG Reduction": "0.9%",
+      "Debilitation RES Boost": "2.2%",
+      "Knockdown RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8,
+      "Boss DMG Reduction": 0.9,
+      "Debilitation RES Boost": 2.2,
+      "Knockdown RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B",
+      "Boss DMG Reduction": "B",
+      "Debilitation RES Boost": "B",
+      "Knockdown RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 3,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 254,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "enzoya_item_armor_mid-left.png"
+    },
+    {
+     "slot": "gloves",
+     "name": "True Demon Combat Gloves",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3382,
+     "power_base": 1715,
+     "power_bonus": 1667,
+     "item_type": "Lancer Gloves",
+     "base_stats": {
+      "Accuracy": "239",
+      "HP": "6,321"
+     },
+     "base_stats_num": {
+      "Accuracy": 239,
+      "HP": 6321
+     },
+     "additional": {
+      "Bash DMG Reduction": "9.6%",
+      "Boss DMG Reduction": "0.6%",
+      "All DMG Reduction": "0.3%",
+      "Knockdown RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 9.6,
+      "Boss DMG Reduction": 0.6,
+      "All DMG Reduction": 0.3,
+      "Knockdown RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "S",
+      "Boss DMG Reduction": "C",
+      "All DMG Reduction": "C",
+      "Knockdown RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 4,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.17
+     },
+     "crop": "enzoya_item_armor_mid-right.png"
+    },
+    {
+     "slot": "top",
+     "name": "True Demon Combat Uniform",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 4861,
+     "power_base": 2539,
+     "power_bonus": 2322,
+     "item_type": "Lancer Top",
+     "base_stats": {
+      "PHYS DEF": "542",
+      "Spell DEF": "542"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 542,
+      "Spell DEF": 542
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%",
+      "Silence Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8,
+      "Silence Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B",
+      "Silence Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "idx": 5,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "enzoya_item_armor_bottom-left.png"
+    },
+    {
+     "slot": "boots",
+     "name": "True Demon Combat Boots",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3589,
+     "power_base": 1855,
+     "power_bonus": 1734,
+     "item_type": "Lancer Boots",
+     "base_stats": {
+      "PHYS DEF": "270",
+      "EVA": "239",
+      "HP": "6,321"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 270,
+      "EVA": 239,
+      "HP": 6321
+     },
+     "additional": {
+      "Skill ATK DMG Boost": "0.7%",
+      "Stun Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "Skill ATK DMG Boost": 0.7,
+      "Stun Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "Skill ATK DMG Boost": "B",
+      "Stun Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 6,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "enzoya_item_armor_bottom-right.png"
+    },
+    {
+     "slot": "necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 5,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5175,
+     "power_base": 3196,
+     "power_bonus": 1979,
+     "item_type": "Common Necklace",
+     "base_stats": {
+      "PHYS ATK": "548",
+      "CRIT": "471",
+      "CRIT EVA": "471"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 548,
+      "CRIT": 471,
+      "CRIT EVA": 471
+     },
+     "additional": {
+      "Bash DMG Reduction": "2.4%",
+      "Debilitation Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 2.4,
+      "Debilitation Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "B",
+      "Debilitation Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.74,
+     "idx": 1,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 253,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "enzoya_item_accessories_top-left.png"
+    },
+    {
+     "slot": "earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 2116,
+     "power_base": 1058,
+     "power_bonus": 1058,
+     "item_type": "Common Earrings",
+     "base_stats": {
+      "PHYS DEF": "220",
+      "Spell DEF": "220"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 220,
+      "Spell DEF": 220
+     },
+     "additional": {
+      "Skill DMG Reduction": "0.5%",
+      "All DMG Reduction": "0.9%",
+      "Stun RES Boost": "1.5%",
+      "Knockdown Success Boost": "4.5%"
+     },
+     "additional_num": {
+      "Skill DMG Reduction": 0.5,
+      "All DMG Reduction": 0.9,
+      "Stun RES Boost": 1.5,
+      "Knockdown Success Boost": 4.5
+     },
+     "additional_rarity": {
+      "Skill DMG Reduction": "C",
+      "All DMG Reduction": "A",
+      "Stun RES Boost": "C",
+      "Knockdown Success Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 2,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "enzoya_item_accessories_top-right.png"
+    },
+    {
+     "slot": "bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 5798,
+     "power_base": 3026,
+     "power_bonus": 2772,
+     "item_type": "Common Bracelet",
+     "base_stats": {
+      "Spell ATK": "536",
+      "Spell DEF": "542"
+     },
+     "base_stats_num": {
+      "Spell ATK": 536,
+      "Spell DEF": 542
+     },
+     "additional": {
+      "CRIT": "12",
+      "Skill DMG Reduction": "0.7%",
+      "Stun RES Boost": "2.2%"
+     },
+     "additional_num": {
+      "CRIT": 12,
+      "Skill DMG Reduction": 0.7,
+      "Stun RES Boost": 2.2
+     },
+     "additional_rarity": {
+      "CRIT": "A",
+      "Skill DMG Reduction": "B",
+      "Stun RES Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "grade_source": "title_color",
+     "idx": 3,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "enzoya_item_accessories_mid-left.png"
+    },
+    {
+     "slot": "medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": 2,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 950,
+     "power_base": 700,
+     "power_bonus": 250,
+     "item_type": "Common Medallion",
+     "base_stats": {
+      "CRIT EVA": "173",
+      "Monster Accuracy Boost": "53"
+     },
+     "base_stats_num": {
+      "CRIT EVA": 173,
+      "Monster Accuracy Boost": 53
+     },
+     "additional": {
+      "Skill ATK DMG Boost": "0.7%"
+     },
+     "additional_num": {
+      "Skill ATK DMG Boost": 0.7
+     },
+     "additional_rarity": {
+      "Skill ATK DMG Boost": "B"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "idx": 4,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "enzoya_item_accessories_mid-right.png"
+    },
+    {
+     "slot": "ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": "I",
+     "power": 5293,
+     "power_base": 2958,
+     "power_bonus": 2335,
+     "item_type": "Common Ring",
+     "base_stats": {
+      "PHYS ATK": "599",
+      "Spell ATK": "599"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 599,
+      "Spell ATK": 599
+     },
+     "additional": {
+      "Boss ATK DMG Boost": "0.6%",
+      "Skill ATK DMG Boost": "0.7%",
+      "Silence RES Boost": "2.2%"
+     },
+     "additional_num": {
+      "Boss ATK DMG Boost": 0.6,
+      "Skill ATK DMG Boost": 0.7,
+      "Silence RES Boost": 2.2
+     },
+     "additional_rarity": {
+      "Boss ATK DMG Boost": "C",
+      "Skill ATK DMG Boost": "B",
+      "Silence RES Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 5,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 250,
+      "settled": true,
+      "reread": true,
+      "waited_s": 0.16
+     },
+     "crop": "enzoya_item_accessories_bottom-left.png"
+    },
+    {
+     "slot": "charm",
+     "name": "Primal Charm",
+     "enhance": 3,
+     "grade": "Primal",
+     "bound": null,
+     "tier": null,
+     "power": 1018,
+     "power_base": 700,
+     "power_bonus": 318,
+     "item_type": "Common Charm",
+     "base_stats": {
+      "CRIT": "190",
+      "Monster EVA Boost": "58"
+     },
+     "base_stats_num": {
+      "CRIT": 190,
+      "Monster EVA Boost": 58
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 6,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "enzoya_item_accessories_bottom-right.png"
+    }
+   ],
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_seconds": 28.0,
+   "page_power": {
+    "armor": 28783,
+    "accessories": 20350
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "diff_scores": {
+     "Magic Stone": 0.06,
+     "Spirit": 0.44,
+     "Mystical Piece": 0.1,
+     "Magical Soul Orb": 0.16,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 6.76
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "train": {
+    "training": {
+     "Constitution": "Tier 16",
+     "Muscle STR M.": "Tier 12",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 9",
+     "Violet Mist Art": "Locked",
+     "Northern Profound Art": "Tier 4",
+     "Toad Stance": "Tier 9"
+    },
+    "solitude": "Tier 192(Limbo Realm Stage 4)",
+    "conquests": {
+     "Tower of Conquest": "Stage 15",
+     "Forge": "Stage 14",
+     "Mine": "Stage 13",
+     "Millennial Tree": "Stage 15",
+     "Training Sanctum": "Stage 15",
+     "Tower of Quintessence": "Stage 14",
+     "Tower of Victory": "Stage 15",
+     "Holy Shrine": "Stage 8",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Locked"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "177",
+     "secondary": "162",
+     "pvp": "164"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 2",
+     "Heavenly Worship": "Tier 1",
+     "One Earth": "Tier 2",
+     "United Protection": "Tier 1"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(29 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "18",
+     "Haryeon": "16",
+     "Yuwoon": "16",
+     "Gangrim": "11"
+    }
+   },
+   "divine_dragon_descent": {
+    "Pressure Points": "6 unlocked(29 stat(s))"
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 16,
+     "Muscle STR M.": 12,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 9,
+     "Violet Mist Art": null,
+     "Northern Profound Art": 4,
+     "Toad Stance": 9
+    },
+    "solitude": {
+     "tier": 192,
+     "realm": "Limbo Realm",
+     "realm_stage": 4
+    },
+    "conquests": {
+     "Tower of Conquest": 15,
+     "Forge": 14,
+     "Mine": 13,
+     "Millennial Tree": 15,
+     "Training Sanctum": 15,
+     "Tower of Quintessence": 14,
+     "Tower of Victory": 15,
+     "Holy Shrine": 8,
+     "Portal": 10,
+     "Sanctuary of Hydra": null
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 177,
+     "secondary": 162,
+     "pvp": 164
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 2,
+     "Heavenly Worship": 1,
+     "One Earth": 2,
+     "United Protection": 1
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 29
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 18,
+     "Haryeon": 16,
+     "Yuwoon": 16,
+     "Gangrim": 11
+    }
+   },
+   "list_row": {
+    "rank": 8,
+    "name": "enzoya",
+    "clan": "Kaizen",
+    "power": 348953
+   },
+   "is_me": true,
+   "class": "Lancer",
+   "class_source": "weapon_type",
+   "scanned_at": "2026-12-15T08:20:03-08:00",
+   "started_at": "2026-12-15T08:20:03-08:00",
+   "resumed_at": null,
+   "read_at": "2026-12-15T08:22:28-08:00",
+   "profile_power": 322682,
+   "scan_seconds": 32.2,
+   "scan_id": "2026-12-15"
+  },
+  {
+   "rank": 8,
+   "confidence": {
+    "name": 1.0,
+    "level": 1.0,
+    "power": 0.7,
+    "clan": 1.0,
+    "clan_position": 1.0,
+    "alias": 1.0,
+    "rankings.Level": 0.94,
+    "rankings.Power Score": 0.77,
+    "rankings.Codex": 0.81,
+    "rankings.Clan": 0.9,
+    "rankings.Collection Catalog": 0.8,
+    "train.training.Constitution": 1.0,
+    "train.training.Muscle STR M.": 1.0,
+    "train.training.Nine Yin M.": 1.0,
+    "train.training.Nine Yang M.": 1.0,
+    "train.training.Violet Mist Art": 1.0,
+    "train.training.Northern Profound Art": 1.0,
+    "train.training.Toad Stance": 1.0,
+    "train.solitude.Solitude Training": 1.0,
+    "train.conquests.Tower of Conquest": 1.0,
+    "train.conquests.Forge": 1.0,
+    "train.conquests.Mine": 1.0,
+    "train.conquests.Millennial Tree": 1.0,
+    "train.conquests.Training Sanctum": 1.0,
+    "train.conquests.Tower of Quintessence": 1.0,
+    "train.conquests.Tower of Victory": 1.0,
+    "train.conquests.Holy Shrine": 1.0,
+    "train.conquests.Portal": 1.0,
+    "train.conquests.Sanctuary of Hydra": 1.0,
+    "train.mystique.Unicorn Lion Mystique": 1.0,
+    "train.mystique.Vermilion Bird Mystique": 1.0,
+    "train.mystique.Black Tortoise Mystique": 1.0,
+    "train.mystique.White Tiger Mystique": 1.0,
+    "train.mystique.Blue Dragon Mystique": 1.0,
+    "train.potential.Hunt": 1.0,
+    "train.potential.Secondary": 1.0,
+    "train.potential.PvP": 1.0,
+    "train.cosmic_harmony.Heaven and Earth": 1.0,
+    "train.cosmic_harmony.Heavenly Worship": 1.0,
+    "train.cosmic_harmony.One Earth": 1.0,
+    "train.cosmic_harmony.United Protection": 1.0,
+    "train.divine_dragon_descent.Pressure Points": 1.0,
+    "train.divine_chart.Hwayang": 1.0,
+    "train.divine_chart.Haryeon": 1.0,
+    "train.divine_chart.Yuwoon": 1.0,
+    "train.divine_chart.Gangrim": 1.0,
+    "class": 1.0
+   },
+   "images": {
+    "character": "enzoya_character.png",
+    "equip": "enzoya_equip.png",
+    "equip_set2": "enzoya_equip_set2.png",
+    "train": "enzoya_train.png"
+   },
+   "errors": [],
+   "power_check": {
+    "header": null,
+    "general": 330516,
+    "rereads": 0
+   },
+   "name": "enzoya",
+   "name_source": "own_window",
+   "level": 128,
+   "power": 330516,
+   "clan": "Kaizen",
+   "clan_position": "Leader",
+   "alias": "Leader",
+   "general": {
+    "Epithet": null,
+    "Power Score": "330,516",
+    "Alignment": "Normal (0)",
+    "Admiration Point": "0",
+    "Daily Admiration Point": "0/100"
+   },
+   "rankings": {
+    "Level": "17",
+    "Power Score": "8",
+    "Codex": "16",
+    "Clan": "12",
+    "Collection Catalog": "16"
+   },
+   "equip_fp": {
+    "Magic Stone": "00002000354a3ffe7ffe3ffe3d5e4000028006805ef456e40680000000000000",
+    "Spirit": "7f807ff473fed7feff7efffe7ffe000060006000602461246000600000000000",
+    "Mystical Piece": "60006db6fffefffefffe000060366dfe7dfe603e000000006c002c0000000000",
+    "Magical Soul Orb": "000035a0000048006a100000000000006da47ffe7ffe7ffe7ffe7fde7ffe0000",
+    "Ancient Treasure": "ff809000ec20edb4edb6edb6e9248000f800fc00fc00f000f000f000f000f000"
+   },
+   "items": [
+    {
+     "slot": "weapon",
+     "name": "Dragon Frenzy Halberd",
+     "enhance": 5,
+     "grade": "Legendary",
+     "bound": null,
+     "tier": null,
+     "power": 8307,
+     "power_base": 5140,
+     "power_bonus": 3167,
+     "item_type": "Lancer Weapon",
+     "base_stats": {
+      "Accuracy": "254"
+     },
+     "base_stats_num": {
+      "Accuracy": 254
+     },
+     "additional": {
+      "CRIT": "36",
+      "CRIT DMG Reduction": "1.8%",
+      "Debilitation RES Boost": "1.5%",
+      "Knockdown Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "CRIT": 36,
+      "CRIT DMG Reduction": 1.8,
+      "Debilitation RES Boost": 1.5,
+      "Knockdown Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "CRIT": "S",
+      "CRIT DMG Reduction": "B",
+      "Debilitation RES Boost": "C",
+      "Knockdown Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 1,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "enzoya_item_armor_top-left.png"
+    },
+    {
+     "slot": "bottoms",
+     "name": "True Demon Combat Uniform",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 5418,
+     "power_base": 2774,
+     "power_bonus": 2644,
+     "item_type": "Lancer Bottoms",
+     "base_stats": {
+      "PHYS DEF": "270",
+      "EVA": "239"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 270,
+      "EVA": 239
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "1.6%",
+      "Bash DMG Reduction": "9.6%",
+      "Stun RES Boost": "2.2%",
+      "Silence Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 1.6,
+      "Bash DMG Reduction": 9.6,
+      "Stun RES Boost": 2.2,
+      "Silence Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "C",
+      "Bash DMG Reduction": "S",
+      "Stun RES Boost": "B",
+      "Silence Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 2,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 248,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "enzoya_item_armor_top-right.png"
+    },
+    {
+     "slot": "secondary_weapon",
+     "name": "Heavenly Thunder Hand Polearm",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 3226,
+     "power_base": 1658,
+     "power_bonus": 1568,
+     "item_type": "Lancer Secondary Weapon",
+     "base_stats": {
+      "PHYS ATK": "427",
+      "Spell ATK": "427",
+      "Accuracy": "127"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 427,
+      "Spell ATK": 427,
+      "Accuracy": 127
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%",
+      "Boss DMG Reduction": "0.9%",
+      "Debilitation RES Boost": "2.2%",
+      "Knockdown RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8,
+      "Boss DMG Reduction": 0.9,
+      "Debilitation RES Boost": 2.2,
+      "Knockdown RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B",
+      "Boss DMG Reduction": "B",
+      "Debilitation RES Boost": "B",
+      "Knockdown RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 3,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 253,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "enzoya_item_armor_mid-left.png"
+    },
+    {
+     "slot": "gloves",
+     "name": "True Demon Combat Gloves",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3640,
+     "power_base": 1715,
+     "power_bonus": 1925,
+     "item_type": "Lancer Gloves",
+     "base_stats": {
+      "Accuracy": "258"
+     },
+     "base_stats_num": {
+      "Accuracy": 258
+     },
+     "additional": {
+      "Bash DMG Reduction": "9.6%",
+      "Boss DMG Reduction": "0.6%",
+      "All DMG Reduction": "0.3%",
+      "Knockdown RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 9.6,
+      "Boss DMG Reduction": 0.6,
+      "All DMG Reduction": 0.3,
+      "Knockdown RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "S",
+      "Boss DMG Reduction": "C",
+      "All DMG Reduction": "C",
+      "Knockdown RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 4,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "enzoya_item_armor_mid-right.png"
+    },
+    {
+     "slot": "top",
+     "name": "True Demon Combat Uniform",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 5242,
+     "power_base": 2539,
+     "power_bonus": 2703,
+     "item_type": "Lancer Top",
+     "base_stats": {
+      "PHYS DEF": "585",
+      "Spell DEF": "585"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 585,
+      "Spell DEF": 585
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%",
+      "Silence Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8,
+      "Silence Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B",
+      "Silence Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 5,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "enzoya_item_armor_bottom-left.png"
+    },
+    {
+     "slot": "boots",
+     "name": "True Demon Combat Boots",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3868,
+     "power_base": 1855,
+     "power_bonus": 2013,
+     "item_type": "Lancer Boots",
+     "base_stats": {
+      "PHYS DEF": "291",
+      "EVA": "258"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 291,
+      "EVA": 258
+     },
+     "additional": {
+      "Skill ATK DMG Boost": "0.7%",
+      "Stun Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "Skill ATK DMG Boost": 0.7,
+      "Stun Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "Skill ATK DMG Boost": "B",
+      "Stun Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 6,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "enzoya_item_armor_bottom-right.png"
+    },
+    {
+     "slot": "necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 5,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5175,
+     "power_base": 3196,
+     "power_bonus": 1979,
+     "item_type": "Common Necklace",
+     "base_stats": {
+      "PHYS ATK": "548",
+      "CRIT": "471",
+      "CRIT EVA": "471"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 548,
+      "CRIT": 471,
+      "CRIT EVA": 471
+     },
+     "additional": {
+      "Bash DMG Reduction": "2.4%",
+      "Debilitation Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 2.4,
+      "Debilitation Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "B",
+      "Debilitation Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.74,
+     "idx": 1,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.19
+     },
+     "crop": "enzoya_item_accessories_top-left.png"
+    },
+    {
+     "slot": "earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 2116,
+     "power_base": 1058,
+     "power_bonus": 1058,
+     "item_type": "Common Earrings",
+     "base_stats": {
+      "PHYS DEF": "220",
+      "Spell DEF": "220"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 220,
+      "Spell DEF": 220
+     },
+     "additional": {
+      "Skill DMG Reduction": "0.5%",
+      "All DMG Reduction": "0.9%",
+      "Stun RES Boost": "1.5%",
+      "Knockdown Success Boost": "4.5%"
+     },
+     "additional_num": {
+      "Skill DMG Reduction": 0.5,
+      "All DMG Reduction": 0.9,
+      "Stun RES Boost": 1.5,
+      "Knockdown Success Boost": 4.5
+     },
+     "additional_rarity": {
+      "Skill DMG Reduction": "C",
+      "All DMG Reduction": "A",
+      "Stun RES Boost": "C",
+      "Knockdown Success Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 2,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "enzoya_item_accessories_top-right.png"
+    },
+    {
+     "slot": "bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 5798,
+     "power_base": 3026,
+     "power_bonus": 2772,
+     "item_type": "Common Bracelet",
+     "base_stats": {
+      "Spell ATK": "536",
+      "Spell DEF": "542"
+     },
+     "base_stats_num": {
+      "Spell ATK": 536,
+      "Spell DEF": 542
+     },
+     "additional": {
+      "CRIT": "12",
+      "Skill DMG Reduction": "0.7%",
+      "Stun RES Boost": "2.2%"
+     },
+     "additional_num": {
+      "CRIT": 12,
+      "Skill DMG Reduction": 0.7,
+      "Stun RES Boost": 2.2
+     },
+     "additional_rarity": {
+      "CRIT": "A",
+      "Skill DMG Reduction": "B",
+      "Stun RES Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 3,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.19
+     },
+     "crop": "enzoya_item_accessories_mid-left.png"
+    },
+    {
+     "slot": "medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": null,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 950,
+     "power_base": 700,
+     "power_bonus": 250,
+     "item_type": "Common Medallion",
+     "base_stats": {
+      "CRIT EVA": "173",
+      "Monster Accuracy Boost": "53"
+     },
+     "base_stats_num": {
+      "CRIT EVA": 173,
+      "Monster Accuracy Boost": 53
+     },
+     "additional": {
+      "Skill ATK DMG Boost": "0.7%"
+     },
+     "additional_num": {
+      "Skill ATK DMG Boost": 0.7
+     },
+     "additional_rarity": {
+      "Skill ATK DMG Boost": "B"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "idx": 4,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": true,
+      "waited_s": 0.16
+     },
+     "crop": "enzoya_item_accessories_mid-right.png"
+    },
+    {
+     "slot": "ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5293,
+     "power_base": 2958,
+     "power_bonus": 2335,
+     "item_type": "Common Ring",
+     "base_stats": {
+      "PHYS ATK": "599",
+      "Spell ATK": "599"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 599,
+      "Spell ATK": 599
+     },
+     "additional": {
+      "Boss ATK DMG Boost": "0.6%",
+      "Skill ATK DMG Boost": "0.7%",
+      "Silence RES Boost": "2.2%"
+     },
+     "additional_num": {
+      "Boss ATK DMG Boost": 0.6,
+      "Skill ATK DMG Boost": 0.7,
+      "Silence RES Boost": 2.2
+     },
+     "additional_rarity": {
+      "Boss ATK DMG Boost": "C",
+      "Skill ATK DMG Boost": "B",
+      "Silence RES Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 5,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 245,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "enzoya_item_accessories_bottom-left.png"
+    },
+    {
+     "slot": "charm",
+     "name": "Primal Charm",
+     "enhance": 3,
+     "grade": "Primal",
+     "bound": null,
+     "tier": null,
+     "power": 1018,
+     "power_base": 700,
+     "power_bonus": 318,
+     "item_type": "Common Charm",
+     "base_stats": {
+      "CRIT": "190",
+      "Monster EVA Boost": "58"
+     },
+     "base_stats_num": {
+      "CRIT": 190,
+      "Monster EVA Boost": 58
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.75,
+     "idx": 6,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "enzoya_item_accessories_bottom-right.png"
+    }
+   ],
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_seconds": 28.0,
+   "page_power": {
+    "armor": 29701,
+    "accessories": 20350
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "diff_scores": {
+     "Magic Stone": 0.06,
+     "Spirit": 0.33,
+     "Mystical Piece": 0.06,
+     "Magical Soul Orb": 0.11,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 7.36
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "train": {
+    "training": {
+     "Constitution": "Tier 17",
+     "Muscle STR M.": "Tier 12",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 10",
+     "Violet Mist Art": "Tier 5",
+     "Northern Profound Art": "Tier 5",
+     "Toad Stance": "Tier 9"
+    },
+    "solitude": "Tier 192(Limbo Realm Stage 4)",
+    "conquests": {
+     "Tower of Conquest": "Stage 17",
+     "Forge": "Stage 15",
+     "Mine": "Stage 15",
+     "Millennial Tree": "Stage 16",
+     "Training Sanctum": "Stage 16",
+     "Tower of Quintessence": "Stage 16",
+     "Tower of Victory": "Stage 16",
+     "Holy Shrine": "Stage 8",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Locked"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "183",
+     "secondary": "168",
+     "pvp": "165"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 2",
+     "Heavenly Worship": "Tier 1",
+     "One Earth": "Tier 2",
+     "United Protection": "Tier 1"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(29 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "19",
+     "Haryeon": "17",
+     "Yuwoon": "16",
+     "Gangrim": "11"
+    }
+   },
+   "divine_dragon_descent": {
+    "Pressure Points": "6 unlocked(29 stat(s))"
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 17,
+     "Muscle STR M.": 12,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 10,
+     "Violet Mist Art": 5,
+     "Northern Profound Art": 5,
+     "Toad Stance": 9
+    },
+    "solitude": {
+     "tier": 192,
+     "realm": "Limbo Realm",
+     "realm_stage": 4
+    },
+    "conquests": {
+     "Tower of Conquest": 17,
+     "Forge": 15,
+     "Mine": 15,
+     "Millennial Tree": 16,
+     "Training Sanctum": 16,
+     "Tower of Quintessence": 16,
+     "Tower of Victory": 16,
+     "Holy Shrine": 8,
+     "Portal": 10,
+     "Sanctuary of Hydra": null
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 183,
+     "secondary": 168,
+     "pvp": 165
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 2,
+     "Heavenly Worship": 1,
+     "One Earth": 2,
+     "United Protection": 1
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 29
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 19,
+     "Haryeon": 17,
+     "Yuwoon": 16,
+     "Gangrim": 11
+    }
+   },
+   "list_row": {
+    "rank": 8,
+    "name": "enzoya",
+    "clan": "Kaizen",
+    "power": 348953
+   },
+   "is_me": true,
+   "class": "Lancer",
+   "class_source": "weapon_type",
+   "scanned_at": "2026-12-16T06:59:57-08:00",
+   "started_at": "2026-12-16T06:59:57-08:00",
+   "resumed_at": null,
+   "read_at": "2026-12-16T07:04:11-08:00",
+   "profile_power": 330516,
+   "scan_seconds": 32.0,
+   "scan_id": "2026-12-16"
+  }
+ ],
+ "main_class": "Lancer",
+ "class_switch": null,
+ "possible_leveling_alt": false,
+ "gear_anomaly": {
+  "flag": false,
+  "reasons": []
+ },
+ "changes": [
+  {
+   "scan": "2026-12-13",
+   "scanned_at": "2026-12-13T10:19:11-08:00",
+   "changes": [
+    "Level 118 -> 120 (+2)",
+    "Power 293,394 -> 298,024 (+4,630)",
+    "conquests: Millennial Tree 14 -> 15 (+1)",
+    "conquests: Tower of Conquest 14 -> 15 (+1)",
+    "conquests: Tower of Quintessence 13 -> 14 (+1)",
+    "conquests: Training Sanctum 14 -> 15 (+1)",
+    "divine_chart: Hwayang 13 -> 14 (+1)",
+    "divine_chart: Yuwoon 11 -> 12 (+1)",
+    "solitude: realm_stage 9 -> 10 (+1)",
+    "solitude: tier 155 -> 164 (+9)",
+    "training: Muscle STR M. 11 -> 12 (+1)",
+    "training: Toad Stance 7 -> 9 (+2)"
+   ]
+  },
+  {
+   "scan": "2026-12-13",
+   "scanned_at": "2026-12-13T16:48:39-08:00",
+   "changes": [
+    "Level 120 -> 121 (+1)",
+    "Power 298,024 -> 310,161 (+12,137)",
+    "divine_chart: Haryeon 14 -> 15 (+1)",
+    "training: Constitution 15 -> 16 (+1)",
+    "Equip changed: Magic Stone",
+    "Equip changed: Spirit"
+   ]
+  },
+  {
+   "scan": "2026-12-15",
+   "scanned_at": "2026-12-15T08:20:03-08:00",
+   "changes": [
+    "Rank 10 -> 8",
+    "Level 121 -> 127 (+6)",
+    "Power 310,161 -> 322,682 (+12,521)",
+    "conquests: Tower of Victory 14 -> 15 (+1)",
+    "divine_chart: Gangrim 10 -> 11 (+1)",
+    "divine_chart: Haryeon 15 -> 16 (+1)",
+    "divine_chart: Hwayang 14 -> 18 (+4)",
+    "divine_chart: Yuwoon 12 -> 16 (+4)",
+    "potential: hunt 170 -> 177 (+7)",
+    "potential: pvp 159 -> 164 (+5)",
+    "potential: secondary 154 -> 162 (+8)",
+    "solitude: realm Profound Realm -> Limbo Realm",
+    "solitude: realm_stage 10 -> 4 (-6)",
+    "solitude: tier 164 -> 192 (+28)"
+   ]
+  },
+  {
+   "scan": "2026-12-16",
+   "scanned_at": "2026-12-16T06:59:57-08:00",
+   "changes": [
+    "Level 127 -> 128 (+1)",
+    "Power 322,682 -> 330,516 (+7,834)",
+    "conquests: Forge 14 -> 15 (+1)",
+    "conquests: Millennial Tree 15 -> 16 (+1)",
+    "conquests: Mine 13 -> 15 (+2)",
+    "conquests: Tower of Conquest 15 -> 17 (+2)",
+    "conquests: Tower of Quintessence 14 -> 16 (+2)",
+    "conquests: Tower of Victory 15 -> 16 (+1)",
+    "conquests: Training Sanctum 15 -> 16 (+1)",
+    "divine_chart: Haryeon 16 -> 17 (+1)",
+    "divine_chart: Hwayang 18 -> 19 (+1)",
+    "potential: hunt 177 -> 183 (+6)",
+    "potential: pvp 164 -> 165 (+1)",
+    "potential: secondary 162 -> 168 (+6)",
+    "training: Constitution 16 -> 17 (+1)",
+    "training: Nine Yang M. 9 -> 10 (+1)",
+    "training: Northern Profound Art 4 -> 5 (+1)"
+   ]
+  }
+ ],
+ "latest": {
+  "rank": 8,
+  "level": 128,
+  "power": 330516,
+  "class": "Lancer",
+  "clan": "Kaizen",
+  "scanned_at": "2026-12-16T06:59:57-08:00"
+ },
+ "is_me": true
+}

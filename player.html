@@ -69,6 +69,7 @@ function regions(r) {
   let d;
   try { d = await A.j('data/players/' + encodeURIComponent(slug || '') + '.json'); }
   catch (e) { out.innerHTML = '<div class="card empty"><b>Player not found</b>No data for "' + A.esc(slug) + '". <a href="index.html">Back to rankings</a></div>'; return; }
+  if (d && d.redirect) { location.replace('player.html?p=' + encodeURIComponent(d.redirect)); return; }
   document.title = A.nmText(d) + ' | AEGIS';
   const H = d.history || [], h = H[H.length - 1] || {};
   const cur = Object.assign({}, h, {main_class: d.main_class, class_switch: d.class_switch, possible_leveling_alt: d.possible_leveling_alt, gear_anomaly: d.gear_anomaly, is_me: d.is_me});

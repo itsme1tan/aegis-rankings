@@ -13,7 +13,7 @@
  "gear_anomaly": {
   "flag": true,
   "reasons": [
-   "equipment changed then reverted: Ancient Treasure, Spirit"
+   "equipment changed then reverted: Spirit"
   ]
  },
  "class_history": [
@@ -33,76 +33,76 @@
  "images": {
   "character": {
    "path": "img/kuys/character.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/kuys/equip.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/kuys/equip_set2.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/kuys/train.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/kuys/items/armor_top-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_top-right": {
     "path": "img/kuys/items/armor_top-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_mid-left": {
     "path": "img/kuys/items/armor_mid-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_mid-right": {
     "path": "img/kuys/items/armor_mid-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_bottom-left": {
     "path": "img/kuys/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_bottom-right": {
     "path": "img/kuys/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_top-left": {
     "path": "img/kuys/items/accessories_top-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_top-right": {
     "path": "img/kuys/items/accessories_top-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_mid-left": {
     "path": "img/kuys/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_mid-right": {
     "path": "img/kuys/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_bottom-left": {
     "path": "img/kuys/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_bottom-right": {
     "path": "img/kuys/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    }
   }
  },
@@ -1663,6 +1663,283 @@
    "list_power": 347802,
    "profile_power": 347802,
    "power": 347802,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Beyond Spacetime Bow",
+     "enhance": 7,
+     "power": 4257
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Spirit Suppression Martial Uniform Bottom",
+     "enhance": 7,
+     "power": 5343
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Ascending Dragon Quiver",
+     "enhance": 7,
+     "power": 1904
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Spirit Suppression Martial Uniform Gloves",
+     "enhance": 7,
+     "power": 3403
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Spirit Suppression Martial Uniform Top",
+     "enhance": 7,
+     "power": 4970
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Spirit Suppression Martial Uniform Shoes",
+     "enhance": 7,
+     "power": 3560
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 7,
+     "power": 6116
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2261
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "power": 6002
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": null,
+     "power": 1308
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "power": 5363
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": null,
+     "power": 1407
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "level": 137,
+   "class": "Arbalist",
+   "main_class": "Arbalist",
+   "class_switch": null,
+   "possible_leveling_alt": false,
+   "clan": "Vikings",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "5",
+    "Power Score": "9",
+    "Codex": "10",
+    "Clan": "1",
+    "Collection Catalog": "14"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 17",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 3",
+     "Northern Profound Art": "Tier 3",
+     "Toad Stance": "Tier 8"
+    },
+    "solitude": "Tier 278(God Realm Stage 4)",
+    "conquests": {
+     "Tower of Conquest": "Stage 18",
+     "Forge": "Stage 16",
+     "Mine": "Stage 16",
+     "Millennial Tree": "Stage 17",
+     "Training Sanctum": "Stage 16",
+     "Tower of Quintessence": "Stage 17",
+     "Tower of Victory": "Stage 17",
+     "Holy Shrine": "Stage 11",
+     "Portal": "Stage 13",
+     "Sanctuary of Hydra": "Stage 2"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "189",
+     "secondary": "173",
+     "pvp": "199"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 2",
+     "Heavenly Worship": "Tier 1",
+     "One Earth": "Tier 2",
+     "United Protection": "Tier 2"
+    },
+    "divine_chart": {
+     "Hwayang": "28",
+     "Haryeon": "17",
+     "Yuwoon": "12",
+     "Gangrim": "11"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(28 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 17,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 3,
+     "Northern Profound Art": 3,
+     "Toad Stance": 8
+    },
+    "solitude": {
+     "tier": 278,
+     "realm": "God Realm",
+     "realm_stage": 4
+    },
+    "conquests": {
+     "Tower of Conquest": 18,
+     "Forge": 16,
+     "Mine": 16,
+     "Millennial Tree": 17,
+     "Training Sanctum": 16,
+     "Tower of Quintessence": 17,
+     "Tower of Victory": 17,
+     "Holy Shrine": 11,
+     "Portal": 13,
+     "Sanctuary of Hydra": 2
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 189,
+     "secondary": 173,
+     "pvp": 199
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 2,
+     "Heavenly Worship": 1,
+     "One Earth": 2,
+     "United Protection": 2
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 28
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 28,
+     "Haryeon": 17,
+     "Yuwoon": 12,
+     "Gangrim": 11
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.18,
+     "Spirit": 0.1,
+     "Mystical Piece": 0.33,
+     "Magical Soul Orb": 0.23,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 4.71
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": true,
+    "reasons": [
+     "equipment changed then reverted: Spirit"
+    ]
+   },
+   "is_me": false,
+   "best_power": 365219,
+   "best_power_at": "2026-12-12T13:36:43-08:00",
+   "last_seen_rank": 9,
+   "last_seen_rank_date": "2026-12-16",
+   "page_power": {
+    "armor": 23437,
+    "accessories": 22457
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 6
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-16 07:04",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-16_0659",
+   "scanned_at": "2026-12-16T07:17:18-08:00",
+   "read_at": "2026-12-16T07:04:43-08:00",
+   "list_power": 347802,
+   "profile_power": 349122,
+   "power": 349122,
    "items": [
     {
      "slot": "weapon",
@@ -1670,7 +1947,7 @@
      "enhance": 7,
      "grade": "Epic",
      "bound": true,
-     "tier": "IV",
+     "tier": null,
      "power": 4257,
      "power_base": 2213,
      "power_bonus": 2044,
@@ -1714,7 +1991,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/kuys_item_armor_top-left.png"
     },
@@ -1773,7 +2050,7 @@
       "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/kuys_item_armor_top-right.png"
     },
@@ -1827,7 +2104,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/kuys_item_armor_mid-left.png"
     },
@@ -1883,7 +2160,7 @@
      "page_name": "armor",
      "pos": "mid-right",
      "read_quality": {
-      "bright": 246,
+      "bright": 249,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
@@ -1916,23 +2193,23 @@
      "additional": {
       "CRIT DMG Reduction": "1.2%",
       "Bash DMG Reduction": "1.6%",
+      "Monster DMG Reduction": "0.5%",
       "Stun RES Boost": "2.2%",
-      "Debilitation Success Boost": "10.4%",
-      "Monster DMG Reduction": "0.5%"
+      "Debilitation Success Boost": "10.4%"
      },
      "additional_num": {
       "CRIT DMG Reduction": 1.2,
       "Bash DMG Reduction": 1.6,
+      "Monster DMG Reduction": 0.5,
       "Stun RES Boost": 2.2,
-      "Debilitation Success Boost": 10.4,
-      "Monster DMG Reduction": 0.5
+      "Debilitation Success Boost": 10.4
      },
      "additional_rarity": {
       "CRIT DMG Reduction": "C",
       "Bash DMG Reduction": "C",
+      "Monster DMG Reduction": "C",
       "Stun RES Boost": "B",
-      "Debilitation Success Boost": "S",
-      "Monster DMG Reduction": "C"
+      "Debilitation Success Boost": "S"
      },
      "primal_force_header": false,
      "more_below": false,
@@ -1945,7 +2222,7 @@
       "bright": 248,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/kuys_item_armor_bottom-left.png"
     },
@@ -1998,10 +2275,10 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 246,
+      "bright": 243,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.18
      },
      "crop": "items/kuys_item_armor_bottom-right.png"
     },
@@ -2059,7 +2336,7 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 255,
+      "bright": 249,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
@@ -2071,8 +2348,8 @@
      "name": "Spacetime Earrings",
      "enhance": 7,
      "grade": "Epic",
-     "bound": true,
-     "tier": "IV",
+     "bound": null,
+     "tier": null,
      "power": 2261,
      "power_base": 1058,
      "power_bonus": 1203,
@@ -2171,7 +2448,6 @@
      "primal_force_header": false,
      "more_below": false,
      "power_conf": 0.8,
-     "grade_source": "title_color",
      "idx": 3,
      "page": 2,
      "page_name": "accessories",
@@ -2180,7 +2456,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/kuys_item_accessories_mid-left.png"
     },
@@ -2291,7 +2567,7 @@
      "page_name": "accessories",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 246,
+      "bright": 248,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
@@ -2825,6 +3101,48 @@
      "better": true
     }
    ]
+  },
+  {
+   "from_scan": "2026-12-15_0820",
+   "to_scan": "2026-12-16_0659",
+   "scanned_at": "2026-12-16T07:17:18-08:00",
+   "changes": [
+    {
+     "stat": "Power (profile)",
+     "from": 347802,
+     "to": 349122,
+     "delta": 1320,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Haryeon",
+     "from": 16,
+     "to": 17,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Hwayang",
+     "from": 26,
+     "to": 28,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Potential: pvp",
+     "from": 195,
+     "to": 199,
+     "delta": 4,
+     "better": true
+    },
+    {
+     "stat": "Potential: secondary",
+     "from": 172,
+     "to": 173,
+     "delta": 1,
+     "better": true
+    }
+   ]
   }
  ],
  "scanner_changes": [
@@ -2866,6 +3184,18 @@
     "solitude: tier 276 -> 278 (+2)",
     "training: Constitution 16 -> 17 (+1)",
     "Equip changed: Ancient Treasure",
+    "Equip changed: Spirit"
+   ]
+  },
+  {
+   "scan": "2026-12-16",
+   "scanned_at": "2026-12-16T06:59:57-08:00",
+   "changes": [
+    "Power 347,802 -> 349,122 (+1,320)",
+    "divine_chart: Haryeon 16 -> 17 (+1)",
+    "divine_chart: Hwayang 26 -> 28 (+2)",
+    "potential: pvp 195 -> 199 (+4)",
+    "potential: secondary 172 -> 173 (+1)",
     "Equip changed: Spirit"
    ]
   }

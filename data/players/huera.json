@@ -7,9 +7,9 @@
  "is_me": false,
  "best_power": 300572,
  "best_power_at": "2026-12-15T08:30:02-08:00",
- "main_class": null,
+ "main_class": "Taoist",
  "class_switch": null,
- "possible_leveling_alt": null,
+ "possible_leveling_alt": false,
  "gear_anomaly": {
   "flag": false,
   "reasons": []
@@ -23,76 +23,76 @@
  "images": {
   "character": {
    "path": "img/huera/character.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/huera/equip.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/huera/equip_set2.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/huera/train.webp",
-   "scan_id": "2026-12-15_0820",
+   "scan_id": "2026-12-16_0659",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/huera/items/armor_top-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_top-right": {
     "path": "img/huera/items/armor_top-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_mid-left": {
     "path": "img/huera/items/armor_mid-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_mid-right": {
     "path": "img/huera/items/armor_mid-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_bottom-left": {
     "path": "img/huera/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "armor_bottom-right": {
     "path": "img/huera/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_top-left": {
     "path": "img/huera/items/accessories_top-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_top-right": {
     "path": "img/huera/items/accessories_top-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_mid-left": {
     "path": "img/huera/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_mid-right": {
     "path": "img/huera/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_bottom-left": {
     "path": "img/huera/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    },
    "accessories_bottom-right": {
     "path": "img/huera/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-15_0820"
+    "scan_id": "2026-12-16_0659"
    }
   }
  },
@@ -284,6 +284,281 @@
    "list_power": 300325,
    "profile_power": 300572,
    "power": 300572,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Harmony Dragon Sword",
+     "enhance": 7,
+     "power": 9910
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Transcender's Outfit",
+     "enhance": 6,
+     "power": 6391
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Tathagata's Fly -Whisk",
+     "enhance": 7,
+     "power": 3342
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Heavenly Horse Gloves",
+     "enhance": 7,
+     "power": 3435
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Heavenly Horse Robe",
+     "enhance": 7,
+     "power": 4877
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Transcender's Boots",
+     "enhance": 5,
+     "power": 4094
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "power": 5730
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2187
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Chakravarti Bracelet",
+     "enhance": 8,
+     "power": 6354
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Yin-Yang Medallion",
+     "enhance": 5,
+     "power": 706
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Chakravarti Ring",
+     "enhance": 8,
+     "power": 4692
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Roar Charm",
+     "enhance": null,
+     "power": 1197
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "level": 113,
+   "class": "Taoist",
+   "main_class": "Taoist",
+   "class_switch": null,
+   "possible_leveling_alt": false,
+   "clan": "Vikings",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "57",
+    "Power Score": "20",
+    "Codex": "17",
+    "Clan": "1",
+    "Collection Catalog": "37"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 15",
+     "Muscle STR M.": "Tier 12",
+     "Nine Yin M.": "Tier 12",
+     "Nine Yang M.": "Tier 12",
+     "Violet Mist Art": "Tier 4",
+     "Northern Profound Art": "Tier 4",
+     "Toad Stance": "Tier 5"
+    },
+    "solitude": "Tier 156(Profound Realm Stage 9)",
+    "conquests": {
+     "Tower of Conquest": "Stage 14",
+     "Forge": "Stage 13",
+     "Mine": "Stage 14",
+     "Millennial Tree": "Stage 13",
+     "Training Sanctum": "Stage 13",
+     "Tower of Quintessence": "Stage 13",
+     "Tower of Victory": "Stage 14",
+     "Holy Shrine": "Stage 11",
+     "Portal": "Stage 13",
+     "Sanctuary of Hydra": "Stage 2"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "165",
+     "secondary": "118",
+     "pvp": "122"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Locked",
+     "Heavenly Worship": "Locked",
+     "One Earth": "Locked",
+     "United Protection": "Locked"
+    },
+    "divine_chart": {
+     "Hwayang": null,
+     "Haryeon": null,
+     "Yuwoon": null,
+     "Gangrim": "4"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(12 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 15,
+     "Muscle STR M.": 12,
+     "Nine Yin M.": 12,
+     "Nine Yang M.": 12,
+     "Violet Mist Art": 4,
+     "Northern Profound Art": 4,
+     "Toad Stance": 5
+    },
+    "solitude": {
+     "tier": 156,
+     "realm": "Profound Realm",
+     "realm_stage": 9
+    },
+    "conquests": {
+     "Tower of Conquest": 14,
+     "Forge": 13,
+     "Mine": 14,
+     "Millennial Tree": 13,
+     "Training Sanctum": 13,
+     "Tower of Quintessence": 13,
+     "Tower of Victory": 14,
+     "Holy Shrine": 11,
+     "Portal": 13,
+     "Sanctuary of Hydra": 2
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 165,
+     "secondary": 118,
+     "pvp": 122
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": null,
+     "Heavenly Worship": null,
+     "One Earth": null,
+     "United Protection": null
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 12
+     }
+    },
+    "divine_chart": {
+     "Hwayang": null,
+     "Haryeon": null,
+     "Yuwoon": null,
+     "Gangrim": 4
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.01,
+     "Spirit": 0.01,
+     "Mystical Piece": 0.01,
+     "Magical Soul Orb": 0.04,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 3.58
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 300572,
+   "best_power_at": "2026-12-15T08:30:02-08:00",
+   "last_seen_rank": 20,
+   "last_seen_rank_date": "2026-12-16",
+   "page_power": {
+    "armor": 32049,
+    "accessories": 20866
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-16 07:16",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-16_0659",
+   "scanned_at": "2026-12-16T07:17:18-08:00",
+   "read_at": "2026-12-16T07:16:05-08:00",
+   "list_power": 300325,
+   "profile_power": 299977,
+   "power": 299977,
    "items": [
     {
      "slot": "weapon",
@@ -339,7 +614,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.17
      },
      "crop": "items/huera_item_armor_top-left.png"
     },
@@ -396,7 +671,7 @@
      "page_name": "armor",
      "pos": "top-right",
      "read_quality": {
-      "bright": 242,
+      "bright": 244,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -405,7 +680,7 @@
     },
     {
      "slot": "secondary_weapon",
-     "name": "Tathagata's Fly -Whisk",
+     "name": "Tathagata's Fly-Whisk",
      "enhance": 7,
      "grade": "Epic",
      "bound": null,
@@ -456,7 +731,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/huera_item_armor_mid-left.png"
     },
@@ -571,7 +846,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.18
      },
      "crop": "items/huera_item_armor_bottom-left.png"
     },
@@ -629,10 +904,10 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 245,
+      "bright": 244,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.19
      },
      "crop": "items/huera_item_armor_bottom-right.png"
     },
@@ -696,10 +971,10 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 252,
+      "bright": 251,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/huera_item_accessories_top-left.png"
     },
@@ -708,8 +983,8 @@
      "name": "Spacetime Earrings",
      "enhance": 7,
      "grade": "Epic",
-     "bound": true,
-     "tier": "IV",
+     "bound": null,
+     "tier": null,
      "power": 2187,
      "power_base": 1058,
      "power_bonus": 1129,
@@ -761,7 +1036,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.18
+      "waited_s": 0.17
      },
      "crop": "items/huera_item_accessories_top-right.png"
     },
@@ -815,7 +1090,6 @@
       }
      ],
      "power_conf": 0.8,
-     "grade_source": "title_color",
      "idx": 3,
      "page": 2,
      "page_name": "accessories",
@@ -833,8 +1107,8 @@
      "name": "Yin-Yang Medallion",
      "enhance": 5,
      "grade": "Rare",
-     "bound": true,
-     "tier": "IV",
+     "bound": null,
+     "tier": null,
      "power": 706,
      "power_base": 415,
      "power_bonus": 291,
@@ -872,12 +1146,13 @@
        "value": "5"
       }
      ],
+     "grade_source": "title_color",
      "idx": 4,
      "page": 2,
      "page_name": "accessories",
      "pos": "mid-right",
      "read_quality": {
-      "bright": 249,
+      "bright": 246,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
@@ -889,8 +1164,8 @@
      "name": "Chakravarti Ring",
      "enhance": 8,
      "grade": "Epic",
-     "bound": true,
-     "tier": "IV",
+     "bound": null,
+     "tier": null,
      "power": 4692,
      "power_base": 2224,
      "power_bonus": 2468,
@@ -1035,7 +1310,7 @@
     {
      "set": "armor",
      "slot": "Secondary Weapon",
-     "name": "Tathagata's Fly -Whisk",
+     "name": "Tathagata's Fly-Whisk",
      "enhance": 7,
      "power": 3342
     },
@@ -1105,6 +1380,37 @@
    ]
   }
  ],
- "changes": [],
- "scanner_changes": []
+ "changes": [
+  {
+   "from_scan": "2026-12-15_0820",
+   "to_scan": "2026-12-16_0659",
+   "scanned_at": "2026-12-16T07:17:18-08:00",
+   "changes": [
+    {
+     "stat": "Power (profile)",
+     "from": 300572,
+     "to": 299977,
+     "delta": -595,
+     "better": false
+    },
+    {
+     "stat": "Gear Secondary Weapon",
+     "from": "Tathagata's Fly -Whisk",
+     "to": "Tathagata's Fly-Whisk",
+     "delta": null,
+     "better": null
+    }
+   ]
+  }
+ ],
+ "scanner_changes": [
+  {
+   "scan": "2026-12-16",
+   "scanned_at": "2026-12-16T06:59:57-08:00",
+   "changes": [
+    "Power 300,572 -> 299,977 (-595)",
+    "Equip changed: Spirit"
+   ]
+  }
+ ]
 }

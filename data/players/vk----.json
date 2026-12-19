@@ -5,8 +5,8 @@
   "VK・ 鬼影"
  ],
  "is_me": false,
- "best_power": 322953,
- "best_power_at": "2026-12-16T07:13:46-08:00",
+ "best_power": 341920,
+ "best_power_at": "2026-12-19T00:46:21-08:00",
  "main_class": "Arbalist",
  "class_switch": null,
  "possible_leveling_alt": false,
@@ -23,76 +23,76 @@
  "images": {
   "character": {
    "path": "img/vk----/character.webp",
-   "scan_id": "2026-12-16_0659",
+   "scan_id": "2026-12-19_0038",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/vk----/equip.webp",
-   "scan_id": "2026-12-16_0659",
+   "scan_id": "2026-12-19_0038",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/vk----/equip_set2.webp",
-   "scan_id": "2026-12-16_0659",
+   "scan_id": "2026-12-19_0038",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/vk----/train.webp",
-   "scan_id": "2026-12-16_0659",
+   "scan_id": "2026-12-19_0038",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/vk----/items/armor_top-left.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "armor_top-right": {
     "path": "img/vk----/items/armor_top-right.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "armor_mid-left": {
     "path": "img/vk----/items/armor_mid-left.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "armor_mid-right": {
     "path": "img/vk----/items/armor_mid-right.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "armor_bottom-left": {
     "path": "img/vk----/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "armor_bottom-right": {
     "path": "img/vk----/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "accessories_top-left": {
     "path": "img/vk----/items/accessories_top-left.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "accessories_top-right": {
     "path": "img/vk----/items/accessories_top-right.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "accessories_mid-left": {
     "path": "img/vk----/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "accessories_mid-right": {
     "path": "img/vk----/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "accessories_bottom-left": {
     "path": "img/vk----/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "accessories_bottom-right": {
     "path": "img/vk----/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    }
   }
  },
@@ -1371,6 +1371,280 @@
    "list_power": 322616,
    "profile_power": 322953,
    "power": 322953,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Demonic Dragon Horn BOW",
+     "enhance": 6,
+     "power": 5522
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Spirit Suppression Martial Uniform Bottom",
+     "enhance": 8,
+     "power": 5815
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Ascending Dragon Quiver",
+     "enhance": 8,
+     "power": 2075
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Spirit Suppression Martial Uniform Gloves",
+     "enhance": 8,
+     "power": 3581
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Heavenly Connection Martial Uniform Top",
+     "enhance": 6,
+     "power": 6742
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Spirit Suppression Martial Uniform Shoes",
+     "enhance": 8,
+     "power": 3893
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "power": 5761
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Chakravarti Earrings",
+     "enhance": 7,
+     "power": 1986
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "power": 5831
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": null,
+     "power": 1265
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "power": 5238
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": null,
+     "power": 1273
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "level": 130,
+   "class": "Arbalist",
+   "main_class": "Arbalist",
+   "class_switch": null,
+   "possible_leveling_alt": false,
+   "clan": "Vikings",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "20",
+    "Power Score": "13",
+    "Codex": "15",
+    "Clan": "1",
+    "Collection Catalog": "8"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 15",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 12",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Locked",
+     "Northern Profound Art": "Locked",
+     "Toad Stance": "Tier 7"
+    },
+    "solitude": "Tier 233(Limbo Realm Stage 9)",
+    "conquests": {
+     "Tower of Conquest": "Stage 16",
+     "Forge": "Stage 15",
+     "Mine": "Stage 15",
+     "Millennial Tree": "Stage 15",
+     "Training Sanctum": "Stage 15",
+     "Tower of Quintessence": "Stage 15",
+     "Tower of Victory": "Stage 15",
+     "Holy Shrine": "Stage 11",
+     "Portal": "Stage 12",
+     "Sanctuary of Hydra": "Stage 1"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 2",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "164",
+     "secondary": "78",
+     "pvp": "125"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 2",
+     "Heavenly Worship": "Tier 2",
+     "One Earth": "Tier 2",
+     "United Protection": "Tier 2"
+    },
+    "divine_chart": {
+     "Hwayang": "11",
+     "Haryeon": "6",
+     "Yuwoon": "6",
+     "Gangrim": "9"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(25 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 15,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 12,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": null,
+     "Northern Profound Art": null,
+     "Toad Stance": 7
+    },
+    "solitude": {
+     "tier": 233,
+     "realm": "Limbo Realm",
+     "realm_stage": 9
+    },
+    "conquests": {
+     "Tower of Conquest": 16,
+     "Forge": 15,
+     "Mine": 15,
+     "Millennial Tree": 15,
+     "Training Sanctum": 15,
+     "Tower of Quintessence": 15,
+     "Tower of Victory": 15,
+     "Holy Shrine": 11,
+     "Portal": 12,
+     "Sanctuary of Hydra": 1
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 2,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 164,
+     "secondary": 78,
+     "pvp": 125
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 2,
+     "Heavenly Worship": 2,
+     "One Earth": 2,
+     "United Protection": 2
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 25
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 11,
+     "Haryeon": 6,
+     "Yuwoon": 6,
+     "Gangrim": 9
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.04,
+     "Spirit": 0.81,
+     "Magical Soul Orb": 0.13,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 3.17
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 341920,
+   "best_power_at": "2026-12-19T00:46:21-08:00",
+   "last_seen_rank": 13,
+   "last_seen_rank_date": "2026-12-19",
+   "page_power": {
+    "armor": 27628,
+    "accessories": 21354
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 6
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-19 00:46",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-19_0038",
+   "scanned_at": "2026-12-19T00:55:17-08:00",
+   "read_at": "2026-12-19T00:46:21-08:00",
+   "list_power": 353186,
+   "profile_power": 341920,
+   "power": 341920,
    "items": [
     {
      "slot": "weapon",
@@ -1418,10 +1692,10 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 249,
+      "bright": 252,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.19
      },
      "crop": "items/vk----_item_armor_top-left.png"
     },
@@ -1474,10 +1748,10 @@
      "page_name": "armor",
      "pos": "top-right",
      "read_quality": {
-      "bright": 245,
+      "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
      "crop": "items/vk----_item_armor_top-right.png"
     },
@@ -1531,7 +1805,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
      "crop": "items/vk----_item_armor_mid-left.png"
     },
@@ -1587,7 +1861,7 @@
       "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.2
      },
      "crop": "items/vk----_item_armor_mid-right.png"
     },
@@ -1642,10 +1916,10 @@
      "page_name": "armor",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 245,
+      "bright": 248,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.18
      },
      "crop": "items/vk----_item_armor_bottom-left.png"
     },
@@ -1698,10 +1972,10 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 246,
+      "bright": 237,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
      "crop": "items/vk----_item_armor_bottom-right.png"
     },
@@ -1758,10 +2032,10 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 254,
+      "bright": 247,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
      "crop": "items/vk----_item_accessories_top-left.png"
     },
@@ -1817,7 +2091,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.21
      },
      "crop": "items/vk----_item_accessories_top-right.png"
     },
@@ -1869,7 +2143,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
      "crop": "items/vk----_item_accessories_mid-left.png"
     },
@@ -1925,7 +2199,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.19
+      "waited_s": 0.22
      },
      "crop": "items/vk----_item_accessories_mid-right.png"
     },
@@ -1980,10 +2254,10 @@
      "page_name": "accessories",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 248,
+      "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.2
      },
      "crop": "items/vk----_item_accessories_bottom-left.png"
     },
@@ -2036,7 +2310,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.16
+      "waited_s": 0.2
      },
      "crop": "items/vk----_item_accessories_bottom-right.png"
     }
@@ -2522,6 +2796,132 @@
      "better": true
     }
    ]
+  },
+  {
+   "from_scan": "2026-12-16_0659",
+   "to_scan": "2026-12-19_0038",
+   "scanned_at": "2026-12-19T00:55:17-08:00",
+   "changes": [
+    {
+     "stat": "In-game rank",
+     "from": 16,
+     "to": 13,
+     "delta": -3,
+     "better": true
+    },
+    {
+     "stat": "Best power",
+     "from": 322953,
+     "to": 341920,
+     "delta": 18967,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 126,
+     "to": 130,
+     "delta": 4,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 322616,
+     "to": 353186,
+     "delta": 30570,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 322953,
+     "to": 341920,
+     "delta": 18967,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Tower of Conquest",
+     "from": 15,
+     "to": 16,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Tower of Quintessence",
+     "from": 14,
+     "to": 15,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Tower of Victory",
+     "from": 14,
+     "to": 15,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Cosmic Harmony: Heavenly Worship",
+     "from": 1,
+     "to": 2,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Gangrim",
+     "from": 4,
+     "to": 9,
+     "delta": 5,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Haryeon",
+     "from": 5,
+     "to": 6,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Hwayang",
+     "from": 9,
+     "to": 11,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Yuwoon",
+     "from": 5,
+     "to": 6,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Potential: hunt",
+     "from": 163,
+     "to": 164,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Potential: secondary",
+     "from": 77,
+     "to": 78,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Solitude: realm_stage",
+     "from": 4,
+     "to": 9,
+     "delta": 5,
+     "better": true
+    },
+    {
+     "stat": "Solitude: tier",
+     "from": 192,
+     "to": 233,
+     "delta": 41,
+     "better": true
+    }
+   ]
   }
  ],
  "scanner_changes": [
@@ -2569,6 +2969,28 @@
     "mystique: Vermilion Bird Mystique 1 -> 2 (+1)",
     "solitude: realm_stage 2 -> 4 (+2)",
     "solitude: tier 176 -> 192 (+16)"
+   ]
+  },
+  {
+   "scan": "2026-12-19",
+   "scanned_at": "2026-12-19T00:38:19-08:00",
+   "changes": [
+    "Rank 16 -> 13",
+    "Level 126 -> 130 (+4)",
+    "Power 322,953 -> 341,920 (+18,967)",
+    "conquests: Tower of Conquest 15 -> 16 (+1)",
+    "conquests: Tower of Quintessence 14 -> 15 (+1)",
+    "conquests: Tower of Victory 14 -> 15 (+1)",
+    "cosmic_harmony: Heavenly Worship 1 -> 2 (+1)",
+    "divine_chart: Gangrim 4 -> 9 (+5)",
+    "divine_chart: Haryeon 5 -> 6 (+1)",
+    "divine_chart: Hwayang 9 -> 11 (+2)",
+    "divine_chart: Yuwoon 5 -> 6 (+1)",
+    "potential: hunt 163 -> 164 (+1)",
+    "potential: secondary 77 -> 78 (+1)",
+    "solitude: realm_stage 4 -> 9 (+5)",
+    "solitude: tier 192 -> 233 (+41)",
+    "Equip changed: Spirit"
    ]
   }
  ]

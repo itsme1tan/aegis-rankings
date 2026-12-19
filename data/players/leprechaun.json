@@ -11,10 +11,8 @@
  "class_switch": null,
  "possible_leveling_alt": false,
  "gear_anomaly": {
-  "flag": true,
-  "reasons": [
-   "power jumped +12.4% (334,862 -> 376,265) since 2026-12-15T08:20:03-08:00"
-  ]
+  "flag": false,
+  "reasons": []
  },
  "class_history": [
   {
@@ -25,76 +23,76 @@
  "images": {
   "character": {
    "path": "img/leprechaun/character.webp",
-   "scan_id": "2026-12-16_0659",
+   "scan_id": "2026-12-19_0038",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/leprechaun/equip.webp",
-   "scan_id": "2026-12-16_0659",
+   "scan_id": "2026-12-19_0038",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/leprechaun/equip_set2.webp",
-   "scan_id": "2026-12-16_0659",
+   "scan_id": "2026-12-19_0038",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/leprechaun/train.webp",
-   "scan_id": "2026-12-16_0659",
+   "scan_id": "2026-12-19_0038",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/leprechaun/items/armor_top-left.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "armor_top-right": {
     "path": "img/leprechaun/items/armor_top-right.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "armor_mid-left": {
     "path": "img/leprechaun/items/armor_mid-left.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "armor_mid-right": {
     "path": "img/leprechaun/items/armor_mid-right.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "armor_bottom-left": {
     "path": "img/leprechaun/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "armor_bottom-right": {
     "path": "img/leprechaun/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "accessories_top-left": {
     "path": "img/leprechaun/items/accessories_top-left.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "accessories_top-right": {
     "path": "img/leprechaun/items/accessories_top-right.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "accessories_mid-left": {
     "path": "img/leprechaun/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "accessories_mid-right": {
     "path": "img/leprechaun/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "accessories_bottom-left": {
     "path": "img/leprechaun/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    },
    "accessories_bottom-right": {
     "path": "img/leprechaun/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-16_0659"
+    "scan_id": "2026-12-19_0038"
    }
   }
  },
@@ -1657,6 +1655,280 @@
    "list_power": 343418,
    "profile_power": 376265,
    "power": 376265,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Dragon Frenzy Halberd",
+     "enhance": 7,
+     "power": 10373
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "True Demon Combat Uniform",
+     "enhance": 8,
+     "power": 5772
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Heavenly Thunder Hand Polearm",
+     "enhance": 7,
+     "power": 3222
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "True Demon Combat Gloves",
+     "enhance": 8,
+     "power": 3631
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "All Creation Combat Uniform",
+     "enhance": 6,
+     "power": 7391
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "True Demon Combat Boots",
+     "enhance": 7,
+     "power": 3606
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 7,
+     "power": 6308
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2084
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 8,
+     "power": 6258
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": null,
+     "power": 1296
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "power": 5246
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Roar Charm",
+     "enhance": 6,
+     "power": 1412
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "level": 132,
+   "class": "Lancer",
+   "main_class": "Lancer",
+   "class_switch": null,
+   "possible_leveling_alt": false,
+   "clan": "Vikings",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "17",
+    "Power Score": "8",
+    "Codex": "5",
+    "Clan": "1",
+    "Collection Catalog": "26"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 19",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 6",
+     "Northern Profound Art": "Tier 7",
+     "Toad Stance": "Tier 9"
+    },
+    "solitude": "Tier 210(Limbo Realm Stage 6)",
+    "conquests": {
+     "Tower of Conquest": "Stage 17",
+     "Forge": "Stage 15",
+     "Mine": "Stage 16",
+     "Millennial Tree": "Stage 16",
+     "Training Sanctum": "Stage 17",
+     "Tower of Quintessence": "Stage 16",
+     "Tower of Victory": "Stage 16",
+     "Holy Shrine": "Stage 11",
+     "Portal": "Stage 12",
+     "Sanctuary of Hydra": "Stage 1"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "213",
+     "secondary": "182",
+     "pvp": "181"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 2",
+     "Heavenly Worship": "Tier 1",
+     "One Earth": "Tier 2",
+     "United Protection": "Tier 1"
+    },
+    "divine_chart": {
+     "Hwayang": "18",
+     "Haryeon": "6",
+     "Yuwoon": "8",
+     "Gangrim": null
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "5 unlocked(19 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 19,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 6,
+     "Northern Profound Art": 7,
+     "Toad Stance": 9
+    },
+    "solitude": {
+     "tier": 210,
+     "realm": "Limbo Realm",
+     "realm_stage": 6
+    },
+    "conquests": {
+     "Tower of Conquest": 17,
+     "Forge": 15,
+     "Mine": 16,
+     "Millennial Tree": 16,
+     "Training Sanctum": 17,
+     "Tower of Quintessence": 16,
+     "Tower of Victory": 16,
+     "Holy Shrine": 11,
+     "Portal": 12,
+     "Sanctuary of Hydra": 1
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 213,
+     "secondary": 182,
+     "pvp": 181
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 2,
+     "Heavenly Worship": 1,
+     "One Earth": 2,
+     "United Protection": 1
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 5,
+      "stats": 19
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 18,
+     "Haryeon": 6,
+     "Yuwoon": 8,
+     "Gangrim": null
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.07,
+     "Spirit": 0.44,
+     "Magical Soul Orb": 0.15,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 3.76
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 376265,
+   "best_power_at": "2026-12-16T07:05:15-08:00",
+   "last_seen_rank": 8,
+   "last_seen_rank_date": "2026-12-19",
+   "page_power": {
+    "armor": 33995,
+    "accessories": 22604
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 6
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-19 00:43",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-19_0038",
+   "scanned_at": "2026-12-19T00:55:17-08:00",
+   "read_at": "2026-12-19T00:43:12-08:00",
+   "list_power": 378756,
+   "profile_power": 358393,
+   "power": 358393,
    "items": [
     {
      "slot": "weapon",
@@ -1712,10 +1984,10 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 252,
+      "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.22
      },
      "crop": "items/leprechaun_item_armor_top-left.png"
     },
@@ -1768,10 +2040,10 @@
      "page_name": "armor",
      "pos": "top-right",
      "read_quality": {
-      "bright": 249,
+      "bright": 248,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.2
      },
      "crop": "items/leprechaun_item_armor_top-right.png"
     },
@@ -1827,7 +2099,7 @@
       "bright": 254,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.19
      },
      "crop": "items/leprechaun_item_armor_mid-left.png"
     },
@@ -1883,7 +2155,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.2
      },
      "crop": "items/leprechaun_item_armor_mid-right.png"
     },
@@ -1941,10 +2213,10 @@
      "page_name": "armor",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 241,
+      "bright": 239,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.19
      },
      "crop": "items/leprechaun_item_armor_bottom-left.png"
     },
@@ -1997,10 +2269,10 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 255,
+      "bright": 254,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.2
      },
      "crop": "items/leprechaun_item_armor_bottom-right.png"
     },
@@ -2058,10 +2330,10 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 253,
+      "bright": 249,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.2
      },
      "crop": "items/leprechaun_item_accessories_top-left.png"
     },
@@ -2117,7 +2389,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.19
      },
      "crop": "items/leprechaun_item_accessories_top-right.png"
     },
@@ -2173,7 +2445,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.17
      },
      "crop": "items/leprechaun_item_accessories_mid-left.png"
     },
@@ -2229,7 +2501,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
      "crop": "items/leprechaun_item_accessories_mid-right.png"
     },
@@ -2284,10 +2556,10 @@
      "page_name": "accessories",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 244,
+      "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
      "crop": "items/leprechaun_item_accessories_bottom-left.png"
     },
@@ -2347,7 +2619,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
      "crop": "items/leprechaun_item_accessories_bottom-right.png"
     }
@@ -2784,6 +3056,97 @@
      "better": true
     }
    ]
+  },
+  {
+   "from_scan": "2026-12-16_0659",
+   "to_scan": "2026-12-19_0038",
+   "scanned_at": "2026-12-19T00:55:17-08:00",
+   "changes": [
+    {
+     "stat": "In-game rank",
+     "from": 10,
+     "to": 8,
+     "delta": -2,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 130,
+     "to": 132,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 343418,
+     "to": 378756,
+     "delta": 35338,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 376265,
+     "to": 358393,
+     "delta": -17872,
+     "better": false
+    },
+    {
+     "stat": "Conquests: Mine",
+     "from": 15,
+     "to": 16,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Hwayang",
+     "from": 16,
+     "to": 18,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Divine Dragon Descent: pressure_points: unlocked",
+     "from": 4,
+     "to": 5,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Potential: pvp",
+     "from": 179,
+     "to": 181,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Solitude: realm_stage",
+     "from": 5,
+     "to": 6,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Solitude: tier",
+     "from": 202,
+     "to": 210,
+     "delta": 8,
+     "better": true
+    },
+    {
+     "stat": "Training: Toad Stance",
+     "from": 7,
+     "to": 9,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Training: Violet Mist Art",
+     "from": 5,
+     "to": 6,
+     "delta": 1,
+     "better": true
+    }
+   ]
   }
  ],
  "scanner_changes": [
@@ -2830,6 +3193,25 @@
     "training: Northern Profound Art 5 -> 7 (+2)",
     "training: Toad Stance 6 -> 7 (+1)",
     "training: Violet Mist Art 3 -> 5 (+2)",
+    "Equip changed: Spirit"
+   ]
+  },
+  {
+   "scan": "2026-12-19",
+   "scanned_at": "2026-12-19T00:38:19-08:00",
+   "changes": [
+    "Rank 10 -> 8",
+    "Level 130 -> 132 (+2)",
+    "Power 376,265 -> 358,393 (-17,872)",
+    "conquests: Mine 15 -> 16 (+1)",
+    "divine_chart: Hwayang 16 -> 18 (+2)",
+    "divine_dragon_descent: pressure_points.unlocked 4 -> 5 (+1)",
+    "potential: pvp 179 -> 181 (+2)",
+    "solitude: realm_stage 5 -> 6 (+1)",
+    "solitude: tier 202 -> 210 (+8)",
+    "training: Toad Stance 7 -> 9 (+2)",
+    "training: Violet Mist Art 5 -> 6 (+1)",
+    "Equip changed: Magic Stone",
     "Equip changed: Spirit"
    ]
   }

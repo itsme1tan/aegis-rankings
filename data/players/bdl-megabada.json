@@ -1,13 +1,14 @@
 {
- "name": "BDL MeuPeru",
+ "name": "TEUBOGA",
  "slug": "bdl-megabada",
  "names_seen": [
   "BDL MegaBada",
-  "BDL MeuPeru"
+  "BDL MeuPeru",
+  "TEUBOGA"
  ],
  "is_me": false,
- "best_power": 359818,
- "best_power_at": "2026-12-16T07:03:39-08:00",
+ "best_power": 362855,
+ "best_power_at": "2026-12-19T00:46:57-08:00",
  "main_class": null,
  "class_switch": null,
  "possible_leveling_alt": null,
@@ -2030,25 +2031,25 @@
    ]
   },
   {
-   "rank": 12,
-   "level": 134,
+   "rank": 11,
+   "level": 136,
    "class": "Arbalist",
    "main_class": null,
    "class_switch": null,
    "possible_leveling_alt": null,
    "clan": "BADALHOKAS",
    "clan_position": "Leader",
-   "alias": "caqaspy",
+   "alias": "cacaspy",
    "rankings": {
     "Level": "8",
-    "Power Score": "7",
-    "Codex": "22",
+    "Power Score": "14",
+    "Codex": "18",
     "Clan": "2",
-    "Collection Catalog": "17"
+    "Collection Catalog": "15"
    },
    "train": {
     "training": {
-     "Constitution": "Tier 18",
+     "Constitution": "Tier 19",
      "Muscle STR M.": "Tier 13",
      "Nine Yin M.": "Tier 11",
      "Nine Yang M.": "Tier 11",
@@ -2056,21 +2057,21 @@
      "Northern Profound Art": "Tier 2",
      "Toad Stance": "Tier 7"
     },
-    "solitude": "Tier 216(Limbo Realm Stage 7)",
+    "solitude": "Tier 223(Limbo Realm Stage 7)",
     "conquests": {
      "Tower of Conquest": "Stage 17",
-     "Forge": "Stage 15",
-     "Mine": "Stage 15",
+     "Forge": "Stage 16",
+     "Mine": "Stage 16",
      "Millennial Tree": "Stage 16",
      "Training Sanctum": "Stage 17",
-     "Tower of Quintessence": "Stage 16",
+     "Tower of Quintessence": "Stage 17",
      "Tower of Victory": "Stage 17",
      "Holy Shrine": "Stage 11",
      "Portal": "Stage 10",
      "Sanctuary of Hydra": "Stage 1"
     },
     "mystique": {
-     "Unicorn Lion Mystique": "Stage 1",
+     "Unicorn Lion Mystique": "Stage 2",
      "Vermilion Bird Mystique": "Stage 1",
      "Black Tortoise Mystique": "Stage 1",
      "White Tiger Mystique": "Stage 1",
@@ -2078,20 +2079,20 @@
     },
     "potential": {
      "hunt": "176",
-     "secondary": "76",
+     "secondary": "89",
      "pvp": "153"
     },
     "cosmic_harmony": {
      "Heaven and Earth": "Tier 3",
      "Heavenly Worship": "Tier 2",
-     "One Earth": "Tier 2",
+     "One Earth": "Tier 3",
      "United Protection": "Tier 2"
     },
     "divine_chart": {
      "Hwayang": "32",
      "Haryeon": "3",
      "Yuwoon": "4",
-     "Gangrim": "3"
+     "Gangrim": "5"
     },
     "divine_dragon_descent": {
      "Pressure Points": "6 unlocked(28 stat(s))"
@@ -2099,7 +2100,7 @@
    },
    "train_numeric": {
     "training": {
-     "Constitution": 18,
+     "Constitution": 19,
      "Muscle STR M.": 13,
      "Nine Yin M.": 11,
      "Nine Yang M.": 11,
@@ -2108,24 +2109,24 @@
      "Toad Stance": 7
     },
     "solitude": {
-     "tier": 216,
+     "tier": 223,
      "realm": "Limbo Realm",
      "realm_stage": 7
     },
     "conquests": {
      "Tower of Conquest": 17,
-     "Forge": 15,
-     "Mine": 15,
+     "Forge": 16,
+     "Mine": 16,
      "Millennial Tree": 16,
      "Training Sanctum": 17,
-     "Tower of Quintessence": 16,
+     "Tower of Quintessence": 17,
      "Tower of Victory": 17,
      "Holy Shrine": 11,
      "Portal": 10,
      "Sanctuary of Hydra": 1
     },
     "mystique": {
-     "Unicorn Lion Mystique": 1,
+     "Unicorn Lion Mystique": 2,
      "Vermilion Bird Mystique": 1,
      "Black Tortoise Mystique": 1,
      "White Tiger Mystique": 1,
@@ -2133,13 +2134,13 @@
     },
     "potential": {
      "hunt": 176,
-     "secondary": 76,
+     "secondary": 89,
      "pvp": 153
     },
     "cosmic_harmony": {
      "Heaven and Earth": 3,
      "Heavenly Worship": 2,
-     "One Earth": 2,
+     "One Earth": 3,
      "United Protection": 2
     },
     "divine_dragon_descent": {
@@ -2152,7 +2153,7 @@
      "Hwayang": 32,
      "Haryeon": 3,
      "Yuwoon": 4,
-     "Gangrim": 3
+     "Gangrim": 5
     }
    },
    "equip_sets": {
@@ -2162,10 +2163,8 @@
     "power_by_set": null,
     "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
     "diff_scores": {
-     "Magic Stone": 0.06,
-     "Spirit": 0.47,
-     "Mystical Piece": 0.19,
-     "Magical Soul Orb": 0.13,
+     "Magic Stone": 0.04,
+     "Spirit": 0.84,
      "Ancient Treasure": 0.0,
      "gear ring (info only)": 3.4
     }
@@ -2177,10 +2176,10 @@
     "reasons": []
    },
    "is_me": false,
-   "best_power": 359818,
-   "best_power_at": "2026-12-16T07:03:39-08:00",
-   "last_seen_rank": 7,
-   "last_seen_rank_date": "2026-12-16",
+   "best_power": 362855,
+   "best_power_at": "2026-12-19T00:46:57-08:00",
+   "last_seen_rank": 14,
+   "last_seen_rank_date": "2026-12-19",
    "page_power": {
     "armor": 26198,
     "accessories": 22123
@@ -2192,7 +2191,7 @@
      "read": 6,
      "empty": 0,
      "unread": [],
-     "circles_detected": 5
+     "circles_detected": 4
     },
     "circles_changed_after_toggle": 6,
     "accessory": {
@@ -2208,14 +2207,14 @@
      2
     ]
    },
-   "items_source": "2026-12-16 07:03 (carried over)",
+   "items_source": "2026-12-19 00:46",
    "items_partial_scan": null,
    "scan_id": "2026-12-19_0038",
    "scanned_at": "2026-12-19T00:55:17-08:00",
-   "read_at": "2026-12-16T07:03:39-08:00",
-   "list_power": 351950,
-   "profile_power": 359818,
-   "power": 359818,
+   "read_at": "2026-12-19T00:46:57-08:00",
+   "list_power": 350090,
+   "profile_power": 362855,
+   "power": 362855,
    "items": [
     {
      "slot": "weapon",
@@ -2269,12 +2268,12 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 254,
+      "bright": 249,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.19
      },
-     "crop": "items/bdl-meuperu_item_armor_top-left.png"
+     "crop": "items/teuboga_item_armor_top-left.png"
     },
     {
      "slot": "bottoms",
@@ -2322,6 +2321,12 @@
      },
      "primal_force_header": false,
      "more_below": false,
+     "unread_rows": [
+      {
+       "part": "additional",
+       "value": "3"
+      }
+     ],
      "power_conf": 0.8,
      "idx": 2,
      "page": 1,
@@ -2331,9 +2336,9 @@
       "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.2
      },
-     "crop": "items/bdl-meuperu_item_armor_top-right.png"
+     "crop": "items/teuboga_item_armor_top-right.png"
     },
     {
      "slot": "secondary_weapon",
@@ -2388,9 +2393,9 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.19
      },
-     "crop": "items/bdl-meuperu_item_armor_mid-left.png"
+     "crop": "items/teuboga_item_armor_mid-left.png"
     },
     {
      "slot": "gloves",
@@ -2444,9 +2449,9 @@
       "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.19
      },
-     "crop": "items/bdl-meuperu_item_armor_mid-right.png"
+     "crop": "items/teuboga_item_armor_mid-right.png"
     },
     {
      "slot": "top",
@@ -2500,12 +2505,12 @@
      "page_name": "armor",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 247,
+      "bright": 253,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
-     "crop": "items/bdl-meuperu_item_armor_bottom-left.png"
+     "crop": "items/teuboga_item_armor_bottom-left.png"
     },
     {
      "slot": "boots",
@@ -2522,13 +2527,15 @@
       "PHYS DEF": "319",
       "EVA": "278",
       "All ATK DMG Boost": "18.9%",
-      "All DMG Reduction": "18.9%"
+      "All DMG Reduction": "18.9%",
+      "HP": "7,246"
      },
      "base_stats_num": {
       "PHYS DEF": 319,
       "EVA": 278,
       "All ATK DMG Boost": 18.9,
-      "All DMG Reduction": 18.9
+      "All DMG Reduction": 18.9,
+      "HP": 7246
      },
      "additional": {
       "CRIT EVA": "12",
@@ -2553,24 +2560,18 @@
      },
      "primal_force_header": false,
      "more_below": false,
-     "unread_rows": [
-      {
-       "part": "base_stats",
-       "value": "7,246"
-      }
-     ],
      "power_conf": 0.8,
      "idx": 6,
      "page": 1,
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 242,
+      "bright": 244,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.19
      },
-     "crop": "items/bdl-meuperu_item_armor_bottom-right.png"
+     "crop": "items/teuboga_item_armor_bottom-right.png"
     },
     {
      "slot": "necklace",
@@ -2626,12 +2627,12 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 243,
+      "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.22
      },
-     "crop": "items/bdl-meuperu_item_accessories_top-left.png"
+     "crop": "items/teuboga_item_accessories_top-left.png"
     },
     {
      "slot": "earrings",
@@ -2685,9 +2686,9 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
-     "crop": "items/bdl-meuperu_item_accessories_top-right.png"
+     "crop": "items/teuboga_item_accessories_top-right.png"
     },
     {
      "slot": "bracelet",
@@ -2744,9 +2745,9 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.21
      },
-     "crop": "items/bdl-meuperu_item_accessories_mid-left.png"
+     "crop": "items/teuboga_item_accessories_mid-left.png"
     },
     {
      "slot": "medallion",
@@ -2803,9 +2804,9 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.2
      },
-     "crop": "items/bdl-meuperu_item_accessories_mid-right.png"
+     "crop": "items/teuboga_item_accessories_mid-right.png"
     },
     {
      "slot": "ring",
@@ -2861,9 +2862,9 @@
       "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.22
      },
-     "crop": "items/bdl-meuperu_item_accessories_bottom-left.png"
+     "crop": "items/teuboga_item_accessories_bottom-left.png"
     },
     {
      "slot": "charm",
@@ -2917,9 +2918,9 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.19
      },
-     "crop": "items/bdl-meuperu_item_accessories_bottom-right.png"
+     "crop": "items/teuboga_item_accessories_bottom-right.png"
     }
    ],
    "items_deduped": 0,
@@ -3424,56 +3425,112 @@
      "better": true
     }
    ]
+  },
+  {
+   "from_scan": "2026-12-16_0659",
+   "to_scan": "2026-12-19_0038",
+   "scanned_at": "2026-12-19T00:55:17-08:00",
+   "changes": [
+    {
+     "stat": "In-game rank",
+     "from": 7,
+     "to": 14,
+     "delta": 7,
+     "better": false
+    },
+    {
+     "stat": "Best power",
+     "from": 359818,
+     "to": 362855,
+     "delta": 3037,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 134,
+     "to": 136,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 351950,
+     "to": 350090,
+     "delta": -1860,
+     "better": false
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 359818,
+     "to": 362855,
+     "delta": 3037,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Forge",
+     "from": 15,
+     "to": 16,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Mine",
+     "from": 15,
+     "to": 16,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Tower of Quintessence",
+     "from": 16,
+     "to": 17,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Cosmic Harmony: One Earth",
+     "from": 2,
+     "to": 3,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Gangrim",
+     "from": 3,
+     "to": 5,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Mystique: Unicorn Lion Mystique",
+     "from": 1,
+     "to": 2,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Potential: secondary",
+     "from": 76,
+     "to": 89,
+     "delta": 13,
+     "better": true
+    },
+    {
+     "stat": "Solitude: tier",
+     "from": 216,
+     "to": 223,
+     "delta": 7,
+     "better": true
+    },
+    {
+     "stat": "Training: Constitution",
+     "from": 18,
+     "to": 19,
+     "delta": 1,
+     "better": true
+    }
+   ]
   }
  ],
- "scanner_changes": [
-  {
-   "scan": "2026-12-13",
-   "scanned_at": "2026-12-13T16:38:25-08:00",
-   "changes": [
-    "Rank 8 -> 7",
-    "Level 129 -> 131 (+2)",
-    "Power 337,856 -> 353,422 (+15,566)",
-    "conquests: Forge 14 -> 15 (+1)",
-    "conquests: Millennial Tree 15 -> 16 (+1)",
-    "conquests: Mine 14 -> 15 (+1)",
-    "conquests: Tower of Conquest 16 -> 17 (+1)",
-    "conquests: Tower of Quintessence 15 -> 16 (+1)",
-    "conquests: Tower of Victory 15 -> 16 (+1)",
-    "conquests: Training Sanctum 16 -> 17 (+1)",
-    "cosmic_harmony: Heaven and Earth 2 -> 3 (+1)",
-    "divine_chart: Hwayang 20 -> 25 (+5)",
-    "potential: pvp 152 -> 153 (+1)",
-    "solitude: realm_stage 4 -> 5 (+1)",
-    "solitude: tier 195 -> 203 (+8)",
-    "Equip changed: Ancient Treasure",
-    "Equip changed: Spirit"
-   ]
-  },
-  {
-   "scan": "2026-12-15",
-   "scanned_at": "2026-12-15T08:20:03-08:00",
-   "changes": [
-    "Level 131 -> 133 (+2)",
-    "Power 353,422 -> 352,914 (-508)",
-    "Class Warrior -> Arbalist",
-    "cosmic_harmony: United Protection 1 -> 2 (+1)",
-    "potential: secondary 75 -> 76 (+1)",
-    "Equip changed: Ancient Treasure",
-    "Equip changed: Mystical Piece"
-   ]
-  },
-  {
-   "scan": "2026-12-16",
-   "scanned_at": "2026-12-16T06:59:57-08:00",
-   "changes": [
-    "Level 133 -> 134 (+1)",
-    "Power 352,914 -> 359,818 (+6,904)",
-    "conquests: Tower of Victory 16 -> 17 (+1)",
-    "divine_chart: Hwayang 25 -> 32 (+7)",
-    "solitude: realm_stage 5 -> 7 (+2)",
-    "solitude: tier 203 -> 216 (+13)"
-   ]
-  }
- ]
+ "scanner_changes": []
 }

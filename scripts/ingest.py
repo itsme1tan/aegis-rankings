@@ -45,8 +45,41 @@ def save(p, obj):
 
 # Renamed players: the scanner gives the new name its own slug. Keep the first slug so history,
 # images and old links stay on one player. alias slug -> canonical slug.
-SLUG_ALIAS = {'bdl-meuperu': 'bdl-megabada'}   # BDL MegaBada renamed to BDL MeuPeru on Dec 16 2026
+SLUG_ALIAS = {'bdl-meuperu': 'bdl-megabada', 'teuboga': 'bdl-megabada'}   # BDL MegaBada renamed to BDL MeuPeru (Dec 16) and TEUBOGA (Dec 19)
 
+
+
+def is_carried(p):
+    return 'carried over' in str(p.get('items_source') or '').lower()
+
+
+def merge_renamed(players):
+    """A renamed player can appear twice in one export: the new name, read in this scan, and the old
+    name carried over from an earlier scan. Both map to one slug, so keep one row: the read one if
+    there is one, else the first. Names of the dropped rows go to previous_names. Ranks are renumbered."""
+    out, at = [], {}
+    for p in players:
+        s = p['slug']
+        if s not in at:
+            at[s] = len(out)
+            out.append(p)
+            continue
+        q = out[at[s]]
+        keep, drop = (p, q) if (is_carried(q) and not is_carried(p)) else (q, p)
+        names = list(keep.get('previous_names') or [])
+        for n in [drop.get('name')] + list(drop.get('previous_names') or []):
+            if n and n != keep.get('name') and n not in names:
+                names.append(n)
+        keep = dict(keep)
+        if names:
+            keep['previous_names'] = names
+        out[at[s]] = keep
+        print(f"merged renamed player: kept {keep.get('name')}, dropped {drop.get('name')}")
+    if len(out) != len(players):
+        for i, p in enumerate(out, 1):
+            if 'rank' in p:
+                p['rank'] = i
+    return out
 
 def canon_slug(slug):
     return SLUG_ALIAS.get(slug, slug)
@@ -279,6 +312,7 @@ def ingest(folder):
     sid = scan_id_for(folder, export)
     for p in export.get('players', []):
         p['slug'] = canon_slug(slugify(p.get('name'), p.get('slug'), p.get('rank')))
+    export['players'] = merge_renamed(export.get('players', []))
     export.setdefault('scan_id', sid)
     save(os.path.join(SCANS, sid + '.json'), export)
     # scanner per-player history files
@@ -375,6 +409,9 @@ def rebuild():
         s = load(f)
         sid = os.path.basename(f)[:-5]
         s['scan_id'] = sid
+        for q in s.get('players', []):
+            q['slug'] = canon_slug(q.get('slug'))
+        s['players'] = merge_renamed(s.get('players', []))
         scans.append(s)
     scans.sort(key=lambda s: s['scan_id'])
     index = {'server': scans[-1].get('server', 'AEGIS') if scans else 'AEGIS', 'order': 'best_power', 'scans': [{
